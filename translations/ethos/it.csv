@@ -982,7 +982,7 @@ RAM_AVAILABLE,,"RAM disponibile"
 CLOCK,,"Ora",
 TRIP,,"Viaggio",
 SYSTEM_EVENT,,"Evento di Sistema",
-RSSI_LOW,,"Rssi Basso",
+RSSI_LOW,,"RSSI basso",
 TRAINER_ACTIVE,,"Trainer attivo",
 MULTIPLIER,,"Moltiplicatore",
 VERTICAL,,"Verticale",

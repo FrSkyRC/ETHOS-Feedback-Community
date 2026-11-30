@@ -167,6 +167,18 @@ local function create()
     local field = form.addNumberField(line, nil, -100, 100, function() return data.number end, function(newValue) data.number = newValue end)
     field:help(helpText)
 
+    local line = form.addLine("Number, only the steps 5, 25, 50")
+    local field = form.addNumberField(line, nil, -100, 100, function() return data.number end, function(newValue) data.number = newValue end)
+    field:steps({5, 25, 50}, 5, false) -- the available steps, the default one, false: the standard steps (1, 10, 100...) are removed
+
+    local line = form.addLine("Number, steps 25 added")
+    local field = form.addNumberField(line, nil, -100, 100, function() return data.number end, function(newValue) data.number = newValue end)
+    field:steps({25}, 5, true) -- 25 is added to the standard steps (1, 10, 100...), the edition starts with 5
+
+    local line = form.addLine("Number, step 5 locked")
+    local field = form.addNumberField(line, nil, -100, 100, function() return data.number end, function(newValue) data.number = newValue end)
+    field:steps({5}, 5, false) -- 5 is the only step, the user can't change it
+
     local line = form.addLine("Multi fields")
     local slots = form.getFieldSlots(line, {0, "-", 0})
     local field = form.addNumberField(line, slots[1], -100, 100, function() return data.number end, function(newValue) data.number = newValue end)

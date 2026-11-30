@@ -991,7 +991,7 @@ CONFIRM_RESET_SENSOR,,"The value of this sensor will be reset.\nAre you sure you
 GPS_MAP,,"GPS Map",
 MAP,,"Map",
 SYSTEM_EVENT,,"System event",
-RSSI_LOW,,"Rssi Low",
+RSSI_LOW,,"RSSI low",
 TRAINER_ACTIVE,,"Trainer active",
 MULTIPLIER,,"Multiplier",
 VERTICAL,,"Vertical",

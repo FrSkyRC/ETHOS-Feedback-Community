@@ -988,7 +988,7 @@ CONFIRM_RESET_SENSOR,,"Bu sensörün değeri resetlenecek.\nDevam etmek istediğ
 GPS_MAP,,"GPS Haritası"
 MAP,,"Harita"
 SYSTEM_EVENT,,"Sistem olayı"
-RSSI_LOW,,"Rssi düşük"
+RSSI_LOW,,"RSSI düşük"
 TRAINER_ACTIVE,,"Eğitmen aktif"
 MULTIPLIER,,"Çarpan"
 VERTICAL,,"Dikey"
