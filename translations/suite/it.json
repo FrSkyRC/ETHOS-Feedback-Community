@@ -53,7 +53,9 @@
             "SelectImageToEdit": "Seleziona un immagine per per regolare l'output",
             "OutputSize": "Dimensione Output",
             "KeepAspectRatio": "Mantieni le proporzioni",
-            "CustomSize": "Dimensione personalizzata"
+            "CustomSize": "Dimensione personalizzata",
+            "HomeLayoutSize": "Seleziona la dimensione dalla home di ETHOS",
+            "ClickLayoutSlot": "Fai clic su uno slot per impostare le dimensioni di output"
         },
         "Audio": {
             "AudioManager": "Manager Audio",
@@ -99,19 +101,16 @@
             "DownloadingFirmware": "Scarica firmware...",
             "CopyingFirmwareToRadio": "Copia firmware sulla radio...",
             "UnmountingDrives": "Espelli dischi...",
-            "WritingFirmware": "Scrittura firmware su flash...",
             "DownloadingSystemFiles": "Scarica files di sistema ...",
             "CopyingSystemFilesToRadio": "Copio file di sistema sulla radio ...",
             "DownloadingAudioPack": "Scarico {{ lang }} Pacchetto audio...",
             "CopyingAudioPackToRadio": "Copio {{ lang }} pacchetto audio sulla radio...",
-            "UpdateSuccess": "Aggiornamento Riuscito",
             "WriteBootloader": "Scrivi bootloader",
             "DownloadingBootloader": "Scarica bootloader...",
             "CopyingBootloaderToRadio": "Copio bootloader alla radio...",
             "OperationCancelled": "Operazione cancellata!",
             "ComponentNotFound": "Il Componente corrispondente non trovato!",
             "StartUpdating": "Inizio aggiornamento...",
-            "FlashLocalFirmware": "Flash radio da file locale",
             "FlashLocalFRSK": "Flash .frsk in locale",
             "Stable": "Stabile",
             "Branch": "Ramo Sviluppo",
@@ -157,7 +156,6 @@
             "DebugLog": "Log Debug",
             "StartDebug": "Avvia debug",
             "StartingDebug": "Avvio modo debug ...",
-            "OpenSerialPortFailed": "Impossibile aprire la porta seriale. Si prega di controllare i vs driver!",
             "StopDebug": "Stop debug",
             "StoppingDebug": "Arresto modo debug ...",
             "TimeStamp": "Data e ora",
@@ -294,7 +292,8 @@
             "LoadLastLayout": "Carica l'impaginazione dell'ultima pagina",
             "LoadLastControls": "Carica le ultime posizioni di controllo",
             "SuspendSimulator": "Sospendere",
-            "ScreenshotCopied": "Screenshot copiato negli appunti"
+            "ScreenshotCopied": "Screenshot copiato negli appunti",
+            "AddModelSensors": "Add sensors from model"
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",
@@ -343,7 +342,7 @@
             "ToolbarLight": "Chiaro",
             "ToolbarNone": "Nessuno",
             "ToolbarCustom": "Immagine Custom",
-            "ToolbarHint": "L'impostazione predefinita mantiene l'immagine di sfondo scura integrata. "Chiaro" e "Nessuno" sono impostazioni predefinite integrate.",
+            "ToolbarHint": "L'impostazione predefinita mantiene l'immagine di sfondo scura integrata. \"Chiaro\" e \"Nessuno\" sono impostazioni predefinite integrate.",
             "HighlightHint": "ETHOS inserisce questo testo nelle impostazioni di evidenziazione quando viene selezionato il tema.",
             "Colors": "Colori",
             "Generate": "Genera tema",
@@ -508,7 +507,15 @@
         "AbortOperationWarning": "L'interruzione dell'operazione in corso potrebbe danneggiare il dispositivo. Conferma che desideri interrompere l'operazione. Tieni premuto per interrompere.",
         "Release": "Versione",
         "FoldersSupported": ". Cartelle supportate.",
-        "SelectFolder": "Seleziona cartella"
+        "SelectFolder": "Seleziona cartella",
+        "SelectRadio": "Seleziona la casella di opzione",
+        "FlashLocalFirmware": "Flash radio da file locale",
+        "ComPort": "Porta COM",
+        "StartFlashing": "Inizio flash",
+        "WritingFirmware": "Scrittura firmware su flash...",
+        "UpdateSuccess": "Aggiornamento Riuscito",
+        "OpenSerialPortFailed": "Impossibile aprire la porta seriale. Si prega di controllare i vs driver!",
+        "SelectFirmwareFile": "Seleziona il file del firmware"
     },
     "Components": {
         "ChooseVideo": {
@@ -584,7 +591,6 @@
         "DriverInstallReconnect": "Driver DFU installato. Scollegare il dispositivo e ricollegarlo in modalità DFU.",
         "DriverInstalled": "Driver DFU installato. Verrà utilizzato quando un dispositivo viene collegato in modalità DFU.",
         "SourceLocal": "File locale",
-        "SelectRadio": "Seleziona la casella di opzione",
         "NoBootloaders": "Su questo server non è stato rilevato alcun bootloader.",
         "BootloaderLoading": "Caricamento dei bootloader ..."
     },
@@ -618,7 +624,21 @@
         "RemoveFavorite": "Rimuovi dai preferiti",
         "NoSearchResults": "Nessun prodotto corrisponde a questa ricerca",
         "CollapseAll": "Nascondi tutto",
-        "ClearSearch": "Cancella ricerca"
+        "ClearSearch": "Cancella ricerca",
+        "UpdateViaStk": "Update device via STK",
+        "StkDevice": "Device",
+        "StkWaiting": "Waiting for the device",
+        "StkWaitingHint": "Power on the device. Requests continue until it answers.",
+        "StkReady": "Device is ready to update",
+        "StkHardware": "Hardware version",
+        "StkSoftware": "Software version",
+        "StkWriteFailed": "Could not write to the serial port",
+        "StkTimeout": "The device stopped responding",
+        "StkCrc": "The device reported a check error",
+        "StkRejected": "The device rejected the firmware",
+        "StkEmptyFile": "The firmware file is empty",
+        "StkReadFailed": "Could not read the firmware file",
+        "StkOpenTool": "Open tool"
     },
     "VersionTag": {
         "FetchingFromServer": "Recupero dal server ...",
@@ -774,9 +794,7 @@
         "ConnectHintTitle": "Collega il tuo dispositivo",
         "StepConnectFc": "Collega il Flight controller Aegis",
         "StepConnectFcHint": "Segui l'output della console per collegare il tuo FC Aegis",
-        "StepFlash": "Inizio flashing",
         "StepFlashHint": "Seleziona Flash per far partire l'updater di Aegis",
-        "StepSelectFirmware": "Seleziona il file del firmware",
         "StepSelectFirmwareHint": "Scegli un pacchetto firmware Aegis",
         "FlashingTitle": "Aggiornamento del firmware di Aegis",
         "FlashDone": "Aegis Flash completato",
@@ -784,7 +802,6 @@
     },
     "Ecos": {
         "SelectFirmware": "Seleziona firmware",
-        "ComPort": "Porta COM",
         "FlashingRequestPowerup": "Collegamento al dispositivo ...",
         "FlashingRequestVersion": "Richiedo Versione ...",
         "FlashingTransferringData": "Transferisco dati firmware ...",
@@ -794,10 +811,10 @@
         "AppTitle": "ECOS",
         "StepConnect": "Collega il radiocomando ECOS",
         "StepConnectHint": "Collegare il radiocomando ECOS tramite USB e selezionare la relativa porta COM",
-        "StepFlash": "Inizio flash",
         "StepFlashHint": "Seleziona Flash per aggiornare il firmware sul radiocomando collegato",
         "StepSelectFirmware": "Seleziona firmware",
-        "StepSelectFirmwareHint": "Scegli un file firmware ECOS .frk"
+        "StepSelectFirmwareHint": "Scegli un file firmware ECOS .frk",
+        "WriteRfFirmware": "Write RF firmware"
     },
     "Language": "Italiano",
     "LogViewer": {

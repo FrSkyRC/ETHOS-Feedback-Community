@@ -53,7 +53,9 @@
             "SelectImageToEdit": "Vyberte obrázok na úpravu výstupu.",
             "OutputSize": "Veľkosť výstupu",
             "KeepAspectRatio": "Zachovať pomer strán",
-            "CustomSize": "Vlastný pomer strán"
+            "CustomSize": "Vlastný pomer strán",
+            "HomeLayoutSize": "Select size from ETHOS home layout",
+            "ClickLayoutSlot": "Click a slot to set the output size"
         },
         "Audio": {
             "AudioManager": "Správca zvukov",
@@ -99,19 +101,16 @@
             "DownloadingFirmware": "Sťahujem firmvér...",
             "CopyingFirmwareToRadio": "Kopírujem firmvér do rádia...",
             "UnmountingDrives": "Odpojiť disky...",
-            "WritingFirmware": "Nahrávam operačný systém...",
             "DownloadingSystemFiles": "Sťahovanie systémových súborov ...",
             "CopyingSystemFilesToRadio": "Kopírovanie systémových súborov do rádia ...",
             "DownloadingAudioPack": "Sťahovanie zvukového balíka {{ lang }} ...",
             "CopyingAudioPackToRadio": "Kopírovanie zvukového balíka {{ lang }} do rádia...",
-            "UpdateSuccess": "Aktualizácia ukončená",
             "WriteBootloader": "Aktualizovať bootloader",
             "DownloadingBootloader": "Sťahovanie bootloadera...",
             "CopyingBootloaderToRadio": "Kopírovanie bootloadera do rádia...",
             "OperationCancelled": "Operácia je zrušená!",
             "ComponentNotFound": "Zodpovedajúci komponent sa nepodarilo nájsť!",
             "StartUpdating": "Štart aktualizácie...",
-            "FlashLocalFirmware": "Aktualizácia rádia z lokálneho súboru",
             "FlashLocalFRSK": "Lokálny zápis .frsk",
             "Stable": "Stabilná",
             "Branch": "Branch",
@@ -157,7 +156,6 @@
             "DebugLog": "Záznamy ladenia",
             "StartDebug": "Štart ladenia",
             "StartingDebug": "Štart módu ladenia ...",
-            "OpenSerialPortFailed": "Nepodarilo sa otvoriť sériový port. Prosím skontrolujte ovládač portu!",
             "StopDebug": "Stop ladenia",
             "StoppingDebug": "Ukončenie módu ladenia ...",
             "TimeStamp": "Časová stopa",
@@ -294,7 +292,8 @@
             "LoadLastLayout": "Načítať rozloženie poslednej strany",
             "LoadLastControls": "Načítať posledné polohy ovládacích prvkov",
             "SuspendSimulator": "Pozastaviť",
-            "ScreenshotCopied": "Snímka bola skopírovaná"
+            "ScreenshotCopied": "Snímka bola skopírovaná",
+            "AddModelSensors": "Add sensors from model"
         },
         "BackupRecovery": {
             "Advanced": "Pokročilý",
@@ -508,7 +507,15 @@
         "AbortOperationWarning": "Prerušenie aktuálnej operácie môže poškodiť vaše zariadenie. Potvrďte, že chcete potratiť. Stlačte a držte pre zrušenie.",
         "Release": "Vydanie",
         "FoldersSupported": ". Adresáre sú podporované.",
-        "SelectFolder": "Vyberte adresár"
+        "SelectFolder": "Vyberte adresár",
+        "SelectRadio": "Zvoľte rádio",
+        "FlashLocalFirmware": "Aktualizácia rádia z lokálneho súboru",
+        "ComPort": "COM port",
+        "StartFlashing": "Štart zapisovania",
+        "WritingFirmware": "Nahrávam operačný systém...",
+        "UpdateSuccess": "Aktualizácia ukončená",
+        "OpenSerialPortFailed": "Nepodarilo sa otvoriť sériový port. Prosím skontrolujte ovládač portu!",
+        "SelectFirmwareFile": "Vyberte súbor firmvéru"
     },
     "Components": {
         "ChooseVideo": {
@@ -584,7 +591,6 @@
         "DriverInstallReconnect": "Ovládač DFU nainštalovaný. Odpojte zariadenie a znova ho pripojte v režime DFU.",
         "DriverInstalled": "Ovládač DFU nainštalovaný. Bude sa používať pri pripojení zariadenia v režime DFU.",
         "SourceLocal": "Lokálny súbor",
-        "SelectRadio": "Zvoľte rádio",
         "NoBootloaders": "Na tomto serveri sa nenašiel žiadny bootloader.",
         "BootloaderLoading": "Načítanie bootloaderov ..."
     },
@@ -618,7 +624,21 @@
         "RemoveFavorite": "Odstrániť z obľúbených",
         "NoSearchResults": "Žiadne produkty sa nezhodujú s týmto vyhľadávaním",
         "CollapseAll": "Zbaliť všetky",
-        "ClearSearch": "Zmazať vyhľadávanie"
+        "ClearSearch": "Zmazať vyhľadávanie",
+        "UpdateViaStk": "Update device via STK",
+        "StkDevice": "Device",
+        "StkWaiting": "Waiting for the device",
+        "StkWaitingHint": "Power on the device. Requests continue until it answers.",
+        "StkReady": "Device is ready to update",
+        "StkHardware": "Hardware version",
+        "StkSoftware": "Software version",
+        "StkWriteFailed": "Could not write to the serial port",
+        "StkTimeout": "The device stopped responding",
+        "StkCrc": "The device reported a check error",
+        "StkRejected": "The device rejected the firmware",
+        "StkEmptyFile": "The firmware file is empty",
+        "StkReadFailed": "Could not read the firmware file",
+        "StkOpenTool": "Open tool"
     },
     "VersionTag": {
         "FetchingFromServer": "Načítavanie zo servera ...",
@@ -774,9 +794,7 @@
         "ConnectHintTitle": "Pripojte svoje zariadenie",
         "StepConnectFc": "Pripojenie rádia Aegis",
         "StepConnectFcHint": "Postupujte podľa výstupu konzoly na pripojenie Aegis FC",
-        "StepFlash": "Štart zapisovania",
         "StepFlashHint": "Kliknutím na položku Zápis spustite aktualizáciu Aegis",
-        "StepSelectFirmware": "Vyberte súbor firmvéru",
         "StepSelectFirmwareHint": "Vyberte si balík firmvéru Aegis",
         "FlashingTitle": "Zapisujem Aegis firmware",
         "FlashDone": "Aegis zápis dokončený",
@@ -784,7 +802,6 @@
     },
     "Ecos": {
         "SelectFirmware": "Vyberte si firmvér",
-        "ComPort": "COM port",
         "FlashingRequestPowerup": "Pripájam sa k zariadeniu ...",
         "FlashingRequestVersion": "Požadovaná verzia ...",
         "FlashingTransferringData": "Prenos údajov z firmvéru ...",
@@ -794,10 +811,10 @@
         "AppTitle": "ECOS",
         "StepConnect": "Pripojte rádio ECOS",
         "StepConnectHint": "Pripojte rádio ECOS cez USB a vyberte jeho COM port",
-        "StepFlash": "Štart zapisovania",
         "StepFlashHint": "Kliknite na položku Zápis pre aktualizáciu firmvéru na pripojenom rádiu",
         "StepSelectFirmware": "Vyberte si firmvér",
-        "StepSelectFirmwareHint": "Vyberte súbor firmvéru .frk ECOS"
+        "StepSelectFirmwareHint": "Vyberte súbor firmvéru .frk ECOS",
+        "WriteRfFirmware": "Write RF firmware"
     },
     "Language": "Slovenčina",
     "LogViewer": {

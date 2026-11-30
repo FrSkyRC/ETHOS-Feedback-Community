@@ -53,7 +53,9 @@
             "SelectImageToEdit": "Wählen Sie ein Bild aus, um die Ausgabe anzupassen.",
             "OutputSize": "Ausgabegröße",
             "KeepAspectRatio": "Seitenverhältnis beibehalten",
-            "CustomSize": "Individuelle Größe"
+            "CustomSize": "Individuelle Größe",
+            "HomeLayoutSize": "Größe aus dem ETHOS-Layout auswählen",
+            "ClickLayoutSlot": "Klicken Sie auf einen Platz, um die Ausgabegröße festzulegen."
         },
         "Audio": {
             "AudioManager": "Audio-Verwaltung",
@@ -99,19 +101,16 @@
             "DownloadingFirmware": "Firmware herunterladen...",
             "CopyingFirmwareToRadio": "Firmware in den Sender kopieren...",
             "UnmountingDrives": "Laufwerke auswerfen...",
-            "WritingFirmware": "Firmware flashen...",
             "DownloadingSystemFiles": "Systemdateien herunterladen...",
             "CopyingSystemFilesToRadio": "Systemdateien in den Sender kopieren...",
             "DownloadingAudioPack": "{{ lang }} Audio-Paket herunterladen...",
             "CopyingAudioPackToRadio": "{{ lang }} Audio-Paket in den Sender kopieren...",
-            "UpdateSuccess": "Update erfolgreich!",
             "WriteBootloader": "Bootloader flashen",
             "DownloadingBootloader": "Bootloader herunterladen...",
             "CopyingBootloaderToRadio": "Bootloader in den Sender kopieren...",
             "OperationCancelled": "Vorgang wird abgebrochen!",
             "ComponentNotFound": "Die entsprechende Komponente konnte nicht gefunden werden!",
             "StartUpdating": "Update starten...",
-            "FlashLocalFirmware": "Sender von lokaler Datei flashen",
             "FlashLocalFRSK": "Lokale .frsk-Datei flashen",
             "Stable": "Stabil",
             "Branch": "Versionsvorauswahl",
@@ -157,7 +156,6 @@
             "DebugLog": "Debug-Log",
             "StartDebug": "Debuggen starten ",
             "StartingDebug": "Debug-Modus starten...",
-            "OpenSerialPortFailed": "Serieller Port konnte nicht geöffnet werden. Bitte überprüfen Sie Ihren Treiber!",
             "StopDebug": "Debuggen stoppen ",
             "StoppingDebug": "Debug-Modus stoppen...",
             "TimeStamp": "Zeitstempel",
@@ -294,7 +292,8 @@
             "LoadLastLayout": "Letztes Seitenlayout laden",
             "LoadLastControls": "Letzte Steuerpositionen laden",
             "SuspendSimulator": "Aussetzen",
-            "ScreenshotCopied": "Screenshot in die Zwischenablage kopiert"
+            "ScreenshotCopied": "Screenshot in die Zwischenablage kopiert",
+            "AddModelSensors": "Sensoren aus dem Modell hinzufügen"
         },
         "BackupRecovery": {
             "Advanced": "Erweitert",
@@ -508,7 +507,15 @@
         "AbortOperationWarning": "Das Abbrechen des aktuellen Vorgangs kann Ihr Gerät beschädigen. Bestätigen Sie, dass Sie abbrechen möchten. Zum Abbrechen gedrückt halten.",
         "Release": "Version",
         "FoldersSupported": "-Ordner werden unterstützt.",
-        "SelectFolder": "Ordner auswählen"
+        "SelectFolder": "Ordner auswählen",
+        "SelectRadio": "Sender auswählen",
+        "FlashLocalFirmware": "Sender von lokaler Datei flashen",
+        "ComPort": "COM Port",
+        "StartFlashing": "Mit dem Flashen beginnen",
+        "WritingFirmware": "Firmware flashen...",
+        "UpdateSuccess": "Update erfolgreich!",
+        "OpenSerialPortFailed": "Serieller Port konnte nicht geöffnet werden. Bitte überprüfen Sie Ihren Treiber!",
+        "SelectFirmwareFile": "Firmware-Datei auswählen"
     },
     "Components": {
         "ChooseVideo": {
@@ -584,7 +591,6 @@
         "DriverInstallReconnect": "DFU-Treiber installiert. Trennen Sie das Gerät und schließen Sie es erneut im DFU-Modus an.",
         "DriverInstalled": "DFU-Treiber installiert. Er kommt zum Einsatz, wenn ein Gerät im DFU-Modus angeschlossen wird.",
         "SourceLocal": "Lokale Datei",
-        "SelectRadio": "Sender auswählen",
         "NoBootloaders": "Auf diesem Server wurde kein Bootloader gefunden.",
         "BootloaderLoading": "Lade Bootloader..."
     },
@@ -618,7 +624,21 @@
         "RemoveFavorite": "Aus Favoriten entfernen",
         "NoSearchResults": "Es gibt es keine passenden Produkte.",
         "CollapseAll": "Alle ausblenden",
-        "ClearSearch": "Suche löschen"
+        "ClearSearch": "Suche löschen",
+        "UpdateViaStk": "Gerät über STK aktualisieren",
+        "StkDevice": "Gerät",
+        "StkWaiting": "Warten auf das Gerät",
+        "StkWaitingHint": "Schalten Sie das Gerät ein. Anfragen werden so lange fortgesetzt, bis es antwortet.",
+        "StkReady": "Gerät ist bereit für ein Update",
+        "StkHardware": "Hardware-Version",
+        "StkSoftware": "Software-Version",
+        "StkWriteFailed": "Konnte nicht in den seriellen Port schreiben",
+        "StkTimeout": "Das Gerät reagierte nicht mehr.",
+        "StkCrc": "Das Gerät meldete einen Prüffehler.",
+        "StkRejected": "Das Gerät hat die Firmware abgelehnt.",
+        "StkEmptyFile": "Die Firmware-Datei ist leer.",
+        "StkReadFailed": "Die Firmware-Datei konnte nicht gelesen werden",
+        "StkOpenTool": "Tool öffnen"
     },
     "VersionTag": {
         "FetchingFromServer": "Vom Server abrufen...",
@@ -774,9 +794,7 @@
         "ConnectHintTitle": "Verbinden Sie Ihr Gerät.",
         "StepConnectFc": "Aegis-Flugcontroller anschließen",
         "StepConnectFcHint": "Verfolgen Sie die Konsolenausgabe, um Ihren Aegis FC zu verbinden.",
-        "StepFlash": "Mit dem Flashen beginnen",
         "StepFlashHint": "Klicken Sie auf Flash, um den Aegis-Updater zu starten.",
-        "StepSelectFirmware": "Firmware-Datei auswählen",
         "StepSelectFirmwareHint": "Wählen Sie ein Aegis-Firmwarepaket aus.",
         "FlashingTitle": "Aegis-Firmware aufspielen",
         "FlashDone": "Aegis-Flash abgeschlossen",
@@ -784,7 +802,6 @@
     },
     "Ecos": {
         "SelectFirmware": "Firmware auswählen",
-        "ComPort": "COM Port",
         "FlashingRequestPowerup": "Verbindung zum Gerät wird hergestellt...",
         "FlashingRequestVersion": "Version anfordern...",
         "FlashingTransferringData": "Übertragen der Firmware-Daten...",
@@ -794,10 +811,10 @@
         "AppTitle": "ECOS",
         "StepConnect": "ECOS-Fernbedienung verbinden",
         "StepConnectHint": "Verbinden Sie die ECOS-Fernbedienung über USB und wählen Sie ihren COM-Port aus.",
-        "StepFlash": "Mit dem Flashen beginnen",
         "StepFlashHint": "Klicken Sie auf „Flash“, um die Firmware auf der verbundenen Fernbedienung zu aktualisieren.",
         "StepSelectFirmware": "Firmware auswählen",
-        "StepSelectFirmwareHint": "Wählen Sie eine .frk-ECOS-Firmwaredatei aus."
+        "StepSelectFirmwareHint": "Wählen Sie eine .frk-ECOS-Firmwaredatei aus.",
+        "WriteRfFirmware": "HF-Firmware schreiben"
     },
     "Language": "Deutsch",
     "LogViewer": {

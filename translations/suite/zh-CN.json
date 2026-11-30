@@ -79,7 +79,9 @@
             "SelectImageToEdit": "选择图片并调整",
             "OutputSize": "图片大小",
             "KeepAspectRatio": "保持长宽比例",
-            "CustomSize": "自定义大小"
+            "CustomSize": "自定义大小",
+            "HomeLayoutSize": "基于ETHOS主页布局选择尺寸",
+            "ClickLayoutSlot": "点击一个槽位以设置输出尺寸"
         },
         "Audio": {
             "AudioManager": "音频管理器",
@@ -125,19 +127,16 @@
             "DownloadingFirmware": "下载固件中...",
             "CopyingFirmwareToRadio": "正在拷贝固件至遥控器...",
             "UnmountingDrives": "正在解除驱动器挂载...",
-            "WritingFirmware": "正在写入固件...",
             "DownloadingSystemFiles": "正在下载系统必要文件 ...",
             "CopyingSystemFilesToRadio": "正在将系统必要文件拷贝至遥控器 ...",
             "DownloadingAudioPack": "正在下载 {{ lang }} 语音包...",
             "CopyingAudioPackToRadio": "正在将 {{ lang }} 语音包拷贝至遥控器...",
-            "UpdateSuccess": "升级操作已成功完成",
             "WriteBootloader": "写入 Bootloader",
             "DownloadingBootloader": "正在下载 Bootloader...",
             "CopyingBootloaderToRadio": "正在拷贝 Bootloader 至遥控器...",
             "OperationCancelled": "操作已被取消",
             "ComponentNotFound": "未找到对应组件",
             "StartUpdating": "开始升级...",
-            "FlashLocalFirmware": "通过本地文件烧录遥控器",
             "FlashLocalFRSK": "烧录本地 .frsk",
             "Stable": "稳定版本",
             "Branch": "分支",
@@ -183,7 +182,6 @@
             "DebugLog": "Debug 记录",
             "StartDebug": "开始 Debug",
             "StartingDebug": "正在启动 Debug 模式 ...",
-            "OpenSerialPortFailed": "打开串口失败, 请检查串口驱动程序.",
             "StopDebug": "停止 Debug",
             "StoppingDebug": "正在结束 Debug 模式 ...",
             "TimeStamp": "显示时间",
@@ -320,7 +318,8 @@
             "LoadLastLayout": "载入最后页面布局",
             "LoadLastControls": "载入最后硬件位置",
             "SuspendSimulator": "挂起",
-            "ScreenshotCopied": "截图已复制到剪贴板"
+            "ScreenshotCopied": "截图已复制到剪贴板",
+            "AddModelSensors": "添加来自于模型的传感器"
         },
         "AppTitle": "ETHOS",
         "Theme": {
@@ -508,7 +507,15 @@
         "AbortOperationWarning": "中断当前操作可能会对你的设备造成损坏, 请确认是否需要中断当前操作, 长按以进行中断",
         "Release": "发布版本",
         "FoldersSupported": "，支持文件夹",
-        "SelectFolder": "选择文件夹"
+        "SelectFolder": "选择文件夹",
+        "SelectRadio": "选择遥控器",
+        "FlashLocalFirmware": "通过本地文件烧录遥控器",
+        "ComPort": "串口",
+        "StartFlashing": "开始刷写",
+        "WritingFirmware": "正在写入固件...",
+        "UpdateSuccess": "升级操作已成功完成",
+        "OpenSerialPortFailed": "打开串口失败, 请检查串口驱动程序.",
+        "SelectFirmwareFile": "选择固件文件"
     },
     "Components": {
         "ChooseVideo": {
@@ -584,7 +591,6 @@
         "DriverInstallReconnect": "DFU 驱动已安装, 请拔出设备, 再以 DFU 模式重新连接",
         "DriverInstalled": "DFU 驱动已安装, 设备以 DFU 模式连接后会自动使用",
         "SourceLocal": "本地文件",
-        "SelectRadio": "选择遥控器",
         "NoBootloaders": "此服务器上没有找到 Bootloader",
         "BootloaderLoading": "正在加载 Bootloader ..."
     },
@@ -655,7 +661,21 @@
         "RemoveFavorite": "取消收藏",
         "NoSearchResults": "没有符合条件的产品",
         "CollapseAll": "全部折叠",
-        "ClearSearch": "清空搜索"
+        "ClearSearch": "清空搜索",
+        "UpdateViaStk": "通过STK升级设备",
+        "StkDevice": "设备",
+        "StkWaiting": "正在等待设备",
+        "StkWaitingHint": "请给设备上电。工具会持续请求，直到设备应答。",
+        "StkReady": "设备已准备好刷写",
+        "StkHardware": "硬件版本",
+        "StkSoftware": "软件版本",
+        "StkWriteFailed": "串口写入失败",
+        "StkTimeout": "设备停止响应",
+        "StkCrc": "设备报告校验错误",
+        "StkRejected": "设备拒绝了固件",
+        "StkEmptyFile": "固件文件是空的",
+        "StkReadFailed": "无法读取固件文件",
+        "StkOpenTool": "打开工具"
     },
     "VersionTag": {
         "FetchingFromServer": "正在从服务器拉取 ...",
@@ -807,9 +827,7 @@
         "SelectAegisFirmware": "选择 Aegis 固件",
         "LeavePageWarning": "离开此页面可能导致刷写中断并损坏设备, 确定要离开吗?",
         "AppTitle": "Aegis",
-        "StepSelectFirmware": "选择固件文件",
         "StepSelectFirmwareHint": "选择 Aegis 固件",
-        "StepFlash": "开始刷写",
         "StepFlashHint": "点击 \"刷写\" 启动 Aegis 更新程序",
         "StepConnectFc": "接入 Aegis 飞控",
         "StepConnectFcHint": "按控制台提示连接 Aegis 飞控",
@@ -821,12 +839,10 @@
     },
     "Ecos": {
         "SelectFirmware": "选择固件",
-        "ComPort": "串口",
         "StepConnect": "连接 ECOS 遥控器",
         "StepConnectHint": "通过 USB 连接 ECOS 遥控器并选择对应串口",
         "StepSelectFirmware": "选择固件",
         "StepSelectFirmwareHint": "选择 .frk 格式的 ECOS 固件文件",
-        "StepFlash": "开始刷写",
         "StepFlashHint": "点击 \"刷写\" 向已连接的遥控器写入固件",
         "FlashingRequestPowerup": "正在连接设备 ...",
         "FlashingRequestVersion": "正在请求版本信息 ...",
@@ -834,7 +850,8 @@
         "FlashDoneSuccess": "固件更新已成功完成",
         "FlashDoneError": "固件更新失败: {{message}}",
         "FlashingTitle": "正在刷写 ECOS 固件, 请勿断开设备连接.",
-        "AppTitle": "ECOS"
+        "AppTitle": "ECOS",
+        "WriteRfFirmware": "Write RF firmware"
     },
     "Language": "中文",
     "TaskCenter": {
