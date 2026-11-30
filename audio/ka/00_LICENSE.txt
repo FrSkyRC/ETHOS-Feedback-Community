@@ -1,0 +1,21 @@
+DroneHub Georgia - FrSky ETHOS Georgian Audio Pack
+==================================================
+
+Copyright (c) 2026 DroneHub Georgia
+https://dronehub.ge
+
+The audio files and the ka.csv text in this pack are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full license text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that you give appropriate credit to DroneHub Georgia,
+provide a link to the license, and indicate if changes were made.
+
+This includes use, reproduction and distribution by FrSky within the ETHOS
+ecosystem (ETHOS, FrSky Suite, updates and devices).
+
+The audio is AI-generated speech (ElevenLabs text-to-speech, paid plan with
+commercial-use rights). Please keep this notice when redistributing.
