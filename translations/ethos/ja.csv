@@ -2,7 +2,7 @@ String name, String context, X20(...) / XE(S) / V20(PRO), X18RS / X14(...) / T14
 TRANSLATION_KEY,,"ja",,
 TRANSLATION_NAME,,"日本語",,
 TRANSLATION_FALLBACK_NAME,,"Japanese",,
-TRANSLATION_FONT_SUBSET,,,,
+TRANSLATION_FONT_SUBSET,,"cjk",,
 SPECIAL_CHARS,,"_-+*/~:<=>°%$&()[].",,
 FORMULA,,"フォーミュラ",,
 CALCULATED_SENSOR,,"計算センサー",,
