@@ -516,7 +516,7 @@
         "UpdateSuccess": "Update erfolgreich!",
         "OpenSerialPortFailed": "Serieller Port konnte nicht geöffnet werden. Bitte überprüfen Sie Ihren Treiber!",
         "SelectFirmwareFile": "Firmware-Datei auswählen",
-        "OperationDidNotStart": "The operation did not start"
+        "OperationDidNotStart": "Der Vorgang wurde nicht gestartet."
     },
     "Components": {
         "ChooseVideo": {
