@@ -516,7 +516,7 @@
         "UpdateSuccess": "Oppdatering vellykket!",
         "OpenSerialPortFailed": "Klarte ikke å åpne 'serial' porten. Venligst sjekk din 'driver'!",
         "SelectFirmwareFile": "Velg 'firmware' fil",
-        "OperationDidNotStart": "The operation did not start"
+        "OperationDidNotStart": "Operasjonen startet ikke"
     },
     "Components": {
         "ChooseVideo": {
