@@ -515,7 +515,8 @@
         "WritingFirmware": "Skriver Firmware til Flash-minne...",
         "UpdateSuccess": "Oppdatering vellykket!",
         "OpenSerialPortFailed": "Klarte ikke å åpne 'serial' porten. Venligst sjekk din 'driver'!",
-        "SelectFirmwareFile": "Velg 'firmware' fil"
+        "SelectFirmwareFile": "Velg 'firmware' fil",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

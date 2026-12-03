@@ -515,7 +515,8 @@
         "WritingFirmware": "...צורב קושחה לפלאש",
         "UpdateSuccess": "העדכון הצליח",
         "OpenSerialPortFailed": "Failed to open serial port. Please check your driver!",
-        "SelectFirmwareFile": "Select firmware file"
+        "SelectFirmwareFile": "Select firmware file",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

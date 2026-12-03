@@ -515,7 +515,8 @@
         "WritingFirmware": "Nahrávam operačný systém...",
         "UpdateSuccess": "Aktualizácia ukončená",
         "OpenSerialPortFailed": "Nepodarilo sa otvoriť sériový port. Prosím skontrolujte ovládač portu!",
-        "SelectFirmwareFile": "Vyberte súbor firmvéru"
+        "SelectFirmwareFile": "Vyberte súbor firmvéru",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

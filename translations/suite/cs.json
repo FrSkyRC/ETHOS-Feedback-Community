@@ -515,7 +515,8 @@
         "WritingFirmware": "Zapisuji firmware do rádia...",
         "UpdateSuccess": "Aktualizace úspěšná",
         "OpenSerialPortFailed": "Otevření sériového portu selhalo. Prosím zkontrolujte ovladače!",
-        "SelectFirmwareFile": "Vyberte soubor firmware"
+        "SelectFirmwareFile": "Vyberte soubor firmware",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

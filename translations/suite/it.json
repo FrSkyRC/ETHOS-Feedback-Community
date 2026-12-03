@@ -515,7 +515,8 @@
         "WritingFirmware": "Scrittura firmware su flash...",
         "UpdateSuccess": "Aggiornamento Riuscito",
         "OpenSerialPortFailed": "Impossibile aprire la porta seriale. Si prega di controllare i vs driver!",
-        "SelectFirmwareFile": "Seleziona il file del firmware"
+        "SelectFirmwareFile": "Seleziona il file del firmware",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

@@ -515,7 +515,8 @@
         "WritingFirmware": "Escrevendo firmware...",
         "UpdateSuccess": "Atualização bem-sucedida!",
         "OpenSerialPortFailed": "Falha ao abrir a porta serial. Por favor, verifique o seu driver!",
-        "SelectFirmwareFile": "Select firmware file"
+        "SelectFirmwareFile": "Select firmware file",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

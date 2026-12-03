@@ -515,7 +515,8 @@
         "WritingFirmware": "Wgrywanie firmware ...",
         "UpdateSuccess": "Aktualizacja zakończona",
         "OpenSerialPortFailed": "Nie udało się otworzyć portu szeregowego. Sprawdź sterownik",
-        "SelectFirmwareFile": "Wybierz plik firmware"
+        "SelectFirmwareFile": "Wybierz plik firmware",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {
