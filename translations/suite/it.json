@@ -516,7 +516,7 @@
         "UpdateSuccess": "Aggiornamento Riuscito",
         "OpenSerialPortFailed": "Impossibile aprire la porta seriale. Si prega di controllare i vs driver!",
         "SelectFirmwareFile": "Seleziona il file del firmware",
-        "OperationDidNotStart": "The operation did not start"
+        "OperationDidNotStart": "L'operazione non è stata avviata"
     },
     "Components": {
         "ChooseVideo": {
