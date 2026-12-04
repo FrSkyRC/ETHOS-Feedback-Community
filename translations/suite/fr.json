@@ -515,7 +515,8 @@
         "WritingFirmware": "Ecriture du firmware en cours ...",
         "UpdateSuccess": "Mise à jour réussie !",
         "OpenSerialPortFailed": "Echec ouverture port série. Vérifier votre driver !",
-        "SelectFirmwareFile": "Sélectionner le fichier firmware"
+        "SelectFirmwareFile": "Sélectionner le fichier firmware",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

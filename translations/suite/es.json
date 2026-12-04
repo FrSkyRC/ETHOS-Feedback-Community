@@ -515,7 +515,8 @@
         "WritingFirmware": "Escribiendo el firmware en la memoria flash ...",
         "UpdateSuccess": "¡Actualización con éxito!",
         "OpenSerialPortFailed": "Ha fallado la apertura del puerto serie. ¡Por favor, compruebe su driver!",
-        "SelectFirmwareFile": "Seleccione el archivo firmware"
+        "SelectFirmwareFile": "Seleccione el archivo firmware",
+        "OperationDidNotStart": "The operation did not start"
     },
     "Components": {
         "ChooseVideo": {

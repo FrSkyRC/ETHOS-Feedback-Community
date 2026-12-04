@@ -515,7 +515,8 @@
         "WritingFirmware": "Firmware flashen...",
         "UpdateSuccess": "Update erfolgreich!",
         "OpenSerialPortFailed": "Serieller Port konnte nicht geöffnet werden. Bitte überprüfen Sie Ihren Treiber!",
-        "SelectFirmwareFile": "Firmware-Datei auswählen"
+        "SelectFirmwareFile": "Firmware-Datei auswählen",
+        "OperationDidNotStart": "Der Vorgang wurde nicht gestartet."
     },
     "Components": {
         "ChooseVideo": {

@@ -515,7 +515,8 @@
         "WritingFirmware": "正在写入固件...",
         "UpdateSuccess": "升级操作已成功完成",
         "OpenSerialPortFailed": "打开串口失败, 请检查串口驱动程序.",
-        "SelectFirmwareFile": "选择固件文件"
+        "SelectFirmwareFile": "选择固件文件",
+        "OperationDidNotStart": "操作没有开始"
     },
     "Components": {
         "ChooseVideo": {
