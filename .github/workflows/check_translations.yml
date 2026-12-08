@@ -1,0 +1,47 @@
+name: Check translations
+
+# Checks the files built into Ethos (see .github/scripts/check_translations.py).
+# Only the errors introduced by the push / pull request make the check fail: the errors already present are displayed as warnings.
+
+on:
+  push:
+    paths:
+      - 'translations/**'
+      - 'help/**'
+      - '.github/scripts/check_translations.py'
+      - '.github/workflows/check_translations.yml'
+  pull_request:
+    paths:
+      - 'translations/**'
+      - 'help/**'
+      - '.github/scripts/check_translations.py'
+      - '.github/workflows/check_translations.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Extract the files before the change
+        env:
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          # No baseline for the first push of a branch (BASE_SHA = 000...0)
+          if [ -n "$BASE_SHA" ] && [ "$BASE_SHA" != "0000000000000000000000000000000000000000" ] && git fetch --quiet --depth=1 origin "$BASE_SHA"; then
+            mkdir -p "$RUNNER_TEMP/baseline"
+            git archive "$BASE_SHA" translations help | tar -x -C "$RUNNER_TEMP/baseline"
+            echo "BASELINE_ARGS=--baseline $RUNNER_TEMP/baseline" >> "$GITHUB_ENV"
+          else
+            echo "No baseline: all the errors are reported"
+          fi
+
+      - name: Check the translations
+        run: python3 .github/scripts/check_translations.py $BASELINE_ARGS
