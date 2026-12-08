@@ -104,11 +104,13 @@ class Report:
 
 
 def output(level, path, line, message):
+    location = "%s%s" % (path, ":%d" % line if line else "")
     if os.environ.get("GITHUB_ACTIONS"):
-        # GitHub annotations, displayed on the lines of the pull request
-        text = "::%s file=%s%s::%s" % (level, path, ",line=%d" % line if line else "", message)
+        # GitHub annotations, displayed on the lines of the pull request. The location is repeated in the message:
+        # the log only displays the message, and GitHub only keeps the first 10 annotations of each level
+        text = "::%s file=%s%s,title=%s::%s: %s" % (level, path, ",line=%d" % line if line else "", location, location, message)
     else:
-        text = "%s%s: %s: %s" % (path, ":%d" % line if line else "", level, message)
+        text = "%s: %s: %s" % (location, level, message)
     sys.stdout.buffer.write((text + "\n").encode("utf-8"))
 
 
