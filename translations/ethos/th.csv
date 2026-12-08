@@ -435,7 +435,6 @@ OTA_UPDATE_ERROR,,"มีข้อผิดพลาดในการอัพ�
 UNSUPPORTED_RX,,"ไม่รองรับ RX"
 MAIN_VOLTAGE,,"Main voltage"
 DISPLAY_VOLTAGE_RANGE,,"แสดง Voltage Range"
-LOW_VOLTAGE,,"Voltage ต่ำ"
 RTC_VOLTAGE,,"RTC Voltage"
 UNKNOWN,,"ไม่ทราบ"
 FIRMWARE,,"Firmware"
