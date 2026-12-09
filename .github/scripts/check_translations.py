@@ -40,7 +40,7 @@ REFERENCE_LANGUAGE = "en"
 FIRST_VALUE_COLUMN = 2
 VALUE_COLUMNS = {
     2: "X20 / XE / V20",
-    3: "X18RS / X14 / T14 / V15",
+    3: "X18RS / X18R / TWXLITERII / VX10 / X14 / T14 / V15",
     4: "other radios",
 }
 

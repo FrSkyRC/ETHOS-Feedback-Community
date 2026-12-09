@@ -1,4 +1,4 @@
-String name, String context, X20(...) / XE(S) / V20(PRO), X18RS / X14(...) / T14 / V15, All other radios
+String name, String context, X20 / X20S / X20R / X20RS / X20PRO / X20PROAW / X20HD / X20SHD / XE / XES / XERS / XERSHD / V20 / V20PRO, X18RS / X18R / TWXLITERII / VX10 / X14 / X14S / X14RS / T14 / V15, X18 / X18S / X10 / X10EXPRESS / X12S / TWXLITE / TWXLITES / TWXLITEP
 TRANSLATION_KEY,,"ja",,
 TRANSLATION_NAME,,"日本語",,
 TRANSLATION_FALLBACK_NAME,,"Japanese",,
@@ -19,10 +19,10 @@ UNIT,,"単位",,
 WRITE_LOGS,,"ログ記録",,
 ID,,"ID",,
 CENTER,,"センター",,
-LOCKING_ARM_STRENGTH_P1,,"ロッキングアームの強度 (P1)"
-LOCKING_ARM_STRENGTH_P2,,"ロッキングアームの強度 (P2)"
-FRICTION_D1,,"フリクション (D1)"
-FILTER_TD,,"フィルター (TD / D2)"
+LOCKING_ARM_STRENGTH_P1,,"ロッキングアームの強度 (P1)",,
+LOCKING_ARM_STRENGTH_P2,,"ロッキングアームの強度 (P2)",,
+FRICTION_D1,,"フリクション (D1)",,
+FILTER_TD,,"フィルター (TD / D2)",,
 SUBTRIM,,"サブトリム",,
 PWM_CENTER,,"PWM センター",,
 NORMAL,,"ノーマル",,
@@ -50,8 +50,8 @@ VALUES,,"値",,
 ADD_A_NEW_VALUE,,"新規値追加",,
 ACTIONS,,"アクション",,
 ADD_A_NEW_ACTION,,"新規アクション追加",,
-ADD_A_NEW_LOGIC_SWITCH,,"+ 新規ロジックスイッチ追加"
-ADD_A_NEW_VAR,,"+ 新規変数追加"
+ADD_A_NEW_LOGIC_SWITCH,,"+ 新規ロジックスイッチ追加",,
+ADD_A_NEW_VAR,,"+ 新規変数追加",,
 DURATION_HIGH,,"動作持続時間",,
 RISING_EDGE,,"立ち上がりエッジ",,
 DURING,,"期間中",,
@@ -79,9 +79,9 @@ CHANNEL_RANGE,,"チャンネルレンジ",,
 CH,,"チャネル",,
 OUTPUTS,,"出力",,
 LAST_MODIFICATION,,"最終変更","Last Mod.",
-DESCENDING,,"降順"
-SORT_BY,,"並べ替え..."
-ASCENDING,,"昇順"
+DESCENDING,,"降順",,
+SORT_BY,,"並べ替え...",,
+ASCENDING,,"昇順",,
 CLONE,,"クローン",,
 MODEL_MATCH,,"モデル ID",,
 MODEL_DATA_LOAD,,"モデルデータ読込",,
@@ -138,7 +138,7 @@ POWER_HAS_BEEN_CHANGED_PLEASE_REBIND,,"電源入力が変更されました.\n�
 NO_RESPONSE_FROM_MODULE,,"モジュールからの応答がありません!",,
 POWER,,"パワー",,
 BAUDRATE,,"ボーレート",,
-ARMING_CONDITION,,"アーミング条件"
+ARMING_CONDITION,,"アーミング条件",,
 WAITING_FOR_MODULE,,"モジュール応答待機中...",,
 TX_SETTINGS,,"送信機設定",,
 MIXES,,"ミックス",,
@@ -165,7 +165,7 @@ SET_FAILSAFE,,"フェールセーフ設定",,
 RESET_BIND,,"ペアリング初期化",,
 FACTORY_RESET,,"工場出荷初期化",,
 RF_SYSTEM,,"RF システム",,
-LINKS,,"Links"
+LINKS,,"Links",,
 OWNER_REGISTRATION_ID,,"オーナー登録 ID",,
 SELECT_DEVICE,,"デバイスを選択",,
 REGISTER,,"登録",,
@@ -229,12 +229,12 @@ ROLL,,"ロール",,
 FUNCTION_SWITCHES,,"機能スイッチ",,
 RESET_ALL_MIXES,,"全ミックスをリセット",,
 CREATE_CALCULATED_SENSOR,,"計算センサー作成",,
-DELETE_ALL_SENSORS,,"すべてのセンサーを削除"
+DELETE_ALL_SENSORS,,"すべてのセンサーを削除",,
 CONFIRM_DELETE_SENSORS,,"この操作により全てのセンサーが削除されます.\nよろしいですか?",,
 ON,,"オン",,
 OFF,,"オフ",,
 DISCOVER_NEW_SENSORS,,"新規センサー検索",,
-STOP_DISCOVER,,"検索停止"
+STOP_DISCOVER,,"検索停止",,
 DELETE_ALL,,"全削除",,
 INDIVIDUAL_RSSI_ALERT_PER_BAND,,"バンド毎の個別 RSSI 警告",,
 CREATE_DIY_SENSOR,,"DIY センサー作成",,
@@ -253,9 +253,9 @@ PERCENT,,"パーセント",,
 DESTINATION,,"設定対象",,
 ENABLE,,"有効",,
 NO_FUNCTION_YET_PRESS_ADD_TO_CREATE_ONE,,"特別機能未設定!\n[+]ボタンを押して作成してください.",,
-NO_TRAINER_YET_PRESS_ADD_TO_CREATE_ONE,,"トレーナー未設定!\n[+]ボタンを押して作成してください."
+NO_TRAINER_YET_PRESS_ADD_TO_CREATE_ONE,,"トレーナー未設定!\n[+]ボタンを押して作成してください.",,
 SPECIAL_FUNCTIONS,,"特別機能","特別機能",
-NEW_FUNCTION,,"新しい機能"
+NEW_FUNCTION,,"新しい機能",,
 SF,,"SF",,
 DISABLE,,"無効",,
 ARE_YOU_SURE_YOU_WANT_TO_DELETE_THIS_SPECIAL_FUNCTION,,"この特別機能を削除しますか?",,
@@ -309,7 +309,7 @@ WAITING_FOR_DEVICES,,"デバイスの接続を待っています",,
 LOCAL_NAME,,"ローカル名",,
 SEARCH_DEVICES,,"検索中..",,
 BLUETOOTH_DEVICE_CONNECTED,,"Bluetooth デバイスが接続されました.",,
-NOT_CONNECTED,,"未接続"
+NOT_CONNECTED,,"未接続",,
 CONFIRM_ALLOW_CONNECTION,,"接続を許可しますか?",,
 BLUETOOTH_FIRMWARE_NEEDS_UPDATE,,"Bluetooth ファームウェアのアップデートが必要.",,
 BLUETOOTH_MAINTENANCE,,"Bluetooth メンテナンス",,
@@ -329,9 +329,9 @@ HIGH_SPEED,,"高速スピード",,
 NORMAL_SPEED,,"通常スピード",,
 MODEL,,"モデル",,
 STEERING,,"ステアリング",,
-DUTY_RATIO,,"デューティ比率"
-CYCLE_DURATION,,"サイクル時間"
-RETURN_POSITION,,"復帰位置"
+DUTY_RATIO,,"デューティ比率",,
+CYCLE_DURATION,,"サイクル時間",,
+RETURN_POSITION,,"復帰位置",,
 STEERING_BRAKE,,"ステアリングブレーキ",,
 CHECKLIST,,"チェックリスト",,
 FILE_MANAGER,,"ファイルマネージャー",,
@@ -361,22 +361,22 @@ FUNCTION_SWITCHES_ARE_NOT_IN_SAFE_POSITION,,"機能スイッチは安全位置�
 FAILSAFE_IS_NOT_SET,,"フェイルセーフはまだ設定されていません.",,
 RTC_BATTERY_IS_LOW,,"RTC 電圧低下.",,
 ALWAYS_ON,,"常にオン",,
-ALWAYS_OFF,,"常にオフ"
-REDUCED_POWER,,"Reduced power"
+ALWAYS_OFF,,"常にオフ",,
+REDUCED_POWER,,"Reduced power",,
 YES,,"はい",,
 DIGITAL_RSSI,,"デジタル RSSI",,
 GYRO,,"ジャイロ",,
 GYRO_SWITCHES,,"ジャイロスイッチ",,
 LANGUAGE,,"言語",,
-THEME,,"テーマ"
-LIGHT,,"ライトモード"
-DARK,,"ダークモード"
+THEME,,"テーマ",,
+LIGHT,,"ライトモード",,
+DARK,,"ダークモード",,
 SWITCHES,,"スイッチ",,
 TOP_TOOLBAR,,"トップツールバー",,
 NO,,"いいえ",,
 BRIGHTNESS,,"明るさ",,
 KEYS,,"キー",,
-TOUCH,,"タッチ",
+TOUCH,,"タッチ",,
 WAKE_UP,,"待機解除",,
 DIGITAL_VOLTAGE,,"デジタル電圧",,
 SLEEP,,"待機",,
@@ -405,7 +405,7 @@ SWITCH_MIDDLE_DETECT_DELAY,,"スイッチ中立位置検出遅延時間",,
 DISP_SHORT,,"{DISP_LABEL} 押し",,
 DISP_LONG,,"{DISP_LABEL} 長押し",,
 SWITCH,,"スイッチ",,
-THROTTLE_DEAD_BAND,,"スロットルデッドバンド"
+THROTTLE_DEAD_BAND,,"スロットルデッドバンド",,
 ANALOGS_FILTER,,"アナログフィルター",,
 ANALOGS_CALIBRATION,,"アナログ補正",,
 CONFIRM_CONTINUE,,"続けて実行しますか?",,
@@ -726,10 +726,10 @@ AND,,"AND",,
 OR,,"OR",,
 XOR,,"XOR",,
 SENSORS,,"センサー",,
-SENSORS_MANUFACTURER,,"Sensors manufacturer"
-SETTINGS,,"設定"
-COPY_SETTINGS,,"設定をコピー"
-PASTE_SETTINGS,,"設定を貼り付け"
+SENSORS_MANUFACTURER,,"Sensors manufacturer",,
+SETTINGS,,"設定",,
+COPY_SETTINGS,,"設定をコピー",,
+PASTE_SETTINGS,,"設定を貼り付け",,
 RECEIVERS,,"受信機",,
 SERVOS,,"サーボ",,
 FLIGHT_SAFETY,,"フライト安全",,
@@ -882,11 +882,11 @@ PLACE_RECEIVER_RIGHT,,"受信機端子側を下向き",,
 PLACE_RECEIVER_FORWARD,,"受信機端子側を右向き",,
 PLACE_RECEIVER_BACKWARD,,"受信機端子側を左向き",,
 ADD_A_NEW_WEIGHT,,"+ 新しいウエイト追加",,
-ADD_A_NEW_CONDITION,,"+ 新規条件追加"
+ADD_A_NEW_CONDITION,,"+ 新規条件追加",,
 ADD_A_NEW_CURVE,,"+ 新規カーブ追加",,
 AUDIO,,"オーディオ",,
 VOICE,,"音声",,
-PRIORITY,,"優先順位"
+PRIORITY,,"優先順位",,
 VAR,,"変数",,
 VOLUME,,"音量",,
 SAVE_TO_FLASH,,"フラッシュメモリ保存",,
@@ -953,7 +953,7 @@ AVERAGE,,"平均値",,
 TOTALIZE,,"積算値",,
 CELL,,"セル電圧",,
 CONSUMPTION,,"消費量",,
-CAPACITY,,"容量"
+CAPACITY,,"容量",,
 DISTANCE,,"距離",,
 FALLING_EDGE_OF_SSS_BETWEEN_SSS_AND_SSS,,"%sの↑↓パルス(%s～%s間)",,
 RISING_EDGE_OF_SSS_DURING_SSS,,"%s発生後 %sの↑エッジ",,
@@ -1068,13 +1068,13 @@ COMPETITION_OPTION,,"コンペティションモード(RSSI とバッテリー�
 CONFIRM_SSS_USED_BY_SSS,,"Bluetooth は%sにより使用中ですが,この操作より停止されます.\nよろしいですか?",,
 BOTH_MODULES,,"両モジュール",,
 SPORT_CONNECTOR,,"S.Port コネクタ",,
-TELEMETRY_FORWARDING,,"テレメトリ転送"
-SPORT_CONNECTOR_POWER,,"S.Port コネクタパワー出力 (5V)"
-FBUS_VIA_SPORT_CONNECTOR,,"S.Portコネクター経由のFBUS通信"
+TELEMETRY_FORWARDING,,"テレメトリ転送",,
+SPORT_CONNECTOR_POWER,,"S.Port コネクタパワー出力 (5V)",,
+FBUS_VIA_SPORT_CONNECTOR,,"S.Portコネクター経由のFBUS通信",,
 TRAINER_CABLE,,"トレーナーケーブル",,
 BLUETOOTH,,"Bluetooth",,
-ACTIVELOOK_GLASSES,,"ActiveLook グラス"
-GLASSES,,"グラス"
+ACTIVELOOK_GLASSES,,"ActiveLook グラス",,
+GLASSES,,"グラス",,
 LUA_TASKS,,"Lua タスク",,
 LUA_SOURCES,,"Lua ソース",,
 MISSING_SCRIPT_FILE,,"スクリプトファイルなし",,
@@ -1085,8 +1085,8 @@ FILE_PATH,,"ファイルパス",,
 TEXT,,"テキスト",,
 DOCUMENTS,,"ドキュメント",,
 USB_MODE_PRESELECTION,,"USB モード事前選択",,
-SHUTDOWN_DELAY,,"Shutdown delay"
-DEVELOPER_MODE,,"開発者モード"
+SHUTDOWN_DELAY,,"Shutdown delay",,
+DEVELOPER_MODE,,"開発者モード",,
 USB_MODE,,"USB モード",,
 JOYSTICK,,"ジョイスティック",,
 EXTERNAL_CONTROL,,"外部制御",,
@@ -1186,77 +1186,77 @@ POT_GAP,,"ポットギャップ",,
 EDITABLE_SRV_DDD_VELOCITY,,"SRV%d 電圧",,
 EDITABLE_SRV_DDD_STATE,,"SRV%d 状態",,
 EDITABLE_SRV_DDD_POS,,"SRV%d 位置",,
-GEAR_CHANNEL,,"ギアチャンネル"
-GEAR_OPERATING_VOLTAGE,,"ギア動作電圧"
-DOOR_OPERATING_VOLTAGE,,"ドア動作電圧"
-REAR_DOOR_MODE,,"レアドアモード"
-NOSE_DOOR_MODE,,"ノーズドアモード"
-LEFT_GEAR_STALL_CURRENT,,"左ギアストール電流"
-RIGHT_GEAR_STALL_CURRENT,,"右ギアストール電流"
-NOSE_GEAR_STALL_CURRENT,,"ノーズギアストール電流"
-LEFT_GEAR_INVERT,,"左ギア反転"
-RIGHT_GEAR_INVERT,,"左ギア反転"
-NOSE_GEAR_INVERT,,"ノーズギア反転"
-DOOR_SPEED,,"ドアスピード"
-NOSE_DOOR_CLOSE_VALUE,,"ノーズドアクローズ値"
-NOSE_DOOR_OPEN_VALUE,,"ノーズドアオープン値"
-RIGHT_DOOR_CLOSE_VALUE,,"右ドアクローズ値"
-RIGHT_DOOR_OPEN_VALUE,,"右ドアオープン値"
-LEFT_DOOR_CLOSE_VALUE,,"左アクローズ値"
-LEFT_DOOR_OPEN_VALUE,,"左ドアオープン値"
-DELAY_AFTER_DOOR_OPEN,,"ドアオープンディレイ"
-DELAY_BEFORE_DOOR_CLOSE,,"ドアクローズディレイ"
-DOORS_CALIBRATION,"None","ドア補正"
-DOORS_POSITIONS_RESET,"None","ドア位置リセット"
-RESET_DOORS_POSITIONS,,"ドア位置リセット"
-BRAKE_CHANNEL,,"ブレーキチャンネル"
-BRAKE_OPERATING_VOLTAGE,,"ブレーキ動作電圧"
-RIGHT_BRAKE_FORCE,,右ブレーキ力"
-LEFT_BRAKE_FORCE,,"左ブレーキ力"
-BRAKE_VELOCITY_THRESHOLD,,"ブレーキ速度閾値"
-GEAR_UP_BRAKE_FORCE,,"ギアアップブレーキ力"
-BRAKE_STABILIZER_WEIGHT,,"ブレーキスタビライズウエイト"
-STEERING_CHANNEL,,"ステアリングチャンネル"
-STEERING_RANGE,,"ステアリングレンジ"
-HEADING_HOLD,,"針路保持"
-STABILIZED,,"スタビライズ"
-STEERING_STABILIZER_MODE,,"ブレーキスタビライズモード"
-STEERING_STABILIZER_GAIN,,"ステアリングゲイン"
-STEERING_STABILIZER_DIRECTION,,"ステアリングスタビライズ方向"
-STEERING_TRIM,,"ステアリングトリム"
-STALL_CURRENT,,"ストール電流"
-END_CALIBRATION,,"補正完了"
-END_CALIBRATION_MESSAGE,,"補正完了中,ダイアログが閉じるまでお待ちください..."
-PGC_CALIBRATE_MESSAGE,,"補正ボタンを押下して調整を開始してください.\nPGCのリアルタイム状態表示によって「停止」を押してください."
-STOP,,"停止"
-NOSE_DOOR,,"ノーズドア"
-LEFT_DOOR,,"左ドア"
-RIGHT_DOOR,,"右ドア"
-CALIBRATE_CLOSE_POSITION,,"クローズ位置補正"
-CALIBRATE_OPEN_POSITION,,"オープン位置補正"
-SEQUENCER,,"シーケンサー"
-LOOP_MODE,,"ループモード"
-FORWARD_CONDITION,,"フォワード実行条件"
-FORWARD_DURATION,,"フォワード実行期間"
-BACKWARD_CONDITION,,"リバース実行条件"
-BACKWARD_DURATION,,"リバース実行期間"
-EARLY,,"打ち切り"
-ADD_A_NEW_OUTPUT,,"+ 新規出力追加"
-REMOVE_OUTPUT,,"出力削除"
-EDIT_CURVE,,"カーブ編集"
-ADD_A_BACKWARD_CURVE,,"リバースカーブ追加"
-USE_ONLY_ONE_CURVE,,"単一カーブのみを使用"
-EDIT_BACKWARD_CURVE,,"リバースカーブ編集"
-EDIT_FORWARD_CURVE,,"フォワードカーブ編集"
-TRIM_T1_CW,,"T1 CW"
-TRIM_T1_CCW,,"T1 CCW"
-TRIM_T2_CW,,"T2 CW"
-TRIM_T2_CCW,,"T2 CCW"
-TRIM_T3_CW,,"T3 CW"
-TRIM_T3_CCW,,"T3 CCW"
-TRIM_T4_CW,,"T4 CW"
-TRIM_T4_CCW,,"T4 CCW"
-TRIM_T5_POS,,"T5 +"
-TRIM_T5_NEG,,"T5 -"
-TRIM_T6_POS,,"T6 +"
-TRIM_T6_NEG,,"T6 -"
+GEAR_CHANNEL,,"ギアチャンネル",,
+GEAR_OPERATING_VOLTAGE,,"ギア動作電圧",,
+DOOR_OPERATING_VOLTAGE,,"ドア動作電圧",,
+REAR_DOOR_MODE,,"レアドアモード",,
+NOSE_DOOR_MODE,,"ノーズドアモード",,
+LEFT_GEAR_STALL_CURRENT,,"左ギアストール電流",,
+RIGHT_GEAR_STALL_CURRENT,,"右ギアストール電流",,
+NOSE_GEAR_STALL_CURRENT,,"ノーズギアストール電流",,
+LEFT_GEAR_INVERT,,"左ギア反転",,
+RIGHT_GEAR_INVERT,,"左ギア反転",,
+NOSE_GEAR_INVERT,,"ノーズギア反転",,
+DOOR_SPEED,,"ドアスピード",,
+NOSE_DOOR_CLOSE_VALUE,,"ノーズドアクローズ値",,
+NOSE_DOOR_OPEN_VALUE,,"ノーズドアオープン値",,
+RIGHT_DOOR_CLOSE_VALUE,,"右ドアクローズ値",,
+RIGHT_DOOR_OPEN_VALUE,,"右ドアオープン値",,
+LEFT_DOOR_CLOSE_VALUE,,"左アクローズ値",,
+LEFT_DOOR_OPEN_VALUE,,"左ドアオープン値",,
+DELAY_AFTER_DOOR_OPEN,,"ドアオープンディレイ",,
+DELAY_BEFORE_DOOR_CLOSE,,"ドアクローズディレイ",,
+DOORS_CALIBRATION,"None","ドア補正",,
+DOORS_POSITIONS_RESET,"None","ドア位置リセット",,
+RESET_DOORS_POSITIONS,,"ドア位置リセット",,
+BRAKE_CHANNEL,,"ブレーキチャンネル",,
+BRAKE_OPERATING_VOLTAGE,,"ブレーキ動作電圧",,
+RIGHT_BRAKE_FORCE,,右ブレーキ力",,
+LEFT_BRAKE_FORCE,,"左ブレーキ力",,
+BRAKE_VELOCITY_THRESHOLD,,"ブレーキ速度閾値",,
+GEAR_UP_BRAKE_FORCE,,"ギアアップブレーキ力",,
+BRAKE_STABILIZER_WEIGHT,,"ブレーキスタビライズウエイト",,
+STEERING_CHANNEL,,"ステアリングチャンネル",,
+STEERING_RANGE,,"ステアリングレンジ",,
+HEADING_HOLD,,"針路保持",,
+STABILIZED,,"スタビライズ",,
+STEERING_STABILIZER_MODE,,"ブレーキスタビライズモード",,
+STEERING_STABILIZER_GAIN,,"ステアリングゲイン",,
+STEERING_STABILIZER_DIRECTION,,"ステアリングスタビライズ方向",,
+STEERING_TRIM,,"ステアリングトリム",,
+STALL_CURRENT,,"ストール電流",,
+END_CALIBRATION,,"補正完了",,
+END_CALIBRATION_MESSAGE,,"補正完了中,ダイアログが閉じるまでお待ちください...",,
+PGC_CALIBRATE_MESSAGE,,"補正ボタンを押下して調整を開始してください.\nPGCのリアルタイム状態表示によって「停止」を押してください.",,
+STOP,,"停止",,
+NOSE_DOOR,,"ノーズドア",,
+LEFT_DOOR,,"左ドア",,
+RIGHT_DOOR,,"右ドア",,
+CALIBRATE_CLOSE_POSITION,,"クローズ位置補正",,
+CALIBRATE_OPEN_POSITION,,"オープン位置補正",,
+SEQUENCER,,"シーケンサー",,
+LOOP_MODE,,"ループモード",,
+FORWARD_CONDITION,,"フォワード実行条件",,
+FORWARD_DURATION,,"フォワード実行期間",,
+BACKWARD_CONDITION,,"リバース実行条件",,
+BACKWARD_DURATION,,"リバース実行期間",,
+EARLY,,"打ち切り",,
+ADD_A_NEW_OUTPUT,,"+ 新規出力追加",,
+REMOVE_OUTPUT,,"出力削除",,
+EDIT_CURVE,,"カーブ編集",,
+ADD_A_BACKWARD_CURVE,,"リバースカーブ追加",,
+USE_ONLY_ONE_CURVE,,"単一カーブのみを使用",,
+EDIT_BACKWARD_CURVE,,"リバースカーブ編集",,
+EDIT_FORWARD_CURVE,,"フォワードカーブ編集",,
+TRIM_T1_CW,,"T1 CW",,
+TRIM_T1_CCW,,"T1 CCW",,
+TRIM_T2_CW,,"T2 CW",,
+TRIM_T2_CCW,,"T2 CCW",,
+TRIM_T3_CW,,"T3 CW",,
+TRIM_T3_CCW,,"T3 CCW",,
+TRIM_T4_CW,,"T4 CW",,
+TRIM_T4_CCW,,"T4 CCW",,
+TRIM_T5_POS,,"T5 +",,
+TRIM_T5_NEG,,"T5 -",,
+TRIM_T6_POS,,"T6 +",,
+TRIM_T6_NEG,,"T6 -",,
