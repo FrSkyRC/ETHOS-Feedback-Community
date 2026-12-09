@@ -516,7 +516,7 @@
         "UpdateSuccess": "Aktualizácia ukončená",
         "OpenSerialPortFailed": "Nepodarilo sa otvoriť sériový port. Prosím skontrolujte ovládač portu!",
         "SelectFirmwareFile": "Vyberte súbor firmvéru",
-        "OperationDidNotStart": "The operation did not start"
+        "OperationDidNotStart": "Operácia nebola spustená"
     },
     "Components": {
         "ChooseVideo": {

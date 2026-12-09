@@ -1,4 +1,4 @@
-String name, String context, X20(...) / XE(S) / V20(PRO), X18RS / X14(...) / T14 / V15, All other radios
+String name, String context, X20 / X20S / X20R / X20RS / X20PRO / X20PROAW / X20HD / X20SHD / XE / XES / XERS / XERSHD / V20 / V20PRO, X18RS / X18R / TWXLITERII / VX10 / X14 / X14S / X14RS / T14 / V15, X18 / X18S / X10 / X10EXPRESS / X12S / TWXLITE / TWXLITES / TWXLITEP
 TRANSLATION_KEY,,he,,
 TRANSLATION_NAME,,תירבע,,
 TRANSLATION_FALLBACK_NAME,,Hebrew,,
@@ -52,7 +52,7 @@ ADD_A_NEW_VALUE,,שדח ךרע ףסוה,,
 ACTIONS,,תולועפ,,
 ADD_A_NEW_ACTION,,השדח הלועפ ףסוה,,
 ADD_A_NEW_LOGIC_SWITCH,,יגול קספמ ףסוה,,
-ADD_A_NEW_VAR,,"+ Add a new var"
+ADD_A_NEW_VAR,,"+ Add a new var",,
 DURATION_HIGH,,ליעפ ןמז ךשמ,,
 RISING_EDGE,,הלעמל הציפק,,
 DURING,,ןמזב,,
@@ -229,7 +229,7 @@ ROLL,,Roll,,
 FUNCTION_SWITCHES,,םיילנויצקנופ םיגתמ,,
 RESET_ALL_MIXES,,םירסקימה לכ תא ספא,,
 CREATE_CALCULATED_SENSOR,,בשוחמ ןשייח רוצ,,
-DELETE_ALL_SENSORS,,"Delete all sensors"
+DELETE_ALL_SENSORS,,"Delete all sensors",,
 CONFIRM_DELETE_SENSORS,,? חוטב ךנה םאה \n. ורסוי םינשייחה לכ,,
 ON,,לעפומ,,
 OFF,,יובכ,,
@@ -362,21 +362,21 @@ FAILSAFE_IS_NOT_SET,,רדגומ אל ףייסלייפ,,
 RTC_BATTERY_IS_LOW,,הכומנ יוביג תללוס,,
 ALWAYS_ON,,קלוד דימת,,
 ALWAYS_OFF,,יובכ דימת,,
-REDUCED_POWER,,"Reduced power"
+REDUCED_POWER,,"Reduced power",,
 YES,,ןכ,,
 DIGITAL_RSSI,,ילטיגיד RSSI,,
 GYRO,,ורי'ג,,
 GYRO_SWITCHES,,ורי'ג יקספמ,,
 LANGUAGE,,הפש,,
 THEME,, אשונ תכרע,,
-LIGHT,,"Light"
-DARK,,"Dark"
+LIGHT,,"Light",,
+DARK,,"Dark",,
 SWITCHES,,םיגתמ,,
 TOP_TOOLBAR,,ןוילע םילכ לגרס,,
 NO,,אל,,
 BRIGHTNESS,,תוריהב,,
 KEYS,,םינצחל,,
-TOUCH,,"מגע",
+TOUCH,,"מגע",,
 WAKE_UP,,תוררועתה,,
 DIGITAL_VOLTAGE,,תילטיגיד הגוצת,,
 SLEEP,,הניש,,
@@ -738,7 +738,7 @@ AND,,ו,,
 OR,,וא,,
 XOR,,XOR,,
 SENSORS,,םינשייח,,
-SENSORS_MANUFACTURER,,"Sensors manufacturer"
+SENSORS_MANUFACTURER,,"Sensors manufacturer",,
 SETTINGS,,תורדגה,,
 COPY_SETTINGS,,תורדגה קתעה,,
 PASTE_SETTINGS,,תורדגה קבדה,,
@@ -877,8 +877,8 @@ STRENGTH,,המצוע,,
 AM,,AM,,
 PM,,PM,,
 PLAY_VARIO,,וירו ארקה,,
-LED,,"LED",
-CONSTANT,,"Constant",
+LED,,"LED",,
+CONSTANT,,"Constant",,
 RF_ALWAYS_OFF,,יובכ דימת היהי רודישה - דחוימ בצמ,,
 STAB_FUNC,,בוציי תייצקנופ,,
 RX_PROTOCOL,,טלקמ לוקוטורפ,,
@@ -1128,8 +1128,8 @@ FILE_PATH,,ץבוק ביתנ,,
 TEXT,,טסקט,,
 DOCUMENTS,,םיכמסמ,,
 USB_MODE_PRESELECTION,,דומ לש שארמ הריחב USB,,
-SHUTDOWN_DELAY,,"Shutdown delay"
-DEVELOPER_MODE,,"חתפמ בצמ"
+SHUTDOWN_DELAY,,"Shutdown delay",,
+DEVELOPER_MODE,,"חתפמ בצמ",,
 USB_MODE,,דומ USB,,
 JOYSTICK,,קיטסיו'ג,,
 EXTERNAL_CONTROL,,תינוציח הטילש,,
@@ -1292,38 +1292,38 @@ ADD_A_BACKWARD_CURVE,,ירוחא ףרג ףסוה,,
 USE_ONLY_ONE_CURVE,,דבלב דחא ףרגב שמתסה,,
 EDIT_BACKWARD_CURVE,,ירוחא ףרג ךורע,,
 EDIT_FORWARD_CURVE,,ימדק ףרג ךורע,,
-TRIM_T1_CW,,"T1 CW"
-TRIM_T1_CCW,,"T1 CCW"
-TRIM_T2_CW,,"T2 CW"
-TRIM_T2_CCW,,"T2 CCW"
-TRIM_T3_CW,,"T3 CW"
-TRIM_T3_CCW,,"T3 CCW"
-TRIM_T4_CW,,"T4 CW"
-TRIM_T4_CCW,,"T4 CCW"
-TRIM_T5_POS,,"T5 +"
-TRIM_T5_NEG,,"T5 -"
-TRIM_T6_POS,,"T6 +"
-TRIM_T6_NEG,,"T6 -"
-ANGLE_SENSOR,,"תיווז ןשייח"
-REFERENCE_SENSOR,,"סוחיי ןשייח"
-SEARCHING_ANGLE_SENSOR,,"תיווזה ןשייח תא שפחמ"
-CONNECTING_ANGLE_SENSOR,,"תיווזה ןשייחל רבחתמ"
-READING_ANGLE_SENSOR,,"תיווזה ןשייח תא ארוק"
-BALANCE_MOVING,,"העונת"
-BALANCE_MEASURING,,"הדידמ"
-BALANCE_ADJUSTING,,"ןונוויכ"
-POINT_DDD_OF_DDD,,"%d/%d הדוקנ"
-PLACE_SENSOR_ON_REFERENCE_SURFACE,,"סוחייה חטשמ לע ןשייחה תא חנה"
-PLACE_SENSOR_ON_SURFACE_DDD_OF_DDD,,"%d/%d חטשמ לע ןשייחה תא חנה"
-IDENTIFYING_MOVING_CHANNEL,,"ענה ץורעה תא ההזמ"
-NO_ANGLE_CHANGE_DETECTED,,"תיווזב יוניש ההוז אל"
-SENSOR_FOLLOWS_NO_CHANNEL,,"?זזוה םאה ,רחא ץורע ףא רחא בקוע וניא ןשייחה"
-ANGLE_SENSOR_LOST,,"דבא תיווזה ןשייח"
-BALANCE_POINTS_NOT_ADJUSTED,,"םודאב תוגצומ ןה ,ונווכ אל תודוקנהמ קלח"
-NO_BALANCE_CURVE,,"ןוזיא ףרג ןיא"
-NO_ANGLE_SENSOR_FOUND,,"תיווז ןשייח אצמנ אל"
-BLUETOOTH_SEARCH_TIMEOUT,,"Bluetooth שופיח ןמז םת"
-DDD_ANGLE_SENSORS_FOUND_DDD_NEEDED,,"%d םישרדנ ,תיווז ינשייח %d ואצמנ"
-ANGLE_SENSOR_PLACEMENT,,".הז רחא הזב ויפל ונזואי םיחטשמה ראש .זוזי אל אוה :סוחייה ,ןושארה חטשמה לע תיווזה ןשייח תא חנה"
-QUESTION_REFERENCE_SENSOR,,".תודידמל ועירפי אלש ידכ סוטמה תועונת תא דדומ אוה ?סוחייכ ףנכה לע קבדומ ינש תיווז ןשייח םאה"
-BALANCE_DONE,,"םלשוה ןוזיאה"
+TRIM_T1_CW,,"T1 CW",,
+TRIM_T1_CCW,,"T1 CCW",,
+TRIM_T2_CW,,"T2 CW",,
+TRIM_T2_CCW,,"T2 CCW",,
+TRIM_T3_CW,,"T3 CW",,
+TRIM_T3_CCW,,"T3 CCW",,
+TRIM_T4_CW,,"T4 CW",,
+TRIM_T4_CCW,,"T4 CCW",,
+TRIM_T5_POS,,"T5 +",,
+TRIM_T5_NEG,,"T5 -",,
+TRIM_T6_POS,,"T6 +",,
+TRIM_T6_NEG,,"T6 -",,
+ANGLE_SENSOR,,"תיווז ןשייח",,
+REFERENCE_SENSOR,,"סוחיי ןשייח",,
+SEARCHING_ANGLE_SENSOR,,"תיווזה ןשייח תא שפחמ",,
+CONNECTING_ANGLE_SENSOR,,"תיווזה ןשייחל רבחתמ",,
+READING_ANGLE_SENSOR,,"תיווזה ןשייח תא ארוק",,
+BALANCE_MOVING,,"העונת",,
+BALANCE_MEASURING,,"הדידמ",,
+BALANCE_ADJUSTING,,"ןונוויכ",,
+POINT_DDD_OF_DDD,,"%d/%d הדוקנ",,
+PLACE_SENSOR_ON_REFERENCE_SURFACE,,"סוחייה חטשמ לע ןשייחה תא חנה",,
+PLACE_SENSOR_ON_SURFACE_DDD_OF_DDD,,"%d/%d חטשמ לע ןשייחה תא חנה",,
+IDENTIFYING_MOVING_CHANNEL,,"ענה ץורעה תא ההזמ",,
+NO_ANGLE_CHANGE_DETECTED,,"תיווזב יוניש ההוז אל",,
+SENSOR_FOLLOWS_NO_CHANNEL,,"?זזוה םאה ,רחא ץורע ףא רחא בקוע וניא ןשייחה",,
+ANGLE_SENSOR_LOST,,"דבא תיווזה ןשייח",,
+BALANCE_POINTS_NOT_ADJUSTED,,"םודאב תוגצומ ןה ,ונווכ אל תודוקנהמ קלח",,
+NO_BALANCE_CURVE,,"ןוזיא ףרג ןיא",,
+NO_ANGLE_SENSOR_FOUND,,"תיווז ןשייח אצמנ אל",,
+BLUETOOTH_SEARCH_TIMEOUT,,"Bluetooth שופיח ןמז םת",,
+DDD_ANGLE_SENSORS_FOUND_DDD_NEEDED,,"%d םישרדנ ,תיווז ינשייח %d ואצמנ",,
+ANGLE_SENSOR_PLACEMENT,,".הז רחא הזב ויפל ונזואי םיחטשמה ראש .זוזי אל אוה :סוחייה ,ןושארה חטשמה לע תיווזה ןשייח תא חנה",,
+QUESTION_REFERENCE_SENSOR,,".תודידמל ועירפי אלש ידכ סוטמה תועונת תא דדומ אוה ?סוחייכ ףנכה לע קבדומ ינש תיווז ןשייח םאה",,
+BALANCE_DONE,,"םלשוה ןוזיאה",,
