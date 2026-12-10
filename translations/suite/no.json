@@ -594,7 +594,7 @@
         "SourceLocal": "Lokal fil",
         "NoBootloaders": "Ingen 'Bootloader' funnet på denne serveren.",
         "BootloaderLoading": "Laster 'Bootloadere' ...",
-        "ConnectDfuDevice": "Connect DFU device"
+        "ConnectDfuDevice": "Koble til DFU enhet"
     },
     "DownloadCenter": {
         "DownloadCenter": "FrSky produktliste",
