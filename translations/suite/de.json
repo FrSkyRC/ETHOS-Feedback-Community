@@ -594,7 +594,7 @@
         "SourceLocal": "Lokale Datei",
         "NoBootloaders": "Auf diesem Server wurde kein Bootloader gefunden.",
         "BootloaderLoading": "Lade Bootloader...",
-        "ConnectDfuDevice": "Connect DFU device"
+        "ConnectDfuDevice": "DFU-Gerät anschließen"
     },
     "DownloadCenter": {
         "DownloadCenter": "FrSky-Produktliste",
