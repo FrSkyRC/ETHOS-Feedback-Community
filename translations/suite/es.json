@@ -593,7 +593,8 @@
         "DriverInstalled": "Instalado el driver del DFU. Se utilizará cuando se conecte un dispositivo en modo DFU.",
         "SourceLocal": "Archivo local",
         "NoBootloaders": "No se ha encontrado un bootloader en este servidor.",
-        "BootloaderLoading": "Cargando bootloaders ..."
+        "BootloaderLoading": "Cargando bootloaders ...",
+        "ConnectDfuDevice": "Connect DFU device"
     },
     "DownloadCenter": {
         "DownloadCenter": "Lista de productos FrSky",

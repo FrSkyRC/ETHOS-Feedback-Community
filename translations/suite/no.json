@@ -593,7 +593,8 @@
         "DriverInstalled": "DFU driver installert. Den vil brukes når en enhet blir tilkoblet i DFU modus.",
         "SourceLocal": "Lokal fil",
         "NoBootloaders": "Ingen 'Bootloader' funnet på denne serveren.",
-        "BootloaderLoading": "Laster 'Bootloadere' ..."
+        "BootloaderLoading": "Laster 'Bootloadere' ...",
+        "ConnectDfuDevice": "Connect DFU device"
     },
     "DownloadCenter": {
         "DownloadCenter": "FrSky produktliste",

@@ -593,7 +593,8 @@
         "DriverInstalled": "DFU driver nainstalován. Bude použit, když se zařízení připojí v režimu DFU.",
         "SourceLocal": "Místní soubor",
         "NoBootloaders": "Na tomto serveru nebyl nalezen žádný bootloader.",
-        "BootloaderLoading": "Načítání bootloaderů ..."
+        "BootloaderLoading": "Načítání bootloaderů ...",
+        "ConnectDfuDevice": "Connect DFU device"
     },
     "DownloadCenter": {
         "DownloadCenter": "Seznam produktů FrSky",

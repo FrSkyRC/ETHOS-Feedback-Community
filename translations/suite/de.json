@@ -593,7 +593,8 @@
         "DriverInstalled": "DFU-Treiber installiert. Er kommt zum Einsatz, wenn ein Gerät im DFU-Modus angeschlossen wird.",
         "SourceLocal": "Lokale Datei",
         "NoBootloaders": "Auf diesem Server wurde kein Bootloader gefunden.",
-        "BootloaderLoading": "Lade Bootloader..."
+        "BootloaderLoading": "Lade Bootloader...",
+        "ConnectDfuDevice": "Connect DFU device"
     },
     "DownloadCenter": {
         "DownloadCenter": "FrSky-Produktliste",
