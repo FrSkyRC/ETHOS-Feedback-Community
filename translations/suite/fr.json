@@ -838,6 +838,29 @@
                 "bottom-up": "de bas en haut",
                 "progressive": "progressif",
                 "baseline": "standard"
+            },
+            "Clipboard": {
+                "Copy": "Copier",
+                "Paste": "Coller",
+                "Copied": "Copié dans le presse-papiers : collez-le dans la même liste d'un autre modèle.",
+                "CopyFailed": "Impossible d'écrire dans le presse-papiers.",
+                "PasteFailed": "Impossible de lire le presse-papiers : autorisez son accès dans le navigateur.",
+                "NothingToPaste": "Le presse-papiers ne contient pas d'élément copié depuis l'éditeur de modèle.",
+                "WrongKind": "Le presse-papiers contient un élément « {{copied}} », il ne peut pas être collé comme « {{here}} ».",
+                "NoRoom": "Plus de place dans ce modèle pour un autre élément « {{item}} ».",
+                "Pasted": "Collé à la fin de la liste.",
+                "MissingReference": "Erreur : il fait référence à « {{kind}} {{name}} » qui n'existe pas dans ce modèle.",
+                "CheckReferences": "Vérifiez ce à quoi il fait référence, ce n'est peut-être pas le même élément que dans le premier modèle : {{names}}.",
+                "Items": {
+                    "Timer": "timer",
+                    "LogicSwitch": "inter logique",
+                    "Mix": "mixage",
+                    "Function": "fonction spéciale",
+                    "Curve": "courbe",
+                    "Variable": "variable",
+                    "FlightMode": "mode de vol"
+                },
+                "CopyTooltip": "Copier cet élément dans le presse-papiers"
             }
         },
         "ModelImport": {

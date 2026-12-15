@@ -305,8 +305,8 @@
             "ModelType": "Modell-Typ",
             "Glider": "Segler",
             "Multi": "Copter",
-            "Car": "Auto",
-            "Boat": "Boot",
+            "Car": "Car",
+            "Boat": "Boat",
             "Other": "Andere",
             "Ailerons": "Querruder",
             "Flaps": "Klappen",
@@ -838,7 +838,30 @@
             "ModelApplied": "Modell angewendet",
             "ApplyFailed": "Modell konnte nicht angewendet werden",
             "ApplyFailedReason": "Modell konnte nicht angewendet werden: {{error}}",
-            "ModuleN": "Modul {{number}}"
+            "ModuleN": "Modul {{number}}",
+            "Clipboard": {
+                "Copy": "Kopieren",
+                "Paste": "Einfügen",
+                "Copied": "In die Zwischenablage kopiert: In dieselbe Liste eines anderen Modells einfügen.",
+                "CopyFailed": "Die Zwischenablage kann nicht beschrieben werden.",
+                "PasteFailed": "Die Zwischenablage kann nicht gelesen werden: Erlauben Sie den Zugriff im Browser.",
+                "NothingToPaste": "Die Zwischenablage enthält kein aus dem Modelleditor kopiertes Element.",
+                "WrongKind": "Die Zwischenablage enthält: {{copied}}. Einfügen als {{here}} nicht möglich.",
+                "NoRoom": "Kein Platz mehr in diesem Modell für: {{item}}.",
+                "Pasted": "Am Ende der Liste eingefügt.",
+                "MissingReference": "Fehler: Verweis auf {{kind}} {{name}} (in diesem Modell nicht vorhanden).",
+                "CheckReferences": "Prüfen Sie die Verweise, es ist evtl. nicht dasselbe Element wie im ersten Modell: {{names}}.",
+                "CopyTooltip": "Dieses Element in die Zwischenablage kopieren",
+                "Items": {
+                    "Timer": "Stoppuhr",
+                    "LogicSwitch": "Logischer Schalter",
+                    "Mix": "Mischer",
+                    "Function": "Spezialfunktion",
+                    "Curve": "Kurve",
+                    "Variable": "Variable",
+                    "FlightMode": "Flugphase"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Erweitert",

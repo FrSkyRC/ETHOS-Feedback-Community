@@ -949,7 +949,30 @@
             "Minimum": "מינימום",
             "Maximum": "מקסימום",
             "Sensor": "חיישן",
-            "PauseCondition": "תנאי השהיה"
+            "PauseCondition": "תנאי השהיה",
+            "Clipboard": {
+                "Copy": "העתק",
+                "Paste": "הדבק",
+                "Copied": "הועתק ללוח: הדביקו אותו באותה רשימה במודל אחר.",
+                "CopyFailed": "לא ניתן לכתוב ללוח.",
+                "PasteFailed": "לא ניתן לקרוא את הלוח: אפשרו גישה בדפדפן.",
+                "NothingToPaste": "הלוח אינו מכיל רכיב שהועתק מעורך המודלים.",
+                "WrongKind": "הלוח מכיל: {{copied}}. לא ניתן להדביק כ{{here}}.",
+                "NoRoom": "אין עוד מקום במודל זה עבור: {{item}}.",
+                "Pasted": "הודבק בסוף הרשימה.",
+                "MissingReference": "שגיאה: הפניה אל {{kind}} {{name}} (לא קיים במודל זה).",
+                "CheckReferences": "בדקו את ההפניות, ייתכן שזה לא אותו רכיב כמו במודל הראשון: {{names}}.",
+                "CopyTooltip": "העתק רכיב זה ללוח",
+                "Items": {
+                    "Timer": "טיימר",
+                    "LogicSwitch": "מתג לוגי",
+                    "Mix": "מיקס",
+                    "Function": "פונקציה מיוחדת",
+                    "Curve": "עקומה",
+                    "Variable": "משתנה",
+                    "FlightMode": "מצב טיסה"
+                }
+            }
         },
         "ModelImport": {
             "Channel": "ערוץ",

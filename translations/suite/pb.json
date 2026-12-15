@@ -838,7 +838,30 @@
             "ModelApplied": "Modelo aplicado",
             "ApplyFailed": "Falha ao aplicar o modelo",
             "ApplyFailedReason": "Falha ao aplicar o modelo: {{error}}",
-            "ModuleN": "Módulo {{number}}"
+            "ModuleN": "Módulo {{number}}",
+            "Clipboard": {
+                "Copy": "Copiar",
+                "Paste": "Colar",
+                "Copied": "Copiado para a área de transferência: cole na mesma lista de outro modelo.",
+                "CopyFailed": "Não foi possível gravar na área de transferência.",
+                "PasteFailed": "Não foi possível ler a área de transferência: permita o acesso no navegador.",
+                "NothingToPaste": "A área de transferência não contém nenhum elemento copiado do editor de modelos.",
+                "WrongKind": "A área de transferência contém: {{copied}}. Não pode ser colado como {{here}}.",
+                "NoRoom": "Não há mais espaço neste modelo para: {{item}}.",
+                "Pasted": "Colado no fim da lista.",
+                "MissingReference": "Erro: referência a {{kind}} {{name}} (não existe neste modelo).",
+                "CheckReferences": "Verifique as referências, pode não ser o mesmo elemento do primeiro modelo: {{names}}.",
+                "CopyTooltip": "Copiar este elemento para a área de transferência",
+                "Items": {
+                    "Timer": "temporizador",
+                    "LogicSwitch": "chave lógica",
+                    "Mix": "mixagem",
+                    "Function": "função especial",
+                    "Curve": "curva",
+                    "Variable": "variável",
+                    "FlightMode": "modo de voo"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Advanced",

@@ -645,7 +645,30 @@
             "ModelApplied": "Model applied",
             "ApplyFailed": "Failed to apply model",
             "ApplyFailedReason": "Failed to apply model: {{error}}",
-            "ModuleN": "Module {{number}}"
+            "ModuleN": "Module {{number}}",
+            "Clipboard": {
+                "Copy": "Copy",
+                "Paste": "Paste",
+                "Copied": "Copied to the clipboard: paste it in the same list of another model.",
+                "CopyFailed": "The clipboard can't be written.",
+                "PasteFailed": "The clipboard can't be read: allow the access to it in the browser.",
+                "NothingToPaste": "The clipboard doesn't hold an element copied from the model editor.",
+                "WrongKind": "The clipboard holds a {{copied}}, it can't be pasted as a {{here}}.",
+                "NoRoom": "No room left in this model for another {{item}}.",
+                "Pasted": "Pasted at the end of the list.",
+                "MissingReference": "Error: it refers to {{kind}} {{name}}, which this model doesn't have.",
+                "CheckReferences": "Check what it refers to, it may not be the same element as in the first model: {{names}}.",
+                "Items": {
+                    "Timer": "timer",
+                    "LogicSwitch": "logic switch",
+                    "Mix": "mix",
+                    "Function": "special function",
+                    "Curve": "curve",
+                    "Variable": "variable",
+                    "FlightMode": "flight mode"
+                },
+                "CopyTooltip": "Copy this element to the clipboard"
+            }
         },
         "ModelImport": {
             "Channel": "Channel",

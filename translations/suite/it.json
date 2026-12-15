@@ -838,7 +838,30 @@
             "ModelApplied": "Modello applicato",
             "ApplyFailed": "Impossibile applicare il modello",
             "ApplyFailedReason": "Impossibile applicare il modello: {{error}}",
-            "ModuleN": "Modulo {{number}}"
+            "ModuleN": "Modulo {{number}}",
+            "Clipboard": {
+                "Copy": "Copia",
+                "Paste": "Incolla",
+                "Copied": "Copiato negli appunti: incollalo nella stessa lista di un altro modello.",
+                "CopyFailed": "Impossibile scrivere negli appunti.",
+                "PasteFailed": "Impossibile leggere gli appunti: consenti l'accesso nel browser.",
+                "NothingToPaste": "Gli appunti non contengono alcun elemento copiato dall'editor dei modelli.",
+                "WrongKind": "Gli appunti contengono: {{copied}}. Non può essere incollato come {{here}}.",
+                "NoRoom": "Non c'è più spazio in questo modello per: {{item}}.",
+                "Pasted": "Incollato alla fine della lista.",
+                "MissingReference": "Errore: riferimento a {{kind}} {{name}} (assente in questo modello).",
+                "CheckReferences": "Controlla i riferimenti, potrebbe non essere lo stesso elemento del primo modello: {{names}}.",
+                "CopyTooltip": "Copia questo elemento negli appunti",
+                "Items": {
+                    "Timer": "timer",
+                    "LogicSwitch": "interruttore logico",
+                    "Mix": "mix",
+                    "Function": "funzione speciale",
+                    "Curve": "curva",
+                    "Variable": "variabile",
+                    "FlightMode": "fase di volo"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",

@@ -838,7 +838,30 @@
             "ModelApplied": "Model toegepast",
             "ApplyFailed": "Model toepassen mislukt",
             "ApplyFailedReason": "Model toepassen mislukt: {{error}}",
-            "ModuleN": "Module {{number}}"
+            "ModuleN": "Module {{number}}",
+            "Clipboard": {
+                "Copy": "Kopiëren",
+                "Paste": "Plakken",
+                "Copied": "Gekopieerd naar het klembord: plak het in dezelfde lijst van een ander model.",
+                "CopyFailed": "Kan niet naar het klembord schrijven.",
+                "PasteFailed": "Kan het klembord niet lezen: sta toegang toe in de browser.",
+                "NothingToPaste": "Het klembord bevat geen element gekopieerd uit de modeleditor.",
+                "WrongKind": "Het klembord bevat: {{copied}}. Kan niet worden geplakt als {{here}}.",
+                "NoRoom": "Geen ruimte meer in dit model voor: {{item}}.",
+                "Pasted": "Aan het einde van de lijst geplakt.",
+                "MissingReference": "Fout: verwijzing naar {{kind}} {{name}} (bestaat niet in dit model).",
+                "CheckReferences": "Controleer de verwijzingen, het is mogelijk niet hetzelfde element als in het eerste model: {{names}}.",
+                "CopyTooltip": "Dit element naar het klembord kopiëren",
+                "Items": {
+                    "Timer": "timer",
+                    "LogicSwitch": "logische schakelaar",
+                    "Mix": "mix",
+                    "Function": "speciale functie",
+                    "Curve": "curve",
+                    "Variable": "variabele",
+                    "FlightMode": "vliegmodus"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Advanced",

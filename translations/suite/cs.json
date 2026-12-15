@@ -838,7 +838,30 @@
             "ModelApplied": "Model použit",
             "ApplyFailed": "Model se nepodařilo použít",
             "ApplyFailedReason": "Model se nepodařilo použít: {{error}}",
-            "ModuleN": "Modul {{number}}"
+            "ModuleN": "Modul {{number}}",
+            "Clipboard": {
+                "Copy": "Kopírovat",
+                "Paste": "Vložit",
+                "Copied": "Zkopírováno do schránky: vložte to do stejného seznamu jiného modelu.",
+                "CopyFailed": "Do schránky nelze zapisovat.",
+                "PasteFailed": "Schránku nelze číst: povolte přístup v prohlížeči.",
+                "NothingToPaste": "Schránka neobsahuje žádný prvek zkopírovaný z editoru modelu.",
+                "WrongKind": "Schránka obsahuje: {{copied}}. Nelze vložit jako {{here}}.",
+                "NoRoom": "V tomto modelu už není místo pro: {{item}}.",
+                "Pasted": "Vloženo na konec seznamu.",
+                "MissingReference": "Chyba: odkaz na {{kind}} {{name}} (v tomto modelu neexistuje).",
+                "CheckReferences": "Zkontrolujte odkazy, nemusí jít o stejný prvek jako v prvním modelu: {{names}}.",
+                "CopyTooltip": "Zkopírovat tento prvek do schránky",
+                "Items": {
+                    "Timer": "časovač",
+                    "LogicSwitch": "logický přepínač",
+                    "Mix": "mix",
+                    "Function": "speciální funkce",
+                    "Curve": "křivka",
+                    "Variable": "proměnná",
+                    "FlightMode": "letová fáze"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Pokročilé",

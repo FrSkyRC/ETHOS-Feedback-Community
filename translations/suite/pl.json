@@ -864,7 +864,30 @@
             "ModelApplied": "Model zastosowany",
             "ApplyFailed": "Nie udało się zastosować modelu",
             "ApplyFailedReason": "Nie udało się zastosować modelu: {{error}}",
-            "ModuleN": "Moduł {{number}}"
+            "ModuleN": "Moduł {{number}}",
+            "Clipboard": {
+                "Copy": "Kopiuj",
+                "Paste": "Wklej",
+                "Copied": "Skopiowano do schowka: wklej do tej samej listy w innym modelu.",
+                "CopyFailed": "Nie można zapisać do schowka.",
+                "PasteFailed": "Nie można odczytać schowka: zezwól na dostęp w przeglądarce.",
+                "NothingToPaste": "Schowek nie zawiera elementu skopiowanego z edytora modelu.",
+                "WrongKind": "Schowek zawiera: {{copied}}. Nie można wkleić jako {{here}}.",
+                "NoRoom": "Brak miejsca w tym modelu na: {{item}}.",
+                "Pasted": "Wklejono na końcu listy.",
+                "MissingReference": "Błąd: odwołanie do {{kind}} {{name}} (nie istnieje w tym modelu).",
+                "CheckReferences": "Sprawdź odwołania, to może nie być ten sam element co w pierwszym modelu: {{names}}.",
+                "CopyTooltip": "Skopiuj ten element do schowka",
+                "Items": {
+                    "Timer": "licznik",
+                    "LogicSwitch": "przełącznik logiczny",
+                    "Mix": "mikser",
+                    "Function": "funkcja specjalna",
+                    "Curve": "krzywa",
+                    "Variable": "zmienna",
+                    "FlightMode": "faza lotu"
+                }
+            }
         },
         "AppTitle": "ETHOS",
         "Theme": {

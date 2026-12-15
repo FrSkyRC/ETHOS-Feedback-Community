@@ -817,7 +817,30 @@
             "ModelApplied": "Modelo aplicado",
             "ApplyFailed": "No se pudo aplicar el modelo",
             "ApplyFailedReason": "No se pudo aplicar el modelo: {{error}}",
-            "ModuleN": "Módulo {{number}}"
+            "ModuleN": "Módulo {{number}}",
+            "Clipboard": {
+                "Copy": "Copiar",
+                "Paste": "Pegar",
+                "Copied": "Copiado al portapapeles: péguelo en la misma lista de otro modelo.",
+                "CopyFailed": "No se puede escribir en el portapapeles.",
+                "PasteFailed": "No se puede leer el portapapeles: permita el acceso en el navegador.",
+                "NothingToPaste": "El portapapeles no contiene ningún elemento copiado desde el editor de modelos.",
+                "WrongKind": "El portapapeles contiene: {{copied}}. No se puede pegar como {{here}}.",
+                "NoRoom": "No queda espacio en este modelo para: {{item}}.",
+                "Pasted": "Pegado al final de la lista.",
+                "MissingReference": "Error: referencia a {{kind}} {{name}} (no existe en este modelo).",
+                "CheckReferences": "Compruebe las referencias, puede que no sea el mismo elemento que en el primer modelo: {{names}}.",
+                "CopyTooltip": "Copiar este elemento al portapapeles",
+                "Items": {
+                    "Timer": "temporizador",
+                    "LogicSwitch": "interruptor lógico",
+                    "Mix": "mezcla",
+                    "Function": "función especial",
+                    "Curve": "curva",
+                    "Variable": "variable",
+                    "FlightMode": "modo de vuelo"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Avanzado",

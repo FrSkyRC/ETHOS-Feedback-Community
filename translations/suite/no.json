@@ -838,7 +838,30 @@
             "ModelApplied": "Modell tatt i bruk",
             "ApplyFailed": "Kunne ikke ta modellen i bruk",
             "ApplyFailedReason": "Kunne ikke ta modellen i bruk: {{error}}",
-            "ModuleN": "Modul {{number}}"
+            "ModuleN": "Modul {{number}}",
+            "Clipboard": {
+                "Copy": "Kopier",
+                "Paste": "Lim inn",
+                "Copied": "Kopiert til utklippstavlen: lim det inn i samme liste i en annen modell.",
+                "CopyFailed": "Kan ikke skrive til utklippstavlen.",
+                "PasteFailed": "Kan ikke lese utklippstavlen: tillat tilgang i nettleseren.",
+                "NothingToPaste": "Utklippstavlen inneholder ikke noe element kopiert fra modellredigereren.",
+                "WrongKind": "Utklippstavlen inneholder: {{copied}}. Kan ikke limes inn som {{here}}.",
+                "NoRoom": "Ikke mer plass i denne modellen til: {{item}}.",
+                "Pasted": "Limt inn på slutten av listen.",
+                "MissingReference": "Feil: referanse til {{kind}} {{name}} (finnes ikke i denne modellen).",
+                "CheckReferences": "Kontroller referansene, det er kanskje ikke samme element som i den første modellen: {{names}}.",
+                "CopyTooltip": "Kopier dette elementet til utklippstavlen",
+                "Items": {
+                    "Timer": "timer",
+                    "LogicSwitch": "logisk bryter",
+                    "Mix": "miks",
+                    "Function": "spesialfunksjon",
+                    "Curve": "kurve",
+                    "Variable": "variabel",
+                    "FlightMode": "flymodus"
+                }
+            }
         },
         "BackupRecovery": {
             "Advanced": "Avansert",
