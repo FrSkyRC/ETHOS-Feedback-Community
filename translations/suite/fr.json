@@ -860,7 +860,8 @@
                     "Variable": "variable",
                     "FlightMode": "mode de vol"
                 },
-                "CopyTooltip": "Copier cet élément dans le presse-papiers"
+                "CopyTooltip": "Copier cet élément dans le presse-papiers (Ctrl+clic : en sélectionner plusieurs)",
+                "CopiedCount": "{{count}} sélectionné(s) et copié(s) : collez-les dans la même liste d'un autre modèle."
             }
         },
         "ModelImport": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Plugin Lua {{name}} chargé ({{count}} fichiers)",
             "MacroNotFound": "Macro main.lua introuvable",
             "TranslationsUploaded": "Fichier de traductions chargé",
-            "RadioConnectionFailed": "Échec de la connexion à la radio"
+            "RadioConnectionFailed": "Échec de la connexion à la radio",
+            "ModelEditorPanelNamed": "Éditeur {{name}}"
         },
         "Common": {
             "GotIt": "Compris",

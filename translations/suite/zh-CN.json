@@ -877,7 +877,7 @@
                 "Pasted": "已粘贴到列表末尾。",
                 "MissingReference": "错误：引用了 {{kind}} {{name}}（此模型中不存在）。",
                 "CheckReferences": "请检查引用，它可能与第一个模型中的不是同一个元素：{{names}}。",
-                "CopyTooltip": "将此元素复制到剪贴板",
+                "CopyTooltip": "将此项复制到剪贴板（Ctrl+单击：选择多项）",
                 "Items": {
                     "Timer": "计时器",
                     "LogicSwitch": "逻辑开关",
@@ -886,7 +886,8 @@
                     "Curve": "曲线",
                     "Variable": "变量",
                     "FlightMode": "飞行模式"
-                }
+                },
+                "CopiedCount": "已选择并复制 {{count}} 项：请粘贴到另一个模型的同一列表中。"
             }
         },
         "AppTitle": "ETHOS",
@@ -1539,7 +1540,8 @@
             "LuaPluginUploaded": "Lua 插件 {{name}} 已上传 ({{count}} 个文件)",
             "MacroNotFound": "未找到宏 main.lua",
             "TranslationsUploaded": "翻译文件已上传",
-            "RadioConnectionFailed": "遥控器连接失败"
+            "RadioConnectionFailed": "遥控器连接失败",
+            "ModelEditorPanelNamed": "{{name}} 编辑器"
         },
         "Common": {
             "GotIt": "知道了",

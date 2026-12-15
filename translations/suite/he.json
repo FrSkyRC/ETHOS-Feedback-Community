@@ -962,7 +962,7 @@
                 "Pasted": "הודבק בסוף הרשימה.",
                 "MissingReference": "שגיאה: הפניה אל {{kind}} {{name}} (לא קיים במודל זה).",
                 "CheckReferences": "בדקו את ההפניות, ייתכן שזה לא אותו רכיב כמו במודל הראשון: {{names}}.",
-                "CopyTooltip": "העתק רכיב זה ללוח",
+                "CopyTooltip": "העתק רכיב זה ללוח (Ctrl+לחיצה: בחירת מספר רכיבים)",
                 "Items": {
                     "Timer": "טיימר",
                     "LogicSwitch": "מתג לוגי",
@@ -971,7 +971,8 @@
                     "Curve": "עקומה",
                     "Variable": "משתנה",
                     "FlightMode": "מצב טיסה"
-                }
+                },
+                "CopiedCount": "{{count}} נבחרו והועתקו: הדביקו אותם באותה רשימה בדגם אחר."
             }
         },
         "ModelImport": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "תוסף ה-Lua {{name}} הועלה ({{count}} קבצים)",
             "MacroNotFound": "המאקרו main.lua לא נמצא",
             "TranslationsUploaded": "קובץ התרגומים הועלה",
-            "RadioConnectionFailed": "החיבור לשלט נכשל"
+            "RadioConnectionFailed": "החיבור לשלט נכשל",
+            "ModelEditorPanelNamed": "עורך {{name}}"
         },
         "Common": {
             "GotIt": "הבנתי",

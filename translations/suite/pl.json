@@ -877,7 +877,7 @@
                 "Pasted": "Wklejono na końcu listy.",
                 "MissingReference": "Błąd: odwołanie do {{kind}} {{name}} (nie istnieje w tym modelu).",
                 "CheckReferences": "Sprawdź odwołania, to może nie być ten sam element co w pierwszym modelu: {{names}}.",
-                "CopyTooltip": "Skopiuj ten element do schowka",
+                "CopyTooltip": "Skopiuj ten element do schowka (Ctrl+klik: zaznacz kilka)",
                 "Items": {
                     "Timer": "licznik",
                     "LogicSwitch": "przełącznik logiczny",
@@ -886,7 +886,8 @@
                     "Curve": "krzywa",
                     "Variable": "zmienna",
                     "FlightMode": "faza lotu"
-                }
+                },
+                "CopiedCount": "Zaznaczono i skopiowano: {{count}}. Wklej je na tej samej liście w innym modelu."
             }
         },
         "AppTitle": "ETHOS",
@@ -1539,7 +1540,8 @@
             "LuaPluginUploaded": "Wtyczka Lua {{name}} wysłana ({{count}} plików)",
             "MacroNotFound": "Nie znaleziono makra main.lua",
             "TranslationsUploaded": "Plik tłumaczeń wysłany",
-            "RadioConnectionFailed": "Połączenie z aparaturą nie powiodło się"
+            "RadioConnectionFailed": "Połączenie z aparaturą nie powiodło się",
+            "ModelEditorPanelNamed": "Edytor {{name}}"
         },
         "Common": {
             "GotIt": "Rozumiem",

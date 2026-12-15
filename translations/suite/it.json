@@ -851,7 +851,7 @@
                 "Pasted": "Incollato alla fine della lista.",
                 "MissingReference": "Errore: riferimento a {{kind}} {{name}} (assente in questo modello).",
                 "CheckReferences": "Controlla i riferimenti, potrebbe non essere lo stesso elemento del primo modello: {{names}}.",
-                "CopyTooltip": "Copia questo elemento negli appunti",
+                "CopyTooltip": "Copia questo elemento negli appunti (Ctrl+clic: selezionarne più di uno)",
                 "Items": {
                     "Timer": "timer",
                     "LogicSwitch": "interruttore logico",
@@ -860,7 +860,8 @@
                     "Curve": "curva",
                     "Variable": "variabile",
                     "FlightMode": "fase di volo"
-                }
+                },
+                "CopiedCount": "{{count}} selezionati e copiati: incollali nella stessa lista di un altro modello."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Plugin Lua {{name}} caricato ({{count}} file)",
             "MacroNotFound": "Macro main.lua non trovata",
             "TranslationsUploaded": "File di traduzioni caricato",
-            "RadioConnectionFailed": "Connessione alla radio non riuscita"
+            "RadioConnectionFailed": "Connessione alla radio non riuscita",
+            "ModelEditorPanelNamed": "Editor {{name}}"
         },
         "Common": {
             "GotIt": "Ho capito",

@@ -851,7 +851,7 @@
                 "Pasted": "Colado no fim da lista.",
                 "MissingReference": "Erro: referência a {{kind}} {{name}} (não existe neste modelo).",
                 "CheckReferences": "Verifique as referências, pode não ser o mesmo elemento do primeiro modelo: {{names}}.",
-                "CopyTooltip": "Copiar este elemento para a área de transferência",
+                "CopyTooltip": "Copiar este elemento para a área de transferência (Ctrl+clique: selecionar vários)",
                 "Items": {
                     "Timer": "temporizador",
                     "LogicSwitch": "chave lógica",
@@ -860,7 +860,8 @@
                     "Curve": "curva",
                     "Variable": "variável",
                     "FlightMode": "modo de voo"
-                }
+                },
+                "CopiedCount": "{{count}} selecionado(s) e copiado(s): cole-os na mesma lista de outro modelo."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Plugin Lua {{name}} enviado ({{count}} arquivos)",
             "MacroNotFound": "Macro main.lua não encontrada",
             "TranslationsUploaded": "Arquivo de traduções enviado",
-            "RadioConnectionFailed": "Falha na conexão com o rádio"
+            "RadioConnectionFailed": "Falha na conexão com o rádio",
+            "ModelEditorPanelNamed": "Editor de {{name}}"
         },
         "Common": {
             "GotIt": "Entendi",

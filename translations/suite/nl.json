@@ -851,7 +851,7 @@
                 "Pasted": "Aan het einde van de lijst geplakt.",
                 "MissingReference": "Fout: verwijzing naar {{kind}} {{name}} (bestaat niet in dit model).",
                 "CheckReferences": "Controleer de verwijzingen, het is mogelijk niet hetzelfde element als in het eerste model: {{names}}.",
-                "CopyTooltip": "Dit element naar het klembord kopiëren",
+                "CopyTooltip": "Dit element naar het klembord kopiëren (Ctrl+klik: meerdere selecteren)",
                 "Items": {
                     "Timer": "timer",
                     "LogicSwitch": "logische schakelaar",
@@ -860,7 +860,8 @@
                     "Curve": "curve",
                     "Variable": "variabele",
                     "FlightMode": "vliegmodus"
-                }
+                },
+                "CopiedCount": "{{count}} geselecteerd en gekopieerd: plak ze in dezelfde lijst van een ander model."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Lua-plugin {{name}} geüpload ({{count}} bestanden)",
             "MacroNotFound": "Macro main.lua niet gevonden",
             "TranslationsUploaded": "Vertaalbestand geüpload",
-            "RadioConnectionFailed": "Verbinding met de zender mislukt"
+            "RadioConnectionFailed": "Verbinding met de zender mislukt",
+            "ModelEditorPanelNamed": "Editor {{name}}"
         },
         "Common": {
             "GotIt": "Begrepen",

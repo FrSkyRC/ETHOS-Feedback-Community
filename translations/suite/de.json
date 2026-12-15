@@ -851,7 +851,7 @@
                 "Pasted": "Am Ende der Liste eingefügt.",
                 "MissingReference": "Fehler: Verweis auf {{kind}} {{name}} (in diesem Modell nicht vorhanden).",
                 "CheckReferences": "Prüfen Sie die Verweise, es ist evtl. nicht dasselbe Element wie im ersten Modell: {{names}}.",
-                "CopyTooltip": "Dieses Element in die Zwischenablage kopieren",
+                "CopyTooltip": "Dieses Element in die Zwischenablage kopieren (Strg+Klick: mehrere auswählen)",
                 "Items": {
                     "Timer": "Stoppuhr",
                     "LogicSwitch": "Logischer Schalter",
@@ -860,7 +860,8 @@
                     "Curve": "Kurve",
                     "Variable": "Variable",
                     "FlightMode": "Flugphase"
-                }
+                },
+                "CopiedCount": "{{count}} ausgewählt und kopiert: In dieselbe Liste eines anderen Modells einfügen."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Lua-Plugin {{name}} hochgeladen ({{count}} Dateien)",
             "MacroNotFound": "Makro main.lua nicht gefunden",
             "TranslationsUploaded": "Übersetzungsdatei hochgeladen",
-            "RadioConnectionFailed": "Senderverbindung fehlgeschlagen"
+            "RadioConnectionFailed": "Senderverbindung fehlgeschlagen",
+            "ModelEditorPanelNamed": "{{name}} – Editor"
         },
         "Common": {
             "GotIt": "Verstanden",

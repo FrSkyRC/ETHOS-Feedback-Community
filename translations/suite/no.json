@@ -851,7 +851,7 @@
                 "Pasted": "Limt inn på slutten av listen.",
                 "MissingReference": "Feil: referanse til {{kind}} {{name}} (finnes ikke i denne modellen).",
                 "CheckReferences": "Kontroller referansene, det er kanskje ikke samme element som i den første modellen: {{names}}.",
-                "CopyTooltip": "Kopier dette elementet til utklippstavlen",
+                "CopyTooltip": "Kopier dette elementet til utklippstavlen (Ctrl+klikk: velg flere)",
                 "Items": {
                     "Timer": "timer",
                     "LogicSwitch": "logisk bryter",
@@ -860,7 +860,8 @@
                     "Curve": "kurve",
                     "Variable": "variabel",
                     "FlightMode": "flymodus"
-                }
+                },
+                "CopiedCount": "{{count}} valgt og kopiert: lim dem inn i samme liste i en annen modell."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Lua-plugin {{name}} lastet opp ({{count}} filer)",
             "MacroNotFound": "Makro main.lua ikke funnet",
             "TranslationsUploaded": "Oversettelsesfil lastet opp",
-            "RadioConnectionFailed": "Tilkobling til senderen mislyktes"
+            "RadioConnectionFailed": "Tilkobling til senderen mislyktes",
+            "ModelEditorPanelNamed": "Redigerer {{name}}"
         },
         "Common": {
             "GotIt": "Greit",

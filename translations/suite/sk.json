@@ -851,7 +851,7 @@
                 "Pasted": "Vložené na koniec zoznamu.",
                 "MissingReference": "Chyba: odkaz na {{kind}} {{name}} (v tomto modeli neexistuje).",
                 "CheckReferences": "Skontrolujte odkazy, nemusí ísť o ten istý prvok ako v prvom modeli: {{names}}.",
-                "CopyTooltip": "Skopírovať tento prvok do schránky",
+                "CopyTooltip": "Skopírovať tento prvok do schránky (Ctrl+klik: vybrať viac)",
                 "Items": {
                     "Timer": "časovač",
                     "LogicSwitch": "logický prepínač",
@@ -860,7 +860,8 @@
                     "Curve": "krivka",
                     "Variable": "premenná",
                     "FlightMode": "letová fáza"
-                }
+                },
+                "CopiedCount": "Vybrané a skopírované: {{count}}. Vložte ich do rovnakého zoznamu v inom modeli."
             }
         },
         "BackupRecovery": {
@@ -1542,7 +1543,8 @@
             "LuaPluginUploaded": "Plugin Lua {{name}} nahraný ({{count}} súborov)",
             "MacroNotFound": "Makro main.lua sa nenašlo",
             "TranslationsUploaded": "Súbor prekladov nahraný",
-            "RadioConnectionFailed": "Pripojenie k vysielaču zlyhalo"
+            "RadioConnectionFailed": "Pripojenie k vysielaču zlyhalo",
+            "ModelEditorPanelNamed": "Editor {{name}}"
         },
         "Common": {
             "GotIt": "Rozumiem",

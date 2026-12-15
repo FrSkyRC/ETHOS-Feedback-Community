@@ -667,7 +667,8 @@
                     "Variable": "variable",
                     "FlightMode": "flight mode"
                 },
-                "CopyTooltip": "Copy this element to the clipboard"
+                "CopyTooltip": "Copy this element to the clipboard (Ctrl+click: select several)",
+                "CopiedCount": "{{count}} selected and copied: paste them in the same list of another model."
             }
         },
         "ModelImport": {
@@ -1320,7 +1321,8 @@
             "LuaPluginUploaded": "Lua plugin {{name}} uploaded ({{count}} files)",
             "MacroNotFound": "Macro main.lua not found",
             "TranslationsUploaded": "Translations file uploaded",
-            "RadioConnectionFailed": "Radio connection failed"
+            "RadioConnectionFailed": "Radio connection failed",
+            "ModelEditorPanelNamed": "{{name}} editor"
         },
         "Common": {
             "GotIt": "Got it",
