@@ -1242,7 +1242,7 @@
         "StkEmptyFile": "Die Firmware-Datei ist leer.",
         "StkReadFailed": "Die Firmware-Datei konnte nicht gelesen werden",
         "StkOpenTool": "Tool öffnen",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
+        "FamilyFlashSuccessfully": "{{family}} erfolgreich geflasht"
     },
     "VersionTag": {
         "FetchingFromServer": "Vom Server abrufen...",
