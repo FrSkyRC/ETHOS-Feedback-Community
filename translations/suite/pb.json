@@ -861,7 +861,9 @@
                     "Variable": "variável",
                     "FlightMode": "modo de voo"
                 },
-                "CopiedCount": "{{count}} selecionado(s) e copiado(s): cole-os na mesma lista de outro modelo."
+                "CopiedCount": "{{count}} selecionado(s) e copiado(s): cole-os na mesma lista de outro modelo.",
+                "ClearWarning": "Limpar aviso",
+                "WarningTooltip": "Elemento colado: veja o que verificar"
             }
         },
         "BackupRecovery": {

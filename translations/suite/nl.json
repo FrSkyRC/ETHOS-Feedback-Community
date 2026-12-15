@@ -861,7 +861,9 @@
                     "Variable": "variabele",
                     "FlightMode": "vliegmodus"
                 },
-                "CopiedCount": "{{count}} geselecteerd en gekopieerd: plak ze in dezelfde lijst van een ander model."
+                "CopiedCount": "{{count}} geselecteerd en gekopieerd: plak ze in dezelfde lijst van een ander model.",
+                "ClearWarning": "Waarschuwing wissen",
+                "WarningTooltip": "Geplakt element: bekijk wat te controleren"
             }
         },
         "BackupRecovery": {

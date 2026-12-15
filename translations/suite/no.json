@@ -861,7 +861,9 @@
                     "Variable": "variabel",
                     "FlightMode": "flymodus"
                 },
-                "CopiedCount": "{{count}} valgt og kopiert: lim dem inn i samme liste i en annen modell."
+                "CopiedCount": "{{count}} valgt og kopiert: lim dem inn i samme liste i en annen modell.",
+                "ClearWarning": "Fjern advarsel",
+                "WarningTooltip": "Limt inn element: se hva som bør sjekkes"
             }
         },
         "BackupRecovery": {

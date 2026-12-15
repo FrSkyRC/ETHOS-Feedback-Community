@@ -861,7 +861,9 @@
                     "Variable": "variabile",
                     "FlightMode": "fase di volo"
                 },
-                "CopiedCount": "{{count}} selezionati e copiati: incollali nella stessa lista di un altro modello."
+                "CopiedCount": "{{count}} selezionati e copiati: incollali nella stessa lista di un altro modello.",
+                "ClearWarning": "Cancella avviso",
+                "WarningTooltip": "Elemento incollato: vedi cosa controllare"
             }
         },
         "BackupRecovery": {

@@ -887,7 +887,9 @@
                     "Variable": "zmienna",
                     "FlightMode": "faza lotu"
                 },
-                "CopiedCount": "Zaznaczono i skopiowano: {{count}}. Wklej je na tej samej liście w innym modelu."
+                "CopiedCount": "Zaznaczono i skopiowano: {{count}}. Wklej je na tej samej liście w innym modelu.",
+                "ClearWarning": "Wyczyść ostrzeżenie",
+                "WarningTooltip": "Wklejony element: zobacz, co sprawdzić"
             }
         },
         "AppTitle": "ETHOS",

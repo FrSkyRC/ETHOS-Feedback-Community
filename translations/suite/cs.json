@@ -861,7 +861,9 @@
                     "Variable": "proměnná",
                     "FlightMode": "letová fáze"
                 },
-                "CopiedCount": "Vybráno a zkopírováno: {{count}}. Vložte je do stejného seznamu jiného modelu."
+                "CopiedCount": "Vybráno a zkopírováno: {{count}}. Vložte je do stejného seznamu jiného modelu.",
+                "ClearWarning": "Smazat upozornění",
+                "WarningTooltip": "Vložený prvek: zobrazit, co zkontrolovat"
             }
         },
         "BackupRecovery": {

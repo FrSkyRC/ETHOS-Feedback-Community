@@ -840,7 +840,9 @@
                     "Variable": "variable",
                     "FlightMode": "modo de vuelo"
                 },
-                "CopiedCount": "{{count}} seleccionado(s) y copiado(s): péguelos en la misma lista de otro modelo."
+                "CopiedCount": "{{count}} seleccionado(s) y copiado(s): péguelos en la misma lista de otro modelo.",
+                "ClearWarning": "Borrar la advertencia",
+                "WarningTooltip": "Elemento pegado: ver qué comprobar"
             }
         },
         "BackupRecovery": {

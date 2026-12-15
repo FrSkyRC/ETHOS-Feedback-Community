@@ -861,7 +861,9 @@
                     "Variable": "Variable",
                     "FlightMode": "Flugphase"
                 },
-                "CopiedCount": "{{count}} ausgewählt und kopiert: In dieselbe Liste eines anderen Modells einfügen."
+                "CopiedCount": "{{count}} ausgewählt und kopiert: In dieselbe Liste eines anderen Modells einfügen.",
+                "ClearWarning": "Warnung löschen",
+                "WarningTooltip": "Eingefügtes Element: siehe, was zu prüfen ist"
             }
         },
         "BackupRecovery": {

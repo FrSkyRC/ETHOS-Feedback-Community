@@ -887,7 +887,9 @@
                     "Variable": "变量",
                     "FlightMode": "飞行模式"
                 },
-                "CopiedCount": "已选择并复制 {{count}} 项：请粘贴到另一个模型的同一列表中。"
+                "CopiedCount": "已选择并复制 {{count}} 项：请粘贴到另一个模型的同一列表中。",
+                "ClearWarning": "清除警告",
+                "WarningTooltip": "已粘贴的项目：查看需要检查的内容"
             }
         },
         "AppTitle": "ETHOS",

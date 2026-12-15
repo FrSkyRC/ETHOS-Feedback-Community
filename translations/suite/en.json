@@ -668,7 +668,9 @@
                     "FlightMode": "flight mode"
                 },
                 "CopyTooltip": "Copy this element to the clipboard (Ctrl+click: select several)",
-                "CopiedCount": "{{count}} selected and copied: paste them in the same list of another model."
+                "CopiedCount": "{{count}} selected and copied: paste them in the same list of another model.",
+                "ClearWarning": "Clear warning",
+                "WarningTooltip": "Pasted element: see what to check"
             }
         },
         "ModelImport": {

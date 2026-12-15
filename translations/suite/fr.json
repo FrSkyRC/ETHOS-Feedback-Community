@@ -861,7 +861,9 @@
                     "FlightMode": "mode de vol"
                 },
                 "CopyTooltip": "Copier cet élément dans le presse-papiers (Ctrl+clic : en sélectionner plusieurs)",
-                "CopiedCount": "{{count}} sélectionné(s) et copié(s) : collez-les dans la même liste d'un autre modèle."
+                "CopiedCount": "{{count}} sélectionné(s) et copié(s) : collez-les dans la même liste d'un autre modèle.",
+                "ClearWarning": "Effacer l'avertissement",
+                "WarningTooltip": "Élément collé : voir ce qu'il faut vérifier"
             }
         },
         "ModelImport": {

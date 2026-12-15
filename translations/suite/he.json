@@ -972,7 +972,9 @@
                     "Variable": "משתנה",
                     "FlightMode": "מצב טיסה"
                 },
-                "CopiedCount": "{{count}} נבחרו והועתקו: הדביקו אותם באותה רשימה בדגם אחר."
+                "CopiedCount": "{{count}} נבחרו והועתקו: הדביקו אותם באותה רשימה בדגם אחר.",
+                "ClearWarning": "נקה אזהרה",
+                "WarningTooltip": "רכיב שהודבק: הצג מה לבדוק"
             }
         },
         "ModelImport": {
