@@ -1,0 +1,31 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- English strings, group "rx" (keys shared with the other language).
+return {
+  ["rx.advOn"] = "ADV is ON: switch it off before flight!",
+  ["rx.advSub"] = "Only for RB Mixer, OFF before flight",
+  ["rx.boxBasic"] = "Gyro mode (IMU): RB box > Basic settings.",
+  ["rx.cali6"] = "6-axis calibration",
+  ["rx.confirm.adv.msg"] = "Only for RB Mixer on the PC. Switch OFF before flight. Switch on?",
+  ["rx.confirm.adv.title"] = "ADV configuration",
+  ["rx.confirm.gyroAdv.msg"] = "Use ADV only together with the RB Mixer PC program. Switch?",
+  ["rx.confirm.gyroAdv.title"] = "Gyro mode ADV",
+  ["rx.confirm.yes"] = "Yes, write",
+  ["rx.diag"] = "Diagnose (read only)",
+  ["rx.fw"] = "Stabilizer firmware",
+  ["rx.fwSub"] = "supported from {{min}}",
+  ["rx.g1"] = "Group 1",
+  ["rx.g2"] = "Group 2",
+  ["rx.groupMissing"] = "not present",
+  ["rx.groupVal"] = "{{range}}: {{state}}",
+  ["rx.gyroSub"] = "Basic = normal, ADV only with RB Mixer (PC)",
+  ["rx.noBasic"] = "This receiver has no gyro mode (0xA4).",
+  ["rx.notRead"] = "not read",
+  ["rx.outputsOk"] = "Outputs: {{pins}} pins, enough for all stab channels",
+  ["rx.outputsOver"] = "Outputs: {{pins}} pins, no output: {{channels}}",
+  ["rx.outputsUnknown"] = "Outputs: unknown",
+  ["rx.rbbox"] = "RB box",
+  ["rx.rbgyro"] = "Gyro modes",
+  ["rx.reading"] = "reading ...",
+  ["rx.type"] = "Type",
+}

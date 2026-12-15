@@ -1,0 +1,31 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- German strings, group "rx" (keys shared with the other language).
+return {
+  ["rx.advOn"] = "ADV ist EIN: vor dem Flug ausschalten!",
+  ["rx.advSub"] = "Nur für RB Mixer, vor dem Flug AUS",
+  ["rx.boxBasic"] = "Gyro-Modus (IMU): RB-Box > Grundeinstellungen.",
+  ["rx.cali6"] = "6-Achs-Kalibrierung",
+  ["rx.confirm.adv.msg"] = "Nur für RB Mixer am PC. Vor dem Flug wieder AUS. Einschalten?",
+  ["rx.confirm.adv.title"] = "ADV-Konfiguration",
+  ["rx.confirm.gyroAdv.msg"] = "ADV nur zusammen mit dem PC-Programm RB Mixer verwenden. Umschalten?",
+  ["rx.confirm.gyroAdv.title"] = "Gyro-Modus ADV",
+  ["rx.confirm.yes"] = "Ja, schreiben",
+  ["rx.diag"] = "Diagnose (nur lesen)",
+  ["rx.fw"] = "Stabi-Firmware",
+  ["rx.fwSub"] = "unterstützt ab {{min}}",
+  ["rx.g1"] = "Gruppe 1",
+  ["rx.g2"] = "Gruppe 2",
+  ["rx.groupMissing"] = "nicht vorhanden",
+  ["rx.groupVal"] = "{{range}}: {{state}}",
+  ["rx.gyroSub"] = "Basic = normal, ADV nur mit RB Mixer (PC)",
+  ["rx.noBasic"] = "Dieser Empfänger hat keinen Gyro-Modus (0xA4).",
+  ["rx.notRead"] = "nicht gelesen",
+  ["rx.outputsOk"] = "Ausgänge: {{pins}} Pins, genug für alle Stabi-Kanäle",
+  ["rx.outputsOver"] = "Ausgänge: {{pins}} Pins, ohne Ausgang: {{channels}}",
+  ["rx.outputsUnknown"] = "Ausgänge: unbekannt",
+  ["rx.rbbox"] = "RB-Box",
+  ["rx.rbgyro"] = "Gyro-Modi",
+  ["rx.reading"] = "lese ...",
+  ["rx.type"] = "Typ",
+}

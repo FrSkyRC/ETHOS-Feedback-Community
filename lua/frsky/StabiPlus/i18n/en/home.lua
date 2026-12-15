@@ -1,0 +1,32 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- English strings, group "home" (keys shared with the other language).
+return {
+  ["home.check.many"] = "Model check: {{n}} warnings",
+  ["home.check.one"] = "Model check: 1 warning",
+  ["home.gain"] = "Gain {{pct}} %",
+  ["home.gainNone"] = "Gain -",
+  ["home.mode"] = "Mode: {{mode}}",
+  ["home.mode.hover"] = "Hover",
+  ["home.mode.knife"] = "Knife edge",
+  ["home.mode.level"] = "Auto level",
+  ["home.mode.off"] = "Off",
+  ["home.mode.stab"] = "Stabilize",
+  ["home.mode.unknown"] = "?",
+  ["home.noPlan"] = "No servo plan: start Setup",
+  ["home.sub.servos"] = "{{n}} channels in use",
+  ["home.sub.servos1"] = "1 channel in use",
+  ["home.sub.servosShort"] = "{{n}} channels",
+  ["home.sum.ail"] = "{{n}} aileron",
+  ["home.sum.delta"] = "Flying wing",
+  ["home.sum.ele"] = "{{n}} elevator",
+  ["home.sum.flap"] = "{{n}} flaps",
+  ["home.sum.rud"] = "{{n}} rudder",
+  ["home.sum.stabOff"] = "Stabi OFF",
+  ["home.sum.stabOn"] = "Stabi ON",
+  ["home.sum.vtail"] = "V-tail",
+  ["home.sumS.ail"] = "{{n}} AIL",
+  ["home.sumS.ele"] = "{{n}} ELE",
+  ["home.sumS.flap"] = "{{n}} FLP",
+  ["home.sumS.rud"] = "{{n}} RUD",
+}

@@ -1,0 +1,32 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- English strings, group "g2" (keys shared with the other language).
+return {
+  ["g2.all.ask"] = "Copy group 1 into group 2? The directions stay, check them in the direction test afterwards.",
+  ["g2.all.button"] = "All like group 1",
+  ["g2.all.differ1"] = "1 value differs from group 1",
+  ["g2.all.differN"] = "{{n}} values differ from group 1",
+  ["g2.all.fail"] = "Copy failed ({{reason}}).",
+  ["g2.all.many"] = "{{n}} values set separately",
+  ["g2.all.none"] = "All values like group 1",
+  ["g2.all.none.s"] = "All like group 1",
+  ["g2.all.one"] = "1 value set separately",
+  ["g2.col.g1"] = "Group 1",
+  ["g2.col.g1.s"] = "G1",
+  ["g2.col.g2"] = "Group 2",
+  ["g2.col.g2.s"] = "G2",
+  ["g2.col.same"] = "Same",
+  ["g2.col.value"] = "Value",
+  ["g2.follow"] = "Group 2 follows group 1",
+  ["g2.follow.s"] = "Follows group 1",
+  ["g2.none"] = "This receiver has no group 2.",
+  ["g2.own"] = "own",
+  ["g2.panel.shared"] = "General",
+  ["g2.panel.values"] = "Gain and stick priority",
+  ["g2.same"] = "same",
+  ["g2.shared.always"] = "Always the same in both groups:",
+  ["g2.shared.differs"] = "G2: {{value}}",
+  ["g2.shared.row"] = "{{label}}: {{value}}",
+  ["g2.title"] = "Group 2, outer servos",
+  ["g2.title.s"] = "Group 2",
+}

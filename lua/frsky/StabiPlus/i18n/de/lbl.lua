@@ -1,0 +1,31 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- German strings, group "lbl" (keys shared with the other language).
+return {
+  ["lbl.advConfig"] = "ADV-Konfiguration",
+  ["lbl.angle.pitch"] = "Max. Nickwinkel",
+  ["lbl.angle.roll"] = "Max. Rollwinkel",
+  ["lbl.chDir"] = "{{name}} ({{ch}}) Richtung",
+  ["lbl.chMode"] = "{{ch}} Modus",
+  ["lbl.gain.hover"] = "Empfindlichkeit Hover {{axis}}",
+  ["lbl.gain.knife"] = "Empfindlichkeit Messerflug {{axis}}",
+  ["lbl.gain.level"] = "Empfindlichkeit Auto-Level {{axis}}",
+  ["lbl.gain.stab"] = "Empfindlichkeit Stabi {{axis}}",
+  ["lbl.gyroMode"] = "Gyro-Modus",
+  ["lbl.mount"] = "Einbaulage",
+  ["lbl.ofs.hover"] = "Offset Hover {{axis}}",
+  ["lbl.ofs.knife"] = "Offset Messerflug {{axis}}",
+  ["lbl.ofs.level"] = "Offset Auto-Level {{axis}}",
+  ["lbl.prio.neg"] = "Knüppelvorrang {{name}} -",
+  ["lbl.prio.pos"] = "Knüppelvorrang {{name}} +",
+  ["lbl.quick"] = "Quick-Modus",
+  ["lbl.rb.gainCh"] = "Gain-Kanal",
+  ["lbl.rb.hh.pitch"] = "Heading Hold Nick",
+  ["lbl.rb.hh.roll"] = "Heading Hold Roll",
+  ["lbl.rb.hh.yaw"] = "Heading Hold Gier",
+  ["lbl.rb.mode"] = "Modus bei {{pos}} %",
+  ["lbl.rb.modeCh"] = "Modus-Schaltkanal",
+  ["lbl.reset"] = "Werkseinstellung",
+  ["lbl.stab"] = "Stabilisierung",
+  ["lbl.wing"] = "Flächentyp",
+}

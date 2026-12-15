@@ -1,0 +1,31 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- English strings, group "lbl" (keys shared with the other language).
+return {
+  ["lbl.advConfig"] = "ADV configuration",
+  ["lbl.angle.pitch"] = "Max. pitch angle",
+  ["lbl.angle.roll"] = "Max. roll angle",
+  ["lbl.chDir"] = "{{name}} ({{ch}}) direction",
+  ["lbl.chMode"] = "{{ch}} mode",
+  ["lbl.gain.hover"] = "Hover gain {{axis}}",
+  ["lbl.gain.knife"] = "Knife edge gain {{axis}}",
+  ["lbl.gain.level"] = "Auto level gain {{axis}}",
+  ["lbl.gain.stab"] = "Stabilizer gain {{axis}}",
+  ["lbl.gyroMode"] = "Gyro mode",
+  ["lbl.mount"] = "Mounting",
+  ["lbl.ofs.hover"] = "Hover offset {{axis}}",
+  ["lbl.ofs.knife"] = "Knife edge offset {{axis}}",
+  ["lbl.ofs.level"] = "Auto level offset {{axis}}",
+  ["lbl.prio.neg"] = "Stick priority {{name}} -",
+  ["lbl.prio.pos"] = "Stick priority {{name}} +",
+  ["lbl.quick"] = "Quick mode",
+  ["lbl.rb.gainCh"] = "Gain channel",
+  ["lbl.rb.hh.pitch"] = "Heading hold pitch",
+  ["lbl.rb.hh.roll"] = "Heading hold roll",
+  ["lbl.rb.hh.yaw"] = "Heading hold yaw",
+  ["lbl.rb.mode"] = "Mode at {{pos}} %",
+  ["lbl.rb.modeCh"] = "Mode switch channel",
+  ["lbl.reset"] = "Factory reset",
+  ["lbl.stab"] = "Stabilizer",
+  ["lbl.wing"] = "Wing type",
+}

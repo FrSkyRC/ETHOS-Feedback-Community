@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "name": "StabiPlus",
+  "key": "local.stabiplus",
+  "version": "1.0.0",
+  "introduction": "Setup, calibration and backup for FrSky stabilizer receivers and RB boxes.",
+  "releaseNotes": {
+    "format": "markdown",
+    "content": "## Introduction\n\nStabiPlus: one setup tool for every FrSky stabilizer receiver.\n\n## Receivers\n\nArcher Plus, TD, TW, RB-25(S), RB-35(S), RB-30/40, SxR, Archer SRX.\n\n## Features\n\n- Setup in 5 steps: model type, mounting, radio mixes, direction test, calibration.\n- Expert mode by topic: servos, settings, flight modes, model check, save & load, calibration, receiver.\n- Backup before setup and before loading. Loading shows a preview (old -> new) and can be undone.\n- Every written value is read back and checked.\n- Auto-level trim widget for flight.\n- English and German.\n- Tested on Ethos 26.1.2 (simulator).\n- Screens 800 x 480, 640 x 360 and 480 x 320 (X20 / X18R(S), Twin X14, X18 / Twin X Lite).\n\n## V1.0.0\n\n- First version for the FrSky repository."
+  },
+  "folder": "StabiPlus",
+  "files": [
+    "**"
+  ]
+}

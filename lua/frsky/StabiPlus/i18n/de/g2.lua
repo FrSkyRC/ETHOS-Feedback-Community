@@ -1,0 +1,32 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- German strings, group "g2" (keys shared with the other language).
+return {
+  ["g2.all.ask"] = "Gruppe 1 in Gruppe 2 übernehmen? Richtungen bleiben, danach im Richtungstest prüfen.",
+  ["g2.all.button"] = "Alles wie Gruppe 1",
+  ["g2.all.differ1"] = "1 Wert weicht von Gruppe 1 ab",
+  ["g2.all.differN"] = "{{n}} Werte weichen von Gruppe 1 ab",
+  ["g2.all.fail"] = "Übernehmen fehlgeschlagen ({{reason}}).",
+  ["g2.all.many"] = "{{n}} Werte einzeln eingestellt",
+  ["g2.all.none"] = "Alle Werte wie Gruppe 1",
+  ["g2.all.none.s"] = "Alles wie Gruppe 1",
+  ["g2.all.one"] = "1 Wert einzeln eingestellt",
+  ["g2.col.g1"] = "Gruppe 1",
+  ["g2.col.g1.s"] = "G1",
+  ["g2.col.g2"] = "Gruppe 2",
+  ["g2.col.g2.s"] = "G2",
+  ["g2.col.same"] = "Gleich",
+  ["g2.col.value"] = "Wert",
+  ["g2.follow"] = "Gruppe 2 folgt Gruppe 1",
+  ["g2.follow.s"] = "Folgt Gruppe 1",
+  ["g2.none"] = "Dieser Empfänger hat keine Gruppe 2.",
+  ["g2.own"] = "eigen",
+  ["g2.panel.shared"] = "Allgemein",
+  ["g2.panel.values"] = "Empfindlichkeit, Vorrang",
+  ["g2.same"] = "gleich",
+  ["g2.shared.always"] = "In beiden Gruppen immer gleich:",
+  ["g2.shared.differs"] = "G2: {{value}}",
+  ["g2.shared.row"] = "{{label}}: {{value}}",
+  ["g2.title"] = "Gruppe 2, äussere Servos",
+  ["g2.title.s"] = "Gruppe 2",
+}

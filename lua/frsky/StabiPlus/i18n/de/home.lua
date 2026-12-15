@@ -1,0 +1,32 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (C) 2026 Raffi1202
+-- German strings, group "home" (keys shared with the other language).
+return {
+  ["home.check.many"] = "Modell-Check: {{n}} Warnungen",
+  ["home.check.one"] = "Modell-Check: 1 Warnung",
+  ["home.gain"] = "Gain {{pct}} %",
+  ["home.gainNone"] = "Gain -",
+  ["home.mode"] = "Modus: {{mode}}",
+  ["home.mode.hover"] = "Hover",
+  ["home.mode.knife"] = "Messerflug",
+  ["home.mode.level"] = "Auto-Level",
+  ["home.mode.off"] = "Aus",
+  ["home.mode.stab"] = "Stabi",
+  ["home.mode.unknown"] = "?",
+  ["home.noPlan"] = "Kein Servo-Plan: Einrichten starten",
+  ["home.sub.servos"] = "{{n}} Kanäle belegt",
+  ["home.sub.servos1"] = "1 Kanal belegt",
+  ["home.sub.servosShort"] = "{{n}} Kanäle",
+  ["home.sum.ail"] = "{{n}} Querruder",
+  ["home.sum.delta"] = "Nurflügel",
+  ["home.sum.ele"] = "{{n}} Höhe",
+  ["home.sum.flap"] = "{{n}} Klappen",
+  ["home.sum.rud"] = "{{n}} Seite",
+  ["home.sum.stabOff"] = "Stabi AUS",
+  ["home.sum.stabOn"] = "Stabi EIN",
+  ["home.sum.vtail"] = "V-Leitwerk",
+  ["home.sumS.ail"] = "{{n}} QR",
+  ["home.sumS.ele"] = "{{n}} HR",
+  ["home.sumS.flap"] = "{{n}} WK",
+  ["home.sumS.rud"] = "{{n}} SR",
+}
