@@ -1218,7 +1218,8 @@
         "StkRejected": "Das Gerät hat die Firmware abgelehnt.",
         "StkEmptyFile": "Die Firmware-Datei ist leer.",
         "StkReadFailed": "Die Firmware-Datei konnte nicht gelesen werden",
-        "StkOpenTool": "Tool öffnen"
+        "StkOpenTool": "Tool öffnen",
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
     },
     "VersionTag": {
         "FetchingFromServer": "Vom Server abrufen...",

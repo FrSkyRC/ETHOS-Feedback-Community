@@ -1218,7 +1218,8 @@
         "StkRejected": "Enheten avviste 'firmwaren'",
         "StkEmptyFile": "'Firmware' filen er tom",
         "StkReadFailed": "Kunne ikke lese 'firmware' filen",
-        "StkOpenTool": "Åpne verktøy"
+        "StkOpenTool": "Åpne verktøy",
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
     },
     "VersionTag": {
         "FetchingFromServer": "Henter fra server ...",

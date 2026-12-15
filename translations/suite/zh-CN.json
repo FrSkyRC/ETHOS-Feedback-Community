@@ -1255,7 +1255,8 @@
         "StkRejected": "设备拒绝了固件",
         "StkEmptyFile": "固件文件是空的",
         "StkReadFailed": "无法读取固件文件",
-        "StkOpenTool": "打开工具"
+        "StkOpenTool": "打开工具",
+        "FamilyFlashSuccessfully": "{{family}} 烧录成功"
     },
     "VersionTag": {
         "FetchingFromServer": "正在从服务器拉取 ...",

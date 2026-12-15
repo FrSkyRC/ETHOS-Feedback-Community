@@ -1218,7 +1218,8 @@
         "StkRejected": "Le périphérique a refusé le firmware",
         "StkEmptyFile": "Le fichier firmware est vide",
         "StkReadFailed": "Impossible de lire le fichier firmware",
-        "StkOpenTool": "Ouvrir l'outil"
+        "StkOpenTool": "Ouvrir l'outil",
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
     },
     "VersionTag": {
         "FetchingFromServer": "Récupération depuis le serveur...",
