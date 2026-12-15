@@ -1632,6 +1632,10 @@
                     "1": "Datei-Explorer: Datei und Ordner erstellen",
                     "2": "Datei-Explorer: Datei und Ordner löschen",
                     "3": "Code-Editor: Strg+Ziffernblock / zum Umschalten der Lua-Zeilenkommentare"
+                },
+                "2026-12-15": {
+                    "1": "Modelleditor: Ein Element (Mischer, Stoppuhr, logischer Schalter, Spezialfunktion, Kurve, Variable, Flugphase) mit der Schaltfläche in seiner Kopfzeile kopieren und in ein anderes Modell einfügen; die Schaltfläche Einfügen ist nur verfügbar, wenn die Zwischenablage ein Element derselben Art enthält, und Verweise auf Elemente, die das Modell nicht hat, werden gemeldet",
+                    "2": "Explorer: Es können mehrere Explorer-Bereiche geöffnet werden, um zwei Modelle nebeneinander zu sehen (oder ein Modell und das aktuelle)"
                 }
             }
         },

@@ -1629,6 +1629,10 @@
                     "1": "Eksplorator plików: tworzenie pliku i folderu",
                     "2": "Eksplorator plików: usuwanie pliku i folderu",
                     "3": "Edytor kodu: Ctrl+Klawiatura numeryczna / przełącza komentarze wierszy Lua"
+                },
+                "2026-12-15": {
+                    "1": "Edytor modelu: skopiuj element (mikser, licznik, przełącznik logiczny, funkcję specjalną, krzywą, zmienną, fazę lotu) przyciskiem w jego nagłówku i wklej go do innego modelu; przycisk Wklej jest dostępny tylko wtedy, gdy schowek zawiera element tego samego rodzaju, a odwołania do elementów, których model nie ma, są zgłaszane",
+                    "2": "Eksplorator: można otworzyć kilka paneli Eksploratora, aby zobaczyć dwa modele obok siebie (lub model i bieżący)"
                 }
             }
         },

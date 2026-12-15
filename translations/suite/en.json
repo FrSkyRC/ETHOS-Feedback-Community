@@ -1410,6 +1410,10 @@
                     "1": "File explorer: create file and folder",
                     "2": "File explorer: delete file and folder",
                     "3": "Code editor: Ctrl+Numpad/ to toggle Lua line comments"
+                },
+                "2026-12-15": {
+                    "1": "Model editor: copy an element (mix, timer, logic switch, special function, curve, variable, flight mode) with the button of its header and paste it in another model; the Paste button is available when the clipboard holds an element of the same kind, and the references to elements the model doesn't have are reported",
+                    "2": "Explorer: several Explorer panels can be opened, to see two models side by side (or a model and the current one)"
                 }
             }
         },

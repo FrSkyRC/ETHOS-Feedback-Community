@@ -1632,6 +1632,10 @@
                     "1": "Explorador de arquivos: criar arquivo e pasta",
                     "2": "Explorador de arquivos: excluir arquivo e pasta",
                     "3": "Editor de código: Ctrl+Teclado numérico / para alternar os comentários de linha Lua"
+                },
+                "2026-12-15": {
+                    "1": "Editor de modelos: copie um elemento (mixagem, temporizador, chave lógica, função especial, curva, variável, modo de voo) com o botão do seu cabeçalho e cole em outro modelo; o botão Colar só fica disponível se a área de transferência contiver um elemento do mesmo tipo, e as referências a elementos que o modelo não tem são indicadas",
+                    "2": "Explorador: vários painéis Explorador podem ser abertos, para ver dois modelos lado a lado (ou um modelo e o atual)"
                 }
             }
         },

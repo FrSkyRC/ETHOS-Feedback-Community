@@ -1632,6 +1632,10 @@
                     "1": "Explorateur de fichiers : créer un fichier et un dossier",
                     "2": "Explorateur de fichiers : supprimer un fichier et un dossier",
                     "3": "Éditeur de code : Ctrl+Pavé num / pour commenter ou décommenter les lignes Lua"
+                },
+                "2026-12-15": {
+                    "1": "Éditeur de modèle : copiez un élément (mixage, timer, inter logique, fonction spéciale, courbe, variable, mode de vol) avec le bouton de son en-tête et collez-le dans un autre modèle ; le bouton Coller n'est disponible que si le presse-papiers contient un élément du même type, et les références à des éléments que le modèle n'a pas sont signalées",
+                    "2": "Explorateur : plusieurs panneaux Explorateur peuvent être ouverts, pour voir deux modèles côte à côte (ou un modèle et le modèle courant)"
                 }
             }
         },

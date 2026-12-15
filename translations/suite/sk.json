@@ -1632,6 +1632,10 @@
                     "1": "Prieskumník súborov: vytvorenie súboru a priečinka",
                     "2": "Prieskumník súborov: odstránenie súboru a priečinka",
                     "3": "Editor kódu: Ctrl+Numerická klávesnica / prepína komentáre riadkov Lua"
+                },
+                "2026-12-15": {
+                    "1": "Editor modelu: skopírujte prvok (mix, časovač, logický prepínač, špeciálnu funkciu, krivku, premennú, letovú fázu) tlačidlom v jeho hlavičke a vložte ho do iného modelu; tlačidlo Vložiť je dostupné len vtedy, keď schránka obsahuje prvok rovnakého druhu, a odkazy na prvky, ktoré model nemá, sú hlásené",
+                    "2": "Prieskumník: je možné otvoriť niekoľko panelov Prieskumníka, aby bolo možné vidieť dva modely vedľa seba (alebo model a aktuálny)"
                 }
             }
         },

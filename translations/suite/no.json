@@ -1632,6 +1632,10 @@
                     "1": "Filutforsker: opprett fil og mappe",
                     "2": "Filutforsker: slett fil og mappe",
                     "3": "Koderedigerer: Ctrl+Numpad / for å slå Lua-linjekommentarer av og på"
+                },
+                "2026-12-15": {
+                    "1": "Modellredigerer: kopier et element (miks, timer, logisk bryter, spesialfunksjon, kurve, variabel, flymodus) med knappen i overskriften og lim det inn i en annen modell; Lim inn er bare tilgjengelig når utklippstavlen inneholder et element av samme type, og referanser til elementer modellen ikke har, blir rapportert",
+                    "2": "Utforsker: flere Utforsker-paneler kan åpnes, for å se to modeller side om side (eller en modell og den gjeldende)"
                 }
             }
         },

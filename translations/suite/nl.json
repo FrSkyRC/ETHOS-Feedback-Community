@@ -1632,6 +1632,10 @@
                     "1": "Bestandsverkenner: bestand en map maken",
                     "2": "Bestandsverkenner: bestand en map verwijderen",
                     "3": "Code-editor: Ctrl+Numpad / om Lua-regelcommentaar om te schakelen"
+                },
+                "2026-12-15": {
+                    "1": "Modeleditor: kopieer een element (mix, timer, logische schakelaar, speciale functie, curve, variabele, vliegmodus) met de knop in de kop en plak het in een ander model; de knop Plakken is alleen beschikbaar als het klembord een element van hetzelfde type bevat, en verwijzingen naar elementen die het model niet heeft worden gemeld",
+                    "2": "Verkenner: er kunnen meerdere Verkenner-panelen worden geopend, om twee modellen naast elkaar te zien (of een model en het huidige)"
                 }
             }
         },

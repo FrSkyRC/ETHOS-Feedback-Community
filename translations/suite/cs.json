@@ -1632,6 +1632,10 @@
                     "1": "Průzkumník souborů: vytvoření souboru a složky",
                     "2": "Průzkumník souborů: smazání souboru a složky",
                     "3": "Editor kódu: Ctrl+Numerická klávesnice / přepíná komentáře řádků Lua"
+                },
+                "2026-12-15": {
+                    "1": "Editor modelu: zkopírujte prvek (mix, časovač, logický přepínač, speciální funkci, křivku, proměnnou, letovou fázi) tlačítkem v jeho záhlaví a vložte jej do jiného modelu; tlačítko Vložit je dostupné jen tehdy, když schránka obsahuje prvek stejného druhu, a odkazy na prvky, které model nemá, jsou hlášeny",
+                    "2": "Průzkumník: lze otevřít několik panelů Průzkumníka, aby bylo možné vidět dva modely vedle sebe (nebo model a aktuální)"
                 }
             }
         },

@@ -1632,6 +1632,10 @@
                     "1": "Explorador de archivos: crear archivo y carpeta",
                     "2": "Explorador de archivos: eliminar archivo y carpeta",
                     "3": "Editor de código: Ctrl+Teclado numérico / para alternar los comentarios de línea Lua"
+                },
+                "2026-12-15": {
+                    "1": "Editor de modelos: copie un elemento (mezcla, temporizador, interruptor lógico, función especial, curva, variable, modo de vuelo) con el botón de su encabezado y péguelo en otro modelo; el botón Pegar solo está disponible si el portapapeles contiene un elemento del mismo tipo, y se señalan las referencias a elementos que el modelo no tiene",
+                    "2": "Explorador: se pueden abrir varios paneles Explorador, para ver dos modelos lado a lado (o un modelo y el actual)"
                 }
             }
         },

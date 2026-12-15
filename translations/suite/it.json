@@ -1632,6 +1632,10 @@
                     "1": "Esplora file: crea file e cartella",
                     "2": "Esplora file: elimina file e cartella",
                     "3": "Editor di codice: Ctrl+Tastierino / per attivare/disattivare i commenti di riga Lua"
+                },
+                "2026-12-15": {
+                    "1": "Editor dei modelli: copia un elemento (mix, timer, interruttore logico, funzione speciale, curva, variabile, fase di volo) con il pulsante della sua intestazione e incollalo in un altro modello; il pulsante Incolla è disponibile solo se gli appunti contengono un elemento dello stesso tipo, e i riferimenti a elementi che il modello non ha vengono segnalati",
+                    "2": "Esplora: si possono aprire più pannelli Esplora, per vedere due modelli affiancati (o un modello e quello corrente)"
                 }
             }
         },
