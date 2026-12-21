@@ -1246,7 +1246,7 @@
         "StkReadFailed": "Die Firmware-Datei konnte nicht gelesen werden",
         "StkOpenTool": "Tool öffnen",
         "FamilyFlashSuccessfully": "{{family}} erfolgreich geflasht",
-        "Assets": "Assets"
+        "Assets": "Bilder"
     },
     "VersionTag": {
         "FetchingFromServer": "Vom Server abrufen...",
