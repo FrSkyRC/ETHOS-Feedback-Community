@@ -1245,7 +1245,8 @@
         "StkEmptyFile": "'Firmware' filen er tom",
         "StkReadFailed": "Kunne ikke lese 'firmware' filen",
         "StkOpenTool": "Åpne verktøy",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "Assets": "Assets"
     },
     "VersionTag": {
         "FetchingFromServer": "Henter fra server ...",
@@ -1579,11 +1580,11 @@
                 "2026-12-07": {
                     "1": "Modellredigering: Rediger modeller på nett. Du kan endre simulatorens gjeldende modell (via menyen «Last ned» > «Rediger gjeldende modell») eller redigere modellfiler fra filutforskeren. Redigeringsverktøyet har fire visninger, der endringer synkroniseres på tvers av alle; endringene trer først i kraft når du klikker på «Lagre»-knappen.",
                     "2": "Modellredigering: JSON-visning: Viser modellen i JSON-format, noe som gjør det mulig å lese eller endre den direkte.",
-                    "3": "Modellredigering: Dokumentvisning: Presenterer hele modellen som et menneskelig lesbart dokument, som kan lastes ned i Markdown-format.",                     
+                    "3": "Modellredigering: Dokumentvisning: Presenterer hele modellen som et menneskelig lesbart dokument, som kan lastes ned i Markdown-format.",
                     "4": "Modellredigering: Diagramvisning: Viser koblinger mellom sensorer, tidsbrytere, logiske brytere og spesialfunksjoner. Hold markøren over en boks for å fremheve tilkoblingene; klikk for å beholde markeringen mens du blar (trykk på Escape eller klikk i det tomme området ved siden av en boks for å fjerne markeringen). Klikk på blyantikonet på en boks for å redigere den (du kan også dobbeltklikke eller trykke på Enter). Diagrammet kan lastes ned som en PDF.",
                     "5": "CSV-analysator (panelmeny): Visualiserer CSV-loggfiler fra fjernkontrollen i form av grafer. Velg kanaler for å se verdiene deres på et gitt tidspunkt, samt minimums-, maksimums- og gjennomsnittsverdier. Flere logger kan åpnes side om side.",
                     "6": "Legg til modell (opplastingsmeny): Legg til en modellfil i senderens modelliste, samtidig som den gjeldende modellen forblir aktiv. Støttede formater inkluderer: Ethos (.bin, .json), EdgeTX (.yml), OpenTX 2.2/2.3 (.otx fra Companion, .bin fra SD-kort, eller Taranis EEPROM .bin/.eepe-filer), JETI (.jsn) og Spektrum iX/DX (.ispm, .spm). Flymoduser (inkludert tilhørende brytere), «dual rates», eksponentielle innstillinger, kurver (konvertert til Ethos-mikser), servoer, logiske brytere, spesialfunksjoner og tidtakere – samt helikopterkonfigurasjoner fra JETI og Spektrum – blir alle konvertert; innstillinger for RF-systemet forblir tomme. Før modellen legges til, vises en oversikt over hva som vil bli konvertert – inkludert kanalutslag (µs), flymoduser og tidtakere – samt elementer som må gjennomgås, er blitt justert, eller ikke kunne konverteres. En detaljert rapport er også tilgjengelig for nedlasting. Hvis en fil inneholder flere modeller, kan du velge hvilken eller hvilke modeller som skal importeres.",
-                    "7": "Endringslogg: En kronologisk oversikt over oppdateringer, der nye tillegg er fremhevet. Det finnes også en søkefunksjon for å finne spesifikke endringer."  
+                    "7": "Endringslogg: En kronologisk oversikt over oppdateringer, der nye tillegg er fremhevet. Det finnes også en søkefunksjon for å finne spesifikke endringer."
                 },
                 "2026-11-11": {
                     "1": "Filbehandler: Oppdateringsknapp for disker og mapper – nyttig, for eksempel når du ser på en modell som nettopp er opprettet på radioen",
@@ -1600,7 +1601,7 @@
                     "3": "Senderforbindelse. På fjernkontroller uten berøringsskjerm (f.eks. X14...) vil et trykk på fjernkontrollens skjerm velge og klikke på knappen, feltet eller menyelementet som befinner seg under musepekeren.",
                     "4": "Senderforbindelse. Tastaturet kan brukes til å skrive inn tekst i tekstfelt på fjernkontrollen, selv om denne mangler berøringsskjerm.",
                     "5": "Filutforsker. Lagringsområder vises som disker; hvis et SD-kort er satt inn, vises både «Lokal» og «SD», i tråd med temaets fargeoppsett.",
-                    "6": "Filutforsker. Oppdaterer filoversikten automatisk når en fjernkontroll kobles til.
+                    "6": "Filutforsker. Oppdaterer filoversikten automatisk når en fjernkontroll kobles til."
                 },
                 "2026-10-27": {
                     "1": "Telemetri: CRSF-sensorer mottatt fra eksterne moduler (forbindelse, batteri, GPS, barometer, Vario, lufthastighet, orientering, flymodus, turtall, temperatur, spenning i batteritceller), samt fastvaren som støtter disse"
@@ -1614,7 +1615,7 @@
                     "6": "Versjonen for X20 PRO er nå tilgjengelig, med utgangspunkt i den opprinnelige fjernkontrollmodellen."
                 },
                 "2026-10-16": {
-                   "1": "KI kan nå lese og redigere modeller, kjøre makroer, ta skjermbilder, samt simulere berøringer på berøringsskjerm og fysiske knappetrykk.",
+                    "1": "KI kan nå lese og redigere modeller, kjøre makroer, ta skjermbilder, samt simulere berøringer på berøringsskjerm og fysiske knappetrykk.",
                     "2": "USB-tilkoblet fjernkontroll (modus for ekstern styring): Skjermen på fjernkontrollen speiles, og knappetrykk eller berøringsinput sendes til fjernkontrollen.",
                     "3": "Deling av fjernkontroll: Opprett en lenke som kan deles med venner, slik at de kan se og betjene fjernkontrollen din direkte fra sin egen nettleser.",
                     "4": "Når en fjernkontroll er tilkoblet, viser panelet statusen: kanaler, konsoll (Lua-utdata og feilmeldinger), filer i kodeeditoren, toppdisplayet og betjeningselementer (knapper, trim og funksjonsbrytere).",
@@ -1623,19 +1624,19 @@
                     "7": "JSON-editor for modeller: Redigerte JSON-data kan overføres tilbake til modellen.",
                     "8": "Telemetri: Støtte lagt til for mottakertelemetri (Rx Telemetry) og Power 900M-sensorer.",
                     "9": "Telemetri: Oppretter automatisk RSSI- og VFR-sensorer for modeller som bruker 900M-båndet."
-                 },
+                },
                 "2026-09-10": {
                     "1": "Telemetri: Turtallssensor (RPM) lagt til",
-                    "2": "Fargene i simulatoren samsvarer nå med Ethos-temaet"  
+                    "2": "Fargene i simulatoren samsvarer nå med Ethos-temaet"
                 },
                 "2026-08-17": {
                     "1": "Telemetri: Rettet inndata for appId",
                     "2": "Telemetri: Automatisk innlesing av sensorer fra modellen"
                 },
                 "2026-06-29": {
-                     "1": "Filutforsker: Opprett filer og mapper",
+                    "1": "Filutforsker: Opprett filer og mapper",
                     "2": "Filutforsker: Slett filer og mapper",
-                    "3": "Kodeeditor: Ctrl + talltastatur / Slå Lua-linjekommentarer av eller på"  
+                    "3": "Kodeeditor: Ctrl + talltastatur / Slå Lua-linjekommentarer av eller på"
                 },
                 "2026-12-15": {
                     "1": "Modellredigering: Bruk knappene i overskriftene for de ulike elementene (mikser, tidtakere, logiske brytere, spesialfunksjoner, kurver, variabler, flymoduser) til å kopiere elementer og lime dem inn i en annen modell. «Lim inn»-knappen er bare aktiv når utklippstavlen inneholder et element av samme type; systemet vil også gi beskjed dersom elementer som det refereres til, mangler i målmodellen.",
