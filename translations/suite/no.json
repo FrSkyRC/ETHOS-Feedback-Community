@@ -1245,8 +1245,8 @@
         "StkEmptyFile": "'Firmware' filen er tom",
         "StkReadFailed": "Kunne ikke lese 'firmware' filen",
         "StkOpenTool": "Åpne verktøy",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
-        "Assets": "Assets"
+        "FamilyFlashSuccessfully": "Vellykket 'flashing' av {{family}}",
+        "Assets": "Ressurser"
     },
     "VersionTag": {
         "FetchingFromServer": "Henter fra server ...",
