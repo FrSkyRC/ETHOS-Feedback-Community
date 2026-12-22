@@ -825,6 +825,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Použít v simulátoru",
             "LoadInSimulator": "Načíst tento model v simulátoru",
+            "SaveModelFile": "Uložit do tohoto souboru modelu (bez načtení v simulátoru)",
             "MaxFlightModes": "{{count}} letových režimů: maximum",
             "MaxMixes": "{{count}} mixérů: maximum",
             "MaxTimers": "{{count}} stopek: maximum",
@@ -838,6 +839,9 @@
             "ModelApplied": "Model použit",
             "ApplyFailed": "Model se nepodařilo použít",
             "ApplyFailedReason": "Model se nepodařilo použít: {{error}}",
+            "ModelFileSaved": "{{file}} uloženo",
+            "SaveFailed": "{{file}} se nepodařilo uložit",
+            "SaveFailedReason": "{{file}} se nepodařilo uložit: {{error}}",
             "ModuleN": "Modul {{number}}",
             "Clipboard": {
                 "Copy": "Kopírovat",
@@ -864,6 +868,22 @@
                 "CopiedCount": "Vybráno a zkopírováno: {{count}}. Vložte je do stejného seznamu jiného modelu.",
                 "ClearWarning": "Smazat upozornění",
                 "WarningTooltip": "Vložený prvek: zobrazit, co zkontrolovat"
+            },
+            "Simplify": {
+                "Button": "Zjednodušit",
+                "Tooltip": "Sloučit mixy, které dělají totéž na více kanálech (levé a pravé křidélko...), a plyn s jeho vypnutím a pevné hodnoty přičtené ke kanálu",
+                "Confirm": "Počet změn mixů k použití: {{count}} (můžete je zrušit tím, že neuložíte):",
+                "Done": "Použito změn: {{count}}. Zkontrolujte výsledek a uložte.",
+                "NothingToSimplify": "Není co zjednodušit: žádné mixy nelze sloučit.",
+                "Rules": {
+                    "merge-outputs": "Mixy sloučené na více výstupů",
+                    "throttle-cut": "Plyn a vypnutí plynu",
+                    "merge-constants": "Pevná hodnota jako offset",
+                    "channel-to-var": "Kanál použitý jako parametr se mění na proměnnou"
+                },
+                "Before": "Před",
+                "After": "Po",
+                "Notes": "Ke kontrole"
             }
         },
         "BackupRecovery": {

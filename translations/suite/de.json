@@ -825,6 +825,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Auf den Simulator anwenden",
             "LoadInSimulator": "Dieses Modell im Simulator laden",
+            "SaveModelFile": "In dieser Modelldatei speichern (ohne sie im Simulator zu laden)",
             "MaxFlightModes": "{{count}} Flugphasen: das Maximum",
             "MaxMixes": "{{count}} Mischer: das Maximum",
             "MaxTimers": "{{count}} Timer: das Maximum",
@@ -838,6 +839,9 @@
             "ModelApplied": "Modell angewendet",
             "ApplyFailed": "Modell konnte nicht angewendet werden",
             "ApplyFailedReason": "Modell konnte nicht angewendet werden: {{error}}",
+            "ModelFileSaved": "{{file}} gespeichert",
+            "SaveFailed": "{{file}} konnte nicht gespeichert werden",
+            "SaveFailedReason": "{{file}} konnte nicht gespeichert werden: {{error}}",
             "ModuleN": "Modul {{number}}",
             "Clipboard": {
                 "Copy": "Kopieren",
@@ -864,6 +868,22 @@
                 "CopiedCount": "{{count}} ausgewählt und kopiert: In dieselbe Liste eines anderen Modells einfügen.",
                 "ClearWarning": "Warnung löschen",
                 "WarningTooltip": "Eingefügtes Element: siehe, was zu prüfen ist"
+            },
+            "Simplify": {
+                "Button": "Vereinfachen",
+                "Tooltip": "Mischer zusammenfassen, die auf mehreren Kanälen dasselbe tun (linkes und rechtes Querruder...), sowie Gas mit seiner Abschaltung sowie feste Werte, die zu einem Kanal addiert werden",
+                "Confirm": "{{count}} Änderung(en) an den Mischern (durch Nichtspeichern rückgängig zu machen):",
+                "Done": "{{count}} Änderung(en) angewendet. Ergebnis prüfen, dann speichern.",
+                "NothingToSimplify": "Nichts zu vereinfachen: Es lassen sich keine Mischer zusammenfassen.",
+                "Rules": {
+                    "merge-outputs": "Mischer auf mehrere Ausgänge zusammengefasst",
+                    "throttle-cut": "Gas und Gasabschaltung",
+                    "merge-constants": "Fester Wert als Offset",
+                    "channel-to-var": "Als Parameter genutzter Kanal wird zur Variablen"
+                },
+                "Before": "Vorher",
+                "After": "Nachher",
+                "Notes": "Zu prüfen"
             }
         },
         "BackupRecovery": {

@@ -825,6 +825,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Toepassen op de simulator",
             "LoadInSimulator": "Dit model in de simulator laden",
+            "SaveModelFile": "Opslaan in dit modelbestand (zonder het in de simulator te laden)",
             "MaxFlightModes": "{{count}} vluchtmodussen: het maximum",
             "MaxMixes": "{{count}} mixes: het maximum",
             "MaxTimers": "{{count}} timers: het maximum",
@@ -838,6 +839,9 @@
             "ModelApplied": "Model toegepast",
             "ApplyFailed": "Model toepassen mislukt",
             "ApplyFailedReason": "Model toepassen mislukt: {{error}}",
+            "ModelFileSaved": "{{file}} opgeslagen",
+            "SaveFailed": "{{file}} kon niet worden opgeslagen",
+            "SaveFailedReason": "{{file}} kon niet worden opgeslagen: {{error}}",
             "ModuleN": "Module {{number}}",
             "Clipboard": {
                 "Copy": "Kopiëren",
@@ -864,6 +868,22 @@
                 "CopiedCount": "{{count}} geselecteerd en gekopieerd: plak ze in dezelfde lijst van een ander model.",
                 "ClearWarning": "Waarschuwing wissen",
                 "WarningTooltip": "Geplakt element: bekijk wat te controleren"
+            },
+            "Simplify": {
+                "Button": "Vereenvoudigen",
+                "Tooltip": "Mixen groeperen die hetzelfde doen op meerdere kanalen (linker- en rechterkleppen...), en het gas met de gasuitschakeling en de vaste waarden die bij een kanaal worden opgeteld",
+                "Confirm": "{{count}} wijziging(en) in de mixen (ongedaan te maken door niet op te slaan):",
+                "Done": "{{count}} wijziging(en) toegepast. Controleer het resultaat en sla op.",
+                "NothingToSimplify": "Niets te vereenvoudigen: er kunnen geen mixen worden gegroepeerd.",
+                "Rules": {
+                    "merge-outputs": "Mixen gegroepeerd op meerdere uitgangen",
+                    "throttle-cut": "Gas en gasuitschakeling",
+                    "merge-constants": "Vaste waarde als offset",
+                    "channel-to-var": "Kanaal gebruikt als parameter wordt een variabele"
+                },
+                "Before": "Voor",
+                "After": "Na",
+                "Notes": "Te controleren"
             }
         },
         "BackupRecovery": {

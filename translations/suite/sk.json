@@ -864,6 +864,22 @@
                 "CopiedCount": "Vybrané a skopírované: {{count}}. Vložte ich do rovnakého zoznamu v inom modeli.",
                 "ClearWarning": "Vymazať upozornenie",
                 "WarningTooltip": "Vložený prvok: zobraziť, čo skontrolovať"
+            },
+            "Simplify": {
+                "Button": "Zjednodušiť",
+                "Tooltip": "Zlúčiť mixy, ktoré robia to isté na viacerých kanáloch (ľavé a pravé krídelko...), a plyn s jeho vypnutím a pevné hodnoty pripočítané ku kanálu",
+                "Confirm": "Počet zmien mixov na použitie: {{count}} (môžete ich zrušiť tým, že neuložíte):",
+                "Done": "Použitých zmien: {{count}}. Skontrolujte výsledok a uložte.",
+                "NothingToSimplify": "Niet čo zjednodušiť: žiadne mixy sa nedajú zlúčiť.",
+                "Rules": {
+                    "merge-outputs": "Mixy zlúčené na viac výstupov",
+                    "throttle-cut": "Plyn a vypnutie plynu",
+                    "merge-constants": "Pevná hodnota ako offset",
+                    "channel-to-var": "Kanál použitý ako parameter sa mení na premennú"
+                },
+                "Before": "Pred",
+                "After": "Po",
+                "Notes": "Na kontrolu"
             }
         },
         "BackupRecovery": {
