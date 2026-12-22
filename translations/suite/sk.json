@@ -1261,7 +1261,8 @@
         "StkEmptyFile": "The firmware file is empty",
         "StkReadFailed": "Could not read the firmware file",
         "StkOpenTool": "Open tool",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "Assets": "Assets"
     },
     "VersionTag": {
         "FetchingFromServer": "Načítavanie zo servera ...",

@@ -1298,7 +1298,8 @@
         "StkEmptyFile": "固件文件是空的",
         "StkReadFailed": "无法读取固件文件",
         "StkOpenTool": "打开工具",
-        "FamilyFlashSuccessfully": "{{family}} 烧录成功"
+        "FamilyFlashSuccessfully": "{{family}} 烧录成功",
+        "Assets": "文件"
     },
     "VersionTag": {
         "FetchingFromServer": "正在从服务器拉取 ...",

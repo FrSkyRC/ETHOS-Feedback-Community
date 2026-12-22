@@ -1265,7 +1265,8 @@
         "StkEmptyFile": "El archivo de firmware está vacío",
         "StkReadFailed": "No se pudo leer el archivo de firmware file",
         "StkOpenTool": "Abrir herramienta",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully"
+        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "Assets": "Assets"
     },
     "VersionTag": {
         "FetchingFromServer": "Obteniendo desde el servidor ...",
