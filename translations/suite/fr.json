@@ -844,16 +844,16 @@
                 "baseline": "standard"
             },
             "Clipboard": {
-                "ClearedReference": "Il faisait référence à « {{kind}} {{name}} », supprimé : cette référence est maintenant vide (« --- »), et une condition vide est toujours vraie. À vérifier.",
+                "ClearedReference": "Il faisait référence à « {{kind}} {{name}} », supprimer : cette référence est maintenant vide (« --- »), et une condition vide est toujours vraie. À vérifier.",
                 "Copy": "Copier",
                 "Paste": "Coller l'élément copié",
-                "Copied": "Copié dans le presse-papiers : collez-le dans un modèle depuis le menu Actions.",
+                "Copied": "Copier dans le presse-papiers : coller-le dans un modèle depuis le menu Actions.",
                 "CopyFailed": "Impossible d'écrire dans le presse-papiers.",
-                "PasteFailed": "Impossible de lire le presse-papiers : autorisez son accès dans le navigateur.",
+                "PasteFailed": "Impossible de lire le presse-papiers : autoriser son accès dans le navigateur.",
                 "NothingToPaste": "Le presse-papiers ne contient pas d'élément copié depuis l'éditeur de modèle.",
                 "WrongKind": "Le presse-papiers contient un élément « {{copied}} », il ne peut pas être collé comme « {{here}} ».",
                 "NoRoom": "Plus de place dans ce modèle pour un autre élément « {{item}} ».",
-                "Pasted": "Collé à la fin de la liste.",
+                "Pasted": "Coller à la fin de la liste.",
                 "MissingReference": "Erreur : il fait référence à « {{kind}} {{name}} » qui n'existe pas dans ce modèle.",
                 "CheckReferences": "Vérifiez ce à quoi il fait référence, ce n'est peut-être pas le même élément que dans le premier modèle : {{names}}.",
                 "Items": {
@@ -956,7 +956,7 @@
                 "FromMix": "D'après un mixage Ethos",
                 "FromName": "Proposé d'après le nom de la voie : à vérifier",
                 "ResetTarget": "Revenir à la voie du plan",
-                "LeftOutShort": "laissé de côté",
+                "LeftOutShort": "laisser de côté",
                 "NoServo": "Aucun servo : aucun mixage n'écrit sur une voie.",
                 "Diagram": {
                     "Before": "Voies du modèle",
@@ -1201,7 +1201,7 @@
         "Remote": {
             "Title": "Contrôle à distance",
             "NeedFirmware": "Nécessite ETHOS 26.2.0-RC5 ou supérieur",
-            "Connecting": "Connecting to the radio",
+            "Connecting": "Connexion radio en cours",
             "WaitingConfirm": "Autoriser le contrôle à distance sur l'écran de la radio",
             "Live": "Contrôle à distance connecté",
             "Refused": "La radio a refusé le contrôle à distance",
@@ -1446,7 +1446,7 @@
         "StkEmptyFile": "Le fichier firmware est vide",
         "StkReadFailed": "Impossible de lire le fichier firmware",
         "StkOpenTool": "Ouvrir l'outil",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "FamilyFlashSuccessfully": "{{family}} mise à jour réussie",
         "Assets": "Assets"
     },
     "VersionTag": {
@@ -1557,8 +1557,8 @@
         "ScreenshotFilePrefix": "Préfixe du nom de fichier",
         "ScreenshotOptions": "Options de capture d'écran",
         "DarkMode": "Mode sombre",
-        "BoldText": "Bold text",
-        "BoldTextDesc": "Make all text heavier for easier reading"
+        "BoldText": "Texte gras",
+        "BoldTextDesc": "Renforcer la lisibilité du texte"
     },
     "Documentation": {
         "Documentation": "Documentation",
