@@ -1371,7 +1371,9 @@
         "ScreenshotSavePath": "Uložiť cestu",
         "ScreenshotFilePrefix": "Predpona názvu súboru",
         "ScreenshotOptions": "Možnosti snímky obrazovky",
-        "DarkMode": "Tmavý režim"
+        "DarkMode": "Tmavý režim",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Dokumentácia",

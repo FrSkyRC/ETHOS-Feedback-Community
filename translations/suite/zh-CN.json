@@ -1408,7 +1408,9 @@
         "ScreenshotSavePath": "保存路径",
         "ScreenshotFilePrefix": "文件名前缀",
         "ScreenshotOptions": "截图选项",
-        "DarkMode": "深色模式"
+        "DarkMode": "深色模式",
+        "BoldText": "粗体文本",
+        "BoldTextDesc": "加粗所有文字，便于阅读"
     },
     "Documentation": {
         "Documentation": "文档",

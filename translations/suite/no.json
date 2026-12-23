@@ -1375,7 +1375,9 @@
         "ScreenshotSavePath": "Lagre filbane",
         "ScreenshotFilePrefix": "Tekst foran filnavnet",
         "ScreenshotOptions": "Skjermbildevalg",
-        "DarkMode": "Mørk modus"
+        "DarkMode": "Mørk modus",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Dokumentasjon",

@@ -1375,7 +1375,9 @@
         "ScreenshotSavePath": "Speicherpfad",
         "ScreenshotFilePrefix": "Dateinamen-Präfix",
         "ScreenshotOptions": "Screenshot-Optionen",
-        "DarkMode": "Dunkelmodus"
+        "DarkMode": "Dunkelmodus",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Dokumentationen",

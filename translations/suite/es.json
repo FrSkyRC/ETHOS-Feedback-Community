@@ -1375,7 +1375,9 @@
         "ScreenshotSavePath": "Guardar dirección",
         "ScreenshotFilePrefix": "Prefijo de nombre de archivo",
         "ScreenshotOptions": "Opciones de capturas",
-        "DarkMode": "Modo oscuro"
+        "DarkMode": "Modo oscuro",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Documentación",
