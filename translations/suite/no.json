@@ -1376,8 +1376,8 @@
         "ScreenshotFilePrefix": "Tekst foran filnavnet",
         "ScreenshotOptions": "Skjermbildevalg",
         "DarkMode": "Mørk modus",
-        "BoldText": "Bold text",
-        "BoldTextDesc": "Make all text heavier for easier reading"
+        "BoldText": "Fet tekst",
+        "BoldTextDesc": "Lager all tekst fet for bedre lesbarhet"
     },
     "Documentation": {
         "Documentation": "Dokumentasjon",
