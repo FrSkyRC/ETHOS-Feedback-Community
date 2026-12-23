@@ -1265,7 +1265,7 @@
         "StkEmptyFile": "Il file del firmware è vuoto",
         "StkReadFailed": "Impossibile leggere il file del firmware",
         "StkOpenTool": "Apri strumento",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "FamilyFlashSuccessfully": "{{family}} Flash eseguito",
         "Assets": "Assets"
     },
     "VersionTag": {
@@ -1375,7 +1375,7 @@
         "ScreenshotSavePath": "Salva percorso",
         "ScreenshotFilePrefix": "Prefisso del nome del file",
         "ScreenshotOptions": "Opzioni di screenshot",
-        "DarkMode": "Dark mode"
+        "DarkMode": "Modo Scuro"
     },
     "Documentation": {
         "Documentation": "Documentazione",
