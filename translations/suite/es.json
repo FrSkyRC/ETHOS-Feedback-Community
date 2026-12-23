@@ -804,6 +804,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Aplicar al simulador",
             "LoadInSimulator": "Cargar este modelo en el simulador",
+            "SaveModelFile": "Guardar en este archivo de modelo (sin cargarlo en el simulador)",
             "MaxFlightModes": "{{count}} modos de vuelo: el máximo",
             "MaxMixes": "{{count}} mezclas: el máximo",
             "MaxTimers": "{{count}} cronómetros: el máximo",
@@ -817,6 +818,9 @@
             "ModelApplied": "Modelo aplicado",
             "ApplyFailed": "No se pudo aplicar el modelo",
             "ApplyFailedReason": "No se pudo aplicar el modelo: {{error}}",
+            "ModelFileSaved": "{{file}} guardado",
+            "SaveFailed": "No se pudo guardar {{file}}",
+            "SaveFailedReason": "No se pudo guardar {{file}}: {{error}}",
             "ModuleN": "Módulo {{number}}",
             "Clipboard": {
                 "Copy": "Copiar",
@@ -843,6 +847,22 @@
                 "CopiedCount": "{{count}} seleccionado(s) y copiado(s): péguelos en la misma lista de otro modelo.",
                 "ClearWarning": "Borrar la advertencia",
                 "WarningTooltip": "Elemento pegado: ver qué comprobar"
+            },
+            "Simplify": {
+                "Button": "Simplificar",
+                "Tooltip": "Agrupar las mezclas que hacen lo mismo en varios canales (alerones izquierdo y derecho...) y el gas con su corte y los valores fijos sumados a un canal",
+                "Confirm": "{{count}} cambio(s) que aplicar a las mezclas (puede anularlos no guardando):",
+                "Done": "{{count}} cambio(s) aplicado(s). Compruebe el resultado y guarde.",
+                "NothingToSimplify": "Nada que simplificar: no se puede agrupar ninguna mezcla.",
+                "Rules": {
+                    "merge-outputs": "Mezclas agrupadas en varias salidas",
+                    "throttle-cut": "Gas y corte de gas",
+                    "merge-constants": "Valor fijo como offset",
+                    "channel-to-var": "Canal usado como parámetro convertido en variable"
+                },
+                "Before": "Antes",
+                "After": "Después",
+                "Notes": "A comprobar"
             }
         },
         "BackupRecovery": {
@@ -1355,7 +1375,9 @@
         "ScreenshotSavePath": "Guardar dirección",
         "ScreenshotFilePrefix": "Prefijo de nombre de archivo",
         "ScreenshotOptions": "Opciones de capturas",
-        "DarkMode": "Modo oscuro"
+        "DarkMode": "Modo oscuro",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Documentación",

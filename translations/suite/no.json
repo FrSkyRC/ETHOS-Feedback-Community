@@ -825,6 +825,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Bruk på simulatoren",
             "LoadInSimulator": "Last denne modellen i simulatoren",
+            "SaveModelFile": "Lagre i denne modellfilen (uten å laste den i simulatoren)",
             "MaxFlightModes": "{{count}} flymoduser - maksimum",
             "MaxMixes": "{{count}} miksere - maksimum",
             "MaxTimers": "{{count}} timere - maksimum",
@@ -838,6 +839,9 @@
             "ModelApplied": "Modell tatt i bruk",
             "ApplyFailed": "Kunne ikke ta modellen i bruk",
             "ApplyFailedReason": "Kunne ikke ta modellen i bruk: {{error}}",
+            "ModelFileSaved": "{{file}} lagret",
+            "SaveFailed": "Kunne ikke lagre {{file}}",
+            "SaveFailedReason": "Kunne ikke lagre {{file}}: {{error}}",
             "ModuleN": "Modul {{number}}",
             "Clipboard": {
                 "Copy": "Kopier",
@@ -864,6 +868,22 @@
                 "CopiedCount": "{{count}} valgt og kopiert. Lim dem inn i samme liste i en annen modell.",
                 "ClearWarning": "Fjern advarsel",
                 "WarningTooltip": "Limt inn element. Se hva som bør sjekkes"
+            },
+            "Simplify": {
+                "Button": "Forenkle",
+                "Tooltip": "Slå sammen miksere som gjør det samme på flere kanaler (venstre og høyre skevror...), og gass med gasskuttet og faste verdier som legges til en kanal",
+                "Confirm": "{{count}} endring(er) i mikserne (kan angres ved å ikke lagre):",
+                "Done": "{{count}} endring(er) utført. Sjekk resultatet, og lagre.",
+                "NothingToSimplify": "Ingenting å forenkle: ingen miksere kan slås sammen.",
+                "Rules": {
+                    "merge-outputs": "Miksere slått sammen på flere utganger",
+                    "throttle-cut": "Gass og gasskutt",
+                    "merge-constants": "Fast verdi som offset",
+                    "channel-to-var": "Kanal brukt som parameter blir en variabel"
+                },
+                "Before": "Før",
+                "After": "Etter",
+                "Notes": "Å sjekke"
             }
         },
         "BackupRecovery": {
@@ -1355,7 +1375,9 @@
         "ScreenshotSavePath": "Lagre filbane",
         "ScreenshotFilePrefix": "Tekst foran filnavnet",
         "ScreenshotOptions": "Skjermbildevalg",
-        "DarkMode": "Mørk modus"
+        "DarkMode": "Mørk modus",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Dokumentasjon",

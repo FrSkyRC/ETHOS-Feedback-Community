@@ -825,6 +825,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "Applica al simulatore",
             "LoadInSimulator": "Carica questo modello nel simulatore",
+            "SaveModelFile": "Salva in questo file di modello (senza caricarlo nel simulatore)",
             "MaxFlightModes": "{{count}} fasi di volo: il massimo",
             "MaxMixes": "{{count}} mix: il massimo",
             "MaxTimers": "{{count}} timer: il massimo",
@@ -838,6 +839,9 @@
             "ModelApplied": "Modello applicato",
             "ApplyFailed": "Impossibile applicare il modello",
             "ApplyFailedReason": "Impossibile applicare il modello: {{error}}",
+            "ModelFileSaved": "{{file}} salvato",
+            "SaveFailed": "Impossibile salvare {{file}}",
+            "SaveFailedReason": "Impossibile salvare {{file}}: {{error}}",
             "ModuleN": "Modulo {{number}}",
             "Clipboard": {
                 "Copy": "Copia",
@@ -864,6 +868,22 @@
                 "CopiedCount": "{{count}} selezionati e copiati: incollali nella stessa lista di un altro modello.",
                 "ClearWarning": "Cancella avviso",
                 "WarningTooltip": "Elemento incollato: vedi cosa controllare"
+            },
+            "Simplify": {
+                "Button": "Semplifica",
+                "Tooltip": "Raggruppa i mixer che fanno la stessa cosa su più canali (alettoni sinistro e destro...) e il gas con il suo taglio e i valori fissi sommati a un canale",
+                "Confirm": "{{count}} modifica/modifiche da applicare ai mixer (si possono annullare non salvando):",
+                "Done": "{{count}} modifica/modifiche applicata/e. Controlla il risultato, poi salva.",
+                "NothingToSimplify": "Niente da semplificare: nessun mixer può essere raggruppato.",
+                "Rules": {
+                    "merge-outputs": "Mixer raggruppati su più uscite",
+                    "throttle-cut": "Gas e taglio gas",
+                    "merge-constants": "Valore fisso come offset",
+                    "channel-to-var": "Canale usato come parametro trasformato in variabile"
+                },
+                "Before": "Prima",
+                "After": "Dopo",
+                "Notes": "Da controllare"
             }
         },
         "BackupRecovery": {
@@ -1245,7 +1265,7 @@
         "StkEmptyFile": "Il file del firmware è vuoto",
         "StkReadFailed": "Impossibile leggere il file del firmware",
         "StkOpenTool": "Apri strumento",
-        "FamilyFlashSuccessfully": "{{family}} flashed successfully",
+        "FamilyFlashSuccessfully": "{{family}} Flash eseguito",
         "Assets": "Assets"
     },
     "VersionTag": {
@@ -1355,7 +1375,9 @@
         "ScreenshotSavePath": "Salva percorso",
         "ScreenshotFilePrefix": "Prefisso del nome del file",
         "ScreenshotOptions": "Opzioni di screenshot",
-        "DarkMode": "Dark mode"
+        "DarkMode": "Modo Scuro",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Documentazione",

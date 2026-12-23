@@ -615,6 +615,7 @@
             "WidgetN": "Widget {{number}}",
             "ApplyToSimulator": "החל על הסימולטור",
             "LoadInSimulator": "טען דגם זה בסימולטור",
+            "SaveModelFile": "שמור בקובץ דגם זה (מבלי לטעון אותו בסימולטור)",
             "MaxFlightModes": "{{count}} מצבי טיסה: המקסימום",
             "MaxMixes": "{{count}} מיקסרים: המקסימום",
             "MaxTimers": "{{count}} טיימרים: המקסימום",
@@ -628,6 +629,9 @@
             "ModelApplied": "הדגם הוחל",
             "ApplyFailed": "החלת הדגם נכשלה",
             "ApplyFailedReason": "החלת הדגם נכשלה: {{error}}",
+            "ModelFileSaved": "{{file}} נשמר",
+            "SaveFailed": "שמירת {{file}} נכשלה",
+            "SaveFailedReason": "שמירת {{file}} נכשלה: {{error}}",
             "ModuleN": "מודול {{number}}",
             "Labels": {
                 "None": "ללא",
@@ -975,6 +979,22 @@
                 "CopiedCount": "{{count}} נבחרו והועתקו: הדביקו אותם באותה רשימה בדגם אחר.",
                 "ClearWarning": "נקה אזהרה",
                 "WarningTooltip": "רכיב שהודבק: הצג מה לבדוק"
+            },
+            "Simplify": {
+                "Button": "פשט",
+                "Tooltip": "איחוד מיקסרים שעושים אותו דבר על מספר ערוצים (מפעילי כנף שמאלי וימני...), ושל המצערת עם הניתוק שלה וערכים קבועים שנוספים לערוץ",
+                "Confirm": "{{count}} שינויים להחלה על המיקסרים (אפשר לבטל אותם על ידי אי־שמירה):",
+                "Done": "{{count}} שינויים הוחלו. בדקו את התוצאה ואז שמרו.",
+                "NothingToSimplify": "אין מה לפשט: לא ניתן לאחד אף מיקסר.",
+                "Rules": {
+                    "merge-outputs": "מיקסרים שאוחדו על מספר יציאות",
+                    "throttle-cut": "מצערת וניתוק מצערת",
+                    "merge-constants": "ערך קבוע כהיסט",
+                    "channel-to-var": "ערוץ המשמש כפרמטר הופך למשתנה"
+                },
+                "Before": "לפני",
+                "After": "אחרי",
+                "Notes": "לבדיקה"
             }
         },
         "ModelImport": {
@@ -1355,7 +1375,9 @@
         "ScreenshotSavePath": "Save path",
         "ScreenshotFilePrefix": "File name prefix",
         "ScreenshotOptions": "Screenshot options",
-        "DarkMode": "Dark mode"
+        "DarkMode": "Dark mode",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Documentation",

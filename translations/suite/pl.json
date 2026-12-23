@@ -890,6 +890,22 @@
                 "CopiedCount": "Zaznaczono i skopiowano: {{count}}. Wklej je na tej samej liście w innym modelu.",
                 "ClearWarning": "Wyczyść ostrzeżenie",
                 "WarningTooltip": "Wklejony element: zobacz, co sprawdzić"
+            },
+            "Simplify": {
+                "Button": "Uprość",
+                "Tooltip": "Połącz miksery robiące to samo na kilku kanałach (lewa i prawa lotka...) oraz gaz z jego odcięciem oraz stałe wartości dodawane do kanału",
+                "Confirm": "Zmiany do zastosowania w mikserach: {{count}} (można je cofnąć, nie zapisując):",
+                "Done": "Zastosowano zmian: {{count}}. Sprawdź wynik, a następnie zapisz.",
+                "NothingToSimplify": "Nie ma czego upraszczać: żadnych mikserów nie można połączyć.",
+                "Rules": {
+                    "merge-outputs": "Miksery połączone na kilku wyjściach",
+                    "throttle-cut": "Gaz i odcięcie gazu",
+                    "merge-constants": "Stała wartość jako offset",
+                    "channel-to-var": "Kanał użyty jako parametr staje się zmienną"
+                },
+                "Before": "Przed",
+                "After": "Po",
+                "Notes": "Do sprawdzenia"
             }
         },
         "AppTitle": "ETHOS",
@@ -1392,7 +1408,9 @@
         "ScreenshotSavePath": "Save path",
         "ScreenshotFilePrefix": "File name prefix",
         "ScreenshotOptions": "Screenshot options",
-        "DarkMode": "Dark mode"
+        "DarkMode": "Dark mode",
+        "BoldText": "Bold text",
+        "BoldTextDesc": "Make all text heavier for easier reading"
     },
     "Documentation": {
         "Documentation": "Dokumentacja",

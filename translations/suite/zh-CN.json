@@ -890,6 +890,22 @@
                 "CopiedCount": "已选择并复制 {{count}} 项：请粘贴到另一个模型的同一列表中。",
                 "ClearWarning": "清除警告",
                 "WarningTooltip": "已粘贴的项目：查看需要检查的内容"
+            },
+            "Simplify": {
+                "Button": "简化",
+                "Tooltip": "合并在多个通道上执行相同操作的混控（左右副翼等），以及油门与其油门切断，以及叠加到通道上的固定值",
+                "Confirm": "将对混控应用 {{count}} 项更改（不保存即可撤销）：",
+                "Done": "已应用 {{count}} 项更改。请检查结果，然后保存。",
+                "NothingToSimplify": "无需简化：没有可合并的混控。",
+                "Rules": {
+                    "merge-outputs": "合并到多个输出的混控",
+                    "throttle-cut": "油门与油门切断",
+                    "merge-constants": "固定值作为偏移",
+                    "channel-to-var": "用作参数的通道转换为变量"
+                },
+                "Before": "之前",
+                "After": "之后",
+                "Notes": "需检查"
             }
         },
         "AppTitle": "ETHOS",
@@ -1392,7 +1408,9 @@
         "ScreenshotSavePath": "保存路径",
         "ScreenshotFilePrefix": "文件名前缀",
         "ScreenshotOptions": "截图选项",
-        "DarkMode": "深色模式"
+        "DarkMode": "深色模式",
+        "BoldText": "粗体文本",
+        "BoldTextDesc": "加粗所有文字，便于阅读"
     },
     "Documentation": {
         "Documentation": "文档",
