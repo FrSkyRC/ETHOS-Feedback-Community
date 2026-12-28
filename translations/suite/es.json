@@ -1498,7 +1498,9 @@
         "DisconnectWarning": "Una tarea está en curso. Si se desconecta la radio la operación fallará y puede que se dañe el dispositivo.",
         "CloseTitle": "Una tarea está en curso",
         "CloseMessage": "Si se cierra la Suite ahora, fallará la operación y se puede dañar el dispositivo.",
-        "CloseAnyway": "Cerrar de todas formas"
+        "CloseAnyway": "Cerrar de todas formas",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "La radio está ocupada",

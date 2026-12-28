@@ -1491,7 +1491,9 @@
         "DisconnectWarning": "A task is in progress. Unplugging the radio will fail the operation and can damage the device.",
         "CloseTitle": "A task is in progress",
         "CloseMessage": "Closing Suite now will fail the operation and can damage the device.",
-        "CloseAnyway": "Close anyway"
+        "CloseAnyway": "Close anyway",
+        "RunInBackground": "转为后台任务",
+        "ExpandProgress": "展开任务进度"
     },
     "RadioLock": {
         "BusyTitle": "Radio is busy",

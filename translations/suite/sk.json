@@ -1494,7 +1494,9 @@
         "DisconnectWarning": "Úloha je v procese. Odpojenie rádia môže poškodiť zariadenie.",
         "CloseTitle": "Úloha je v procese",
         "CloseMessage": "Ak ukončíte Suite teraz, operácia zlyhá a môže poškodiť zariadenie.",
-        "CloseAnyway": "Ukončiť aj tak"
+        "CloseAnyway": "Ukončiť aj tak",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "Radio je zaneprázdnené",

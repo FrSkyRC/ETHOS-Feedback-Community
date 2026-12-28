@@ -1498,7 +1498,9 @@
         "DisconnectWarning": "Probíhá úloha. Odpojení rádia způsobí selhání operace a může poškodit zařízení.",
         "CloseTitle": "Probíhá úloha",
         "CloseMessage": "Zavřením Suite nyní způsobíte selhání operace a můžete poškodit zařízení.",
-        "CloseAnyway": "Přesto zavřít"
+        "CloseAnyway": "Přesto zavřít",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "Rádio je zaneprázdněno",

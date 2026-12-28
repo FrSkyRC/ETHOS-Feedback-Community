@@ -1498,7 +1498,9 @@
         "DisconnectWarning": "Eine Aufgabe ist in Bearbeitung. Wenn Sie den Sender ausstecken, schlägt der Vorgang fehl und das Gerät kann beschädigt werden.",
         "CloseTitle": "Eine Aufgabe wird gerade bearbeitet.",
         "CloseMessage": "Das Schließen der Suite führt jetzt zum Abbruch des Vorgangs und kann das Gerät beschädigen.",
-        "CloseAnyway": "Trotzdem schließen"
+        "CloseAnyway": "Trotzdem schließen",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "Der Sender ist belegt.",

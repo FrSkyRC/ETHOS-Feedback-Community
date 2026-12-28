@@ -1498,7 +1498,9 @@
         "DisconnectWarning": "È in corso un'operazione. Scollegare la radio interromperà l'operazione e potrebbe danneggiare il dispositivo.",
         "CloseTitle": "Un'attività è in corso",
         "CloseMessage": "Se chiudi Suite in questo momento, l'operazione non andrà a buon fine e potresti danneggiare il dispositivo.",
-        "CloseAnyway": "Chiudi comunque"
+        "CloseAnyway": "Chiudi comunque",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "La radio è occupata",

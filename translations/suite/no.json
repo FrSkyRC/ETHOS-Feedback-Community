@@ -1498,7 +1498,9 @@
         "DisconnectWarning": "En oppgave kjører. Hvis du kobler fra radioen vil operasjonen feile og det kan skade enheten.",
         "CloseTitle": "En oppgave kjører",
         "CloseMessage": "Hvis du avslutter Suite nå, vil operasjonen feile og det kan skade enheten.",
-        "CloseAnyway": "Lukk uansett"
+        "CloseAnyway": "Lukk uansett",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "Radioen er opptatt",

@@ -1679,7 +1679,9 @@
         "DisconnectWarning": "Une tâche est en cours. Débrancher la radio fera échouer l'opération et peut endommager l'appareil.",
         "CloseTitle": "Une tâche est en cours",
         "CloseMessage": "Fermer Suite maintenant fera échouer l'opération et peut endommager l'appareil.",
-        "CloseAnyway": "Fermer quand même"
+        "CloseAnyway": "Fermer quand même",
+        "RunInBackground": "Run in background",
+        "ExpandProgress": "Expand task progress"
     },
     "RadioLock": {
         "BusyTitle": "Radio occupée",
