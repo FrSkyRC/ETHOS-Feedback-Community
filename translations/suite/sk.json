@@ -1495,8 +1495,8 @@
         "CloseTitle": "Úloha je v procese",
         "CloseMessage": "Ak ukončíte Suite teraz, operácia zlyhá a môže poškodiť zariadenie.",
         "CloseAnyway": "Ukončiť aj tak",
-        "RunInBackground": "Run in background",
-        "ExpandProgress": "Expand task progress"
+        "RunInBackground": "Spustiť na pozadí",
+        "ExpandProgress": "Rozbaliť priebeh úlohy"
     },
     "RadioLock": {
         "BusyTitle": "Radio je zaneprázdnené",
