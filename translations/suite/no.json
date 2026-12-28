@@ -1499,8 +1499,8 @@
         "CloseTitle": "En oppgave kjører",
         "CloseMessage": "Hvis du avslutter Suite nå, vil operasjonen feile og det kan skade enheten.",
         "CloseAnyway": "Lukk uansett",
-        "RunInBackground": "Run in background",
-        "ExpandProgress": "Expand task progress"
+        "RunInBackground": "Kjør i bakgrunnen",
+        "ExpandProgress": "Ekspander oppgavens fremdrift"
     },
     "RadioLock": {
         "BusyTitle": "Radioen er opptatt",
