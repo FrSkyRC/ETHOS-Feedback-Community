@@ -1038,7 +1038,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "בטל",
+            "Redo": "בצע שוב",
+            "Active": "פעיל",
+            "Inactive": "לא פעיל",
+            "Running": "פועל",
+            "Stopped": "עצור"
         },
         "ModelImport": {
             "Channel": "ערוץ",

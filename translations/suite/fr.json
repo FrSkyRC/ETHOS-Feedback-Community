@@ -1108,7 +1108,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Annuler",
+            "Redo": "Rétablir",
+            "Active": "Actif",
+            "Inactive": "Inactif",
+            "Running": "En cours",
+            "Stopped": "Arrêté"
         },
         "ModelImport": {
             "Channel": "Voie",

@@ -906,7 +906,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Deshacer",
+            "Redo": "Rehacer",
+            "Active": "Activo",
+            "Inactive": "Inactivo",
+            "Running": "En marcha",
+            "Stopped": "Detenido"
         },
         "BackupRecovery": {
             "Advanced": "Avanzado",

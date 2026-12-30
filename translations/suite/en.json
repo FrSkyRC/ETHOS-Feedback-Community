@@ -915,7 +915,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Undo",
+            "Redo": "Redo",
+            "Active": "Active",
+            "Inactive": "Inactive",
+            "Running": "Running",
+            "Stopped": "Stopped"
         },
         "ModelImport": {
             "Channel": "Channel",

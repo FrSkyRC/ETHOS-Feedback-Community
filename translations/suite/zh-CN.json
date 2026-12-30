@@ -1134,7 +1134,13 @@
                 "LeftStick": "左摇杆",
                 "RightStick": "右摇杆",
                 "Point": "点"
-            }
+            },
+            "Undo": "撤销",
+            "Redo": "重做",
+            "Active": "生效",
+            "Inactive": "未生效",
+            "Running": "进行中",
+            "Stopped": "已停止"
         },
         "AppTitle": "ETHOS",
         "Theme": {

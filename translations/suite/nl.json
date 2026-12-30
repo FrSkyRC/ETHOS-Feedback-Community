@@ -927,7 +927,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Ongedaan maken",
+            "Redo": "Opnieuw uitvoeren",
+            "Active": "Actief",
+            "Inactive": "Inactief",
+            "Running": "Loopt",
+            "Stopped": "Gestopt"
         },
         "BackupRecovery": {
             "Advanced": "Advanced",

@@ -927,7 +927,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Annulla",
+            "Redo": "Ripeti",
+            "Active": "Attivo",
+            "Inactive": "Inattivo",
+            "Running": "In corso",
+            "Stopped": "Fermo"
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",

@@ -923,7 +923,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Späť",
+            "Redo": "Znova",
+            "Active": "Aktívny",
+            "Inactive": "Neaktívny",
+            "Running": "Beží",
+            "Stopped": "Zastavené"
         },
         "BackupRecovery": {
             "Advanced": "Pokročilý",

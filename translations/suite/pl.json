@@ -949,7 +949,13 @@
                 "LeftStick": "Left stick",
                 "RightStick": "Right stick",
                 "Point": "Point"
-            }
+            },
+            "Undo": "Cofnij",
+            "Redo": "Ponów",
+            "Active": "Aktywny",
+            "Inactive": "Nieaktywny",
+            "Running": "Działa",
+            "Stopped": "Zatrzymany"
         },
         "AppTitle": "ETHOS",
         "Theme": {
