@@ -921,7 +921,8 @@
             "Active": "Active",
             "Inactive": "Inactive",
             "Running": "Running",
-            "Stopped": "Stopped"
+            "Stopped": "Stopped",
+            "ConfirmResetMixes": "This operation will cause all mixes to be reset.\nAre you sure you want to continue?"
         },
         "ModelImport": {
             "Channel": "Channel",
