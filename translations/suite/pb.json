@@ -964,7 +964,8 @@
             "Inactive": "Inativo",
             "Running": "Rodando",
             "Stopped": "Parado",
-            "ConfirmResetMixes": "Esta mudança irá apagar todas os seus mixers. Continuar ?"
+            "ConfirmResetMixes": "Esta mudança irá apagar todas os seus mixers. Continuar ?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Advanced",

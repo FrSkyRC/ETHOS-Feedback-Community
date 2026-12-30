@@ -964,7 +964,8 @@
             "Inactive": "Neaktivní",
             "Running": "Běží",
             "Stopped": "Zastaveno",
-            "ConfirmResetMixes": "Tato operace způsobí reset všech mixů.\nOpravdu chcete pokračovat?"
+            "ConfirmResetMixes": "Tato operace způsobí reset všech mixů.\nOpravdu chcete pokračovat?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Pokročilé",

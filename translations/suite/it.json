@@ -964,7 +964,8 @@
             "Inactive": "Inattivo",
             "Running": "In corso",
             "Stopped": "Fermo",
-            "ConfirmResetMixes": "Questa operazione provocherà il reset di tutti i mixer.\nSei sicuro di voler continuare?"
+            "ConfirmResetMixes": "Questa operazione provocherà il reset di tutti i mixer.\nSei sicuro di voler continuare?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",

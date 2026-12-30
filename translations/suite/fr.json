@@ -1145,7 +1145,8 @@
             "Inactive": "Inactif",
             "Running": "En cours",
             "Stopped": "Arrêté",
-            "ConfirmResetMixes": "Réinitialiser mixages ?"
+            "ConfirmResetMixes": "Réinitialiser mixages ?",
+            "Rearrange": "Rearrange"
         },
         "ModelImport": {
             "Channel": "Voie",

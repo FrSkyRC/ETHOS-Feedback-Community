@@ -960,7 +960,8 @@
             "Inactive": "Neaktívny",
             "Running": "Beží",
             "Stopped": "Zastavené",
-            "ConfirmResetMixes": "Potvrďte odstránenie mixov."
+            "ConfirmResetMixes": "Potvrďte odstránenie mixov.",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Pokročilý",

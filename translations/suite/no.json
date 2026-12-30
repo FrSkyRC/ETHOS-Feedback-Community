@@ -964,7 +964,8 @@
             "Inactive": "Inaktiv",
             "Running": "Kjører",
             "Stopped": "Stoppet",
-            "ConfirmResetMixes": "Ønsker du å tilbakestille mikserne?"
+            "ConfirmResetMixes": "Ønsker du å tilbakestille mikserne?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Avansert",

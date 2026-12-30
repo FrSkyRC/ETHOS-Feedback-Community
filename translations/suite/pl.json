@@ -986,7 +986,8 @@
             "Inactive": "Nieaktywny",
             "Running": "Działa",
             "Stopped": "Zatrzymany",
-            "ConfirmResetMixes": "Ta operacja zresetuje wszystkie linie miksera.\nCzy kontynuować?"
+            "ConfirmResetMixes": "Ta operacja zresetuje wszystkie linie miksera.\nCzy kontynuować?",
+            "Rearrange": "Rearrange"
         },
         "AppTitle": "ETHOS",
         "Theme": {

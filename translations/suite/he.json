@@ -1075,7 +1075,8 @@
             "Inactive": "לא פעיל",
             "Running": "פועל",
             "Stopped": "עצור",
-            "ConfirmResetMixes": "? ךישמהל ךנוצרבש חוטב התא םאה .םירסקימה לכ תא ספאת וז הלועפ"
+            "ConfirmResetMixes": "? ךישמהל ךנוצרבש חוטב התא םאה .םירסקימה לכ תא ספאת וז הלועפ",
+            "Rearrange": "Rearrange"
         },
         "ModelImport": {
             "Channel": "ערוץ",

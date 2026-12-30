@@ -1171,7 +1171,8 @@
             "Inactive": "未生效",
             "Running": "进行中",
             "Stopped": "已停止",
-            "ConfirmResetMixes": "这会导致所有混控被重置,\n确定要继续吗?"
+            "ConfirmResetMixes": "这会导致所有混控被重置,\n确定要继续吗?",
+            "Rearrange": "重新排列"
         },
         "AppTitle": "ETHOS",
         "Theme": {

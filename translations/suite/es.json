@@ -943,7 +943,8 @@
             "Inactive": "Inactivo",
             "Running": "En marcha",
             "Stopped": "Detenido",
-            "ConfirmResetMixes": "Se eliminarán todas las mezclas. ¿Continuar?"
+            "ConfirmResetMixes": "Se eliminarán todas las mezclas. ¿Continuar?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Avanzado",

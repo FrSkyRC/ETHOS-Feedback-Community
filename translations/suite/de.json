@@ -964,7 +964,8 @@
             "Inactive": "Inaktiv",
             "Running": "Läuft",
             "Stopped": "Gestoppt",
-            "ConfirmResetMixes": "Alle Mischer werden zurückgesetzt.\nSicher, dass Sie fortfahren möchten?"
+            "ConfirmResetMixes": "Alle Mischer werden zurückgesetzt.\nSicher, dass Sie fortfahren möchten?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Erweitert",

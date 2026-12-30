@@ -964,7 +964,8 @@
             "Inactive": "Inactief",
             "Running": "Loopt",
             "Stopped": "Gestopt",
-            "ConfirmResetMixes": "Deze bewerking zorgt ervoor dat alle mixers worden gereset.\nWeet u zeker dat u wilt doorgaan?"
+            "ConfirmResetMixes": "Deze bewerking zorgt ervoor dat alle mixers worden gereset.\nWeet u zeker dat u wilt doorgaan?",
+            "Rearrange": "Rearrange"
         },
         "BackupRecovery": {
             "Advanced": "Advanced",
