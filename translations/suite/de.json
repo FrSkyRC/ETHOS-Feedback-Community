@@ -965,18 +965,18 @@
             "Running": "Läuft",
             "Stopped": "Gestoppt",
             "ConfirmResetMixes": "Alle Mischer werden zurückgesetzt.\nSicher, dass Sie fortfahren möchten?",
-            "Rearrange": "Rearrange",
+            "Rearrange": "Neu anordnen",
             "Port": {
-                "value": "Value",
-                "state": "Switch state",
-                "out": "Output",
-                "in": "Input",
+                "value": "Wert",
+                "state": "Schalterstellng",
+                "out": "Ausgang",
+                "in": "Eingang",
                 "x": "X",
                 "y": "Y"
             },
-            "Decrease": "Decrease",
-            "Increase": "Increase",
-            "LocateItem": "Locate item"
+            "Decrease": "Verkleinern",
+            "Increase": "Vergrößern",
+            "LocateItem": "Element suchen"
         },
         "BackupRecovery": {
             "Advanced": "Erweitert",
