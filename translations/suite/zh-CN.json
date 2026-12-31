@@ -1172,7 +1172,15 @@
             "Running": "进行中",
             "Stopped": "已停止",
             "ConfirmResetMixes": "这会导致所有混控被重置,\n确定要继续吗?",
-            "Rearrange": "重新排列"
+            "Rearrange": "重新排列",
+            "Port": {
+                "value": "数值",
+                "state": "开关状态",
+                "out": "输出",
+                "in": "输入",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "AppTitle": "ETHOS",
         "Theme": {

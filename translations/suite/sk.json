@@ -961,7 +961,15 @@
             "Running": "Beží",
             "Stopped": "Zastavené",
             "ConfirmResetMixes": "Potvrďte odstránenie mixov.",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Pokročilý",

@@ -965,7 +965,15 @@
             "Running": "Běží",
             "Stopped": "Zastaveno",
             "ConfirmResetMixes": "Tato operace způsobí reset všech mixů.\nOpravdu chcete pokračovat?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Pokročilé",

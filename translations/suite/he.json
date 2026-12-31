@@ -1076,7 +1076,15 @@
             "Running": "פועל",
             "Stopped": "עצור",
             "ConfirmResetMixes": "? ךישמהל ךנוצרבש חוטב התא םאה .םירסקימה לכ תא ספאת וז הלועפ",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "ModelImport": {
             "Channel": "ערוץ",

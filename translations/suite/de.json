@@ -965,7 +965,15 @@
             "Running": "Läuft",
             "Stopped": "Gestoppt",
             "ConfirmResetMixes": "Alle Mischer werden zurückgesetzt.\nSicher, dass Sie fortfahren möchten?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Erweitert",

@@ -923,7 +923,15 @@
             "Running": "Running",
             "Stopped": "Stopped",
             "ConfirmResetMixes": "This operation will cause all mixes to be reset.\nAre you sure you want to continue?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "ModelImport": {
             "Channel": "Channel",

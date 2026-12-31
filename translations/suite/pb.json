@@ -965,7 +965,15 @@
             "Running": "Rodando",
             "Stopped": "Parado",
             "ConfirmResetMixes": "Esta mudança irá apagar todas os seus mixers. Continuar ?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Advanced",

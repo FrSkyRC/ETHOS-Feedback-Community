@@ -965,7 +965,15 @@
             "Running": "In corso",
             "Stopped": "Fermo",
             "ConfirmResetMixes": "Questa operazione provocherà il reset di tutti i mixer.\nSei sicuro di voler continuare?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",

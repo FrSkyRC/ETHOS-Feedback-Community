@@ -1146,7 +1146,15 @@
             "Running": "En cours",
             "Stopped": "Arrêté",
             "ConfirmResetMixes": "Réinitialiser mixages ?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "ModelImport": {
             "Channel": "Voie",

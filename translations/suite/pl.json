@@ -987,7 +987,15 @@
             "Running": "Działa",
             "Stopped": "Zatrzymany",
             "ConfirmResetMixes": "Ta operacja zresetuje wszystkie linie miksera.\nCzy kontynuować?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "AppTitle": "ETHOS",
         "Theme": {

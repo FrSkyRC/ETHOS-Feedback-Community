@@ -944,7 +944,15 @@
             "Running": "En marcha",
             "Stopped": "Detenido",
             "ConfirmResetMixes": "Se eliminarán todas las mezclas. ¿Continuar?",
-            "Rearrange": "Rearrange"
+            "Rearrange": "Rearrange",
+            "Port": {
+                "value": "Value",
+                "state": "Switch state",
+                "out": "Output",
+                "in": "Input",
+                "x": "X",
+                "y": "Y"
+            }
         },
         "BackupRecovery": {
             "Advanced": "Avanzado",
