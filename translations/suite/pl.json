@@ -997,7 +997,8 @@
                 "y": "Y"
             },
             "Decrease": "Decrease",
-            "Increase": "Increase"
+            "Increase": "Increase",
+            "LocateItem": "Locate item"
         },
         "AppTitle": "ETHOS",
         "Theme": {

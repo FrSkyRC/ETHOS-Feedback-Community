@@ -975,7 +975,8 @@
                 "y": "Y"
             },
             "Decrease": "Decrease",
-            "Increase": "Increase"
+            "Increase": "Increase",
+            "LocateItem": "Locate item"
         },
         "BackupRecovery": {
             "Advanced": "Avanzato",
