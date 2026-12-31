@@ -1180,7 +1180,9 @@
                 "in": "输入",
                 "x": "X",
                 "y": "Y"
-            }
+            },
+            "Decrease": "Decrease",
+            "Increase": "Increase"
         },
         "AppTitle": "ETHOS",
         "Theme": {

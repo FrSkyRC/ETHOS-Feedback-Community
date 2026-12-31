@@ -1084,7 +1084,9 @@
                 "in": "Input",
                 "x": "X",
                 "y": "Y"
-            }
+            },
+            "Decrease": "Decrease",
+            "Increase": "Increase"
         },
         "ModelImport": {
             "Channel": "ערוץ",
